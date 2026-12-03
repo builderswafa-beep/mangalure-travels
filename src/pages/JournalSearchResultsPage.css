@@ -1,0 +1,458 @@
+/* ============================================================
+   JournalSearchResultsPage.css — Search Results Styling
+   Brand Colors: #073B35, #052B26, #D4AF55, #F7F5EF, #E8EDE5
+   ============================================================ */
+
+.journal-search-page {
+  background-color: #F7F5EF;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.search-page-topbar {
+  background: linear-gradient(135deg, #052B26 0%, #073B35 100%);
+  padding: 100px 24px 40px;
+  color: #FFFFFF;
+}
+
+.search-page-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Breadcrumbs */
+.journal-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 24px;
+}
+
+.journal-breadcrumbs a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.journal-breadcrumbs a:hover {
+  color: #D4AF55;
+}
+
+.journal-breadcrumbs .current {
+  color: #D4AF55;
+  font-weight: 500;
+}
+
+/* Search Hero Box */
+.search-page-hero {
+  max-width: 820px;
+}
+
+.search-page-title {
+  font-family: var(--font-serif);
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  line-height: 1.25;
+  color: #FFFFFF;
+}
+
+.highlight-query {
+  color: #D4AF55;
+}
+
+.search-page-subtitle {
+  font-size: 0.98rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+/* Search input form */
+.search-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: 50px;
+  padding: 6px 8px 6px 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  margin-bottom: 18px;
+}
+
+.search-input-wrapper .search-icon {
+  color: #718096;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.search-input-wrapper input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: #1A202C;
+  background: transparent;
+  padding: 8px 0;
+}
+
+.search-input-wrapper input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.search-input-wrapper:focus-within {
+  box-shadow: 0 0 0 2px #D4AF55, 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.search-submit-btn {
+  background: linear-gradient(135deg, #D4AF55 0%, #C29D45 100%);
+  color: #052B26;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 40px;
+  padding: 10px 24px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.search-submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(212, 175, 85, 0.35);
+}
+
+/* Popular Pills */
+.search-pills-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pills-label {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 500;
+}
+
+.search-pill-btn {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  padding: 5px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-pill-btn:hover,
+.search-pill-btn.active {
+  background: #D4AF55;
+  color: #052B26;
+  border-color: #D4AF55;
+  font-weight: 600;
+}
+
+/* Content Area */
+.search-page-content {
+  flex: 1;
+  padding: 36px 24px 60px;
+}
+
+/* Filter Controls */
+.search-filter-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #E2E8F0;
+  padding-bottom: 16px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-tab {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  color: #4A5568;
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-tab:hover {
+  background: #E8EDE5;
+  color: #073B35;
+}
+
+.filter-tab.active {
+  background: #073B35;
+  color: #FFFFFF;
+  border-color: #073B35;
+}
+
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: #4A5568;
+}
+
+.sort-dropdown {
+  background: #FFFFFF;
+  border: 1px solid #CBD5E0;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 0.88rem;
+  color: #2D3748;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Results List */
+.search-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.search-result-card {
+  display: flex;
+  background: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid #E8EDE5;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-result-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(7, 59, 53, 0.08);
+}
+
+.result-card-media {
+  width: 260px;
+  flex-shrink: 0;
+  background: #E2E8F0;
+}
+
+.result-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.result-card-body {
+  flex: 1;
+  padding: 22px 26px;
+  display: flex;
+  flex-direction: column;
+}
+
+.result-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.result-type-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+.result-type-badge.guides {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+.result-type-badge.news {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+.result-type-badge.alerts {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+.result-type-badge.posts {
+  background: #E0E7FF;
+  color: #3730A3;
+}
+
+.result-type-badge.events {
+  background: #EDE9FE;
+  color: #5B21B6;
+}
+
+.result-tag-badge {
+  font-size: 0.75rem;
+  background: #F1F5F9;
+  color: #475569;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.result-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  color: #718096;
+}
+
+.result-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 10px 0;
+}
+
+.result-card-title a {
+  color: #052B26;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.result-card-title a:hover {
+  color: #073B35;
+  text-decoration: underline;
+}
+
+.result-card-summary {
+  font-size: 0.92rem;
+  color: #4A5568;
+  line-height: 1.55;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.result-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 10px;
+  border-top: 1px dashed #EDF2F7;
+}
+
+.read-more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #073B35;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.read-more-link:hover {
+  color: #D4AF55;
+}
+
+/* Empty State */
+.search-empty-state {
+  text-align: center;
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 60px 24px;
+  border: 1px solid #E8EDE5;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.empty-icon-wrap {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #E8EDE5;
+  color: #073B35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.search-empty-state h3 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: #052B26;
+  margin-bottom: 10px;
+}
+
+.search-empty-state p {
+  font-size: 0.95rem;
+  color: #718096;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.empty-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-return-journal {
+  background: #073B35;
+  color: #FFFFFF;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.btn-explore-guides {
+  background: #E8EDE5;
+  color: #052B26;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .search-result-card {
+    flex-direction: column;
+  }
+  .result-card-media {
+    width: 100%;
+    height: 190px;
+  }
+  .search-page-title {
+    font-size: 1.7rem;
+  }
+  .filter-tabs {
+    overflow-x: auto;
+    width: 100%;
+    padding-bottom: 6px;
+  }
+}

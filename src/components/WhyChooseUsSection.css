@@ -1,0 +1,429 @@
+/* ==========================================================================
+   Why Choose Us Section — MangaloreTravells.com
+   ========================================================================== */
+
+.why-choose-section {
+  position: relative;
+  background-color: #F7F5EF;
+  padding: 52px 0 54px;
+  overflow: hidden;
+  color: #102B29;
+}
+
+.why-choose-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 clamp(20px, 3.5vw, 48px);
+  box-sizing: border-box;
+}
+
+/* --------------------------------------------------------------------------
+   Section Header
+   -------------------------------------------------------------------------- */
+.why-header {
+  margin-bottom: 26px;
+}
+
+.why-eyebrow-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.why-eyebrow-accent {
+  display: inline-block;
+  width: 32px;
+  height: 3.5px;
+  background-color: var(--color-gold-accent);
+  border-radius: 2px;
+}
+
+.why-eyebrow-text {
+  font-family: var(--font-sans);
+  font-size: var(--text-eyebrow);
+  font-weight: 700;
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-heading-light);
+}
+
+.why-main-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-section-h2);
+  font-weight: 600;
+  line-height: var(--lh-heading);
+  color: var(--color-heading-light);
+  letter-spacing: var(--ls-heading);
+  margin: 0;
+}
+
+.why-title-brand {
+  display: block;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--color-heading-light);
+  margin-top: 3px;
+}
+
+.why-description {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  color: var(--color-body-light);
+  line-height: var(--lh-body);
+  max-width: 640px;
+  margin: 8px 0 0 0;
+}
+
+/* --------------------------------------------------------------------------
+   Two-Column Grid (Photo ~38% / Benefits ~62%)
+   -------------------------------------------------------------------------- */
+.why-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 3.8fr) minmax(0, 6.2fr);
+  gap: clamp(28px, 3.2vw, 44px);
+  align-items: center;
+  margin-bottom: 26px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.why-photo-col {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.why-photo-card {
+  width: 100%;
+  max-width: 420px;
+  height: 300px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(7, 59, 53, 0.08);
+  background-color: #E2E7DC;
+  position: relative;
+}
+
+.why-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  display: block;
+  transform: scale(1.03);
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.why-photo-card:hover .why-photo-img {
+  transform: scale(1.07);
+}
+
+/* --------------------------------------------------------------------------
+   Benefit Rows Stack
+   -------------------------------------------------------------------------- */
+.why-benefits-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.why-benefit-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 10px 0;
+  transition: transform 0.25s ease;
+}
+
+.why-benefit-row:hover {
+  transform: translateX(4px);
+}
+
+.why-benefit-icon-box {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #FFFFFF 0%, #EFF6EC 55%, #DEEBD9 100%);
+  border: 1px solid rgba(7, 59, 53, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #073B35;
+  box-shadow: 
+    0 5px 14px rgba(7, 59, 53, 0.1),
+    0 1px 2px rgba(0, 0, 0, 0.04),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -2px 3px rgba(7, 59, 53, 0.08);
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), 
+              box-shadow 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+              background 0.25s ease;
+  margin-top: 1px;
+}
+
+.why-benefit-row:hover .why-benefit-icon-box {
+  background: linear-gradient(145deg, #FFFFFF 0%, #E3EFE0 100%);
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 
+    0 8px 20px rgba(7, 59, 53, 0.18),
+    0 2px 4px rgba(0, 0, 0, 0.06),
+    inset 0 1.5px 1px #FFFFFF;
+}
+
+.why-benefit-icon {
+  width: 22px;
+  height: 22px;
+  filter: drop-shadow(0 2.5px 3.5px rgba(7, 59, 53, 0.28));
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.why-benefit-row:hover .why-benefit-icon {
+  transform: scale(1.08) rotate(3deg);
+}
+
+.why-benefit-content {
+  flex: 1;
+}
+
+.why-benefit-title {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-title);
+  font-weight: 700;
+  color: var(--color-card-title-light);
+  margin: 0 0 3px 0;
+  letter-spacing: -0.01em;
+}
+
+.why-benefit-desc {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-desc);
+  color: var(--color-body-light);
+  line-height: 1.45;
+  margin: 0;
+}
+
+.why-benefit-divider {
+  border: none;
+  border-top: 1px solid #DFE5DD;
+  margin: 0;
+  width: 100%;
+}
+
+/* --------------------------------------------------------------------------
+   Bottom Travel Confidence CTA Banner
+   -------------------------------------------------------------------------- */
+.why-cta-wrapper {
+  width: 100%;
+}
+
+.why-cta-banner {
+  background-color: #073B35;
+  border-radius: 14px;
+  padding: 16px 28px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(7, 59, 53, 0.12);
+}
+
+.why-cta-texture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.why-cta-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.why-cta-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.why-cta-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.why-cta-icon-wrapper {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.08) 100%);
+  box-shadow: 
+    0 6px 16px rgba(0, 0, 0, 0.28),
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.65),
+    inset 0 -1.5px 2px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  transition: transform 0.25s ease;
+}
+
+.why-cta-banner:hover .why-cta-icon-wrapper {
+  transform: scale(1.06);
+}
+
+.why-cta-calendar-icon {
+  width: 22px;
+  height: 22px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.35));
+}
+
+.why-cta-divider-v {
+  width: 1px;
+  height: 34px;
+  background-color: rgba(255, 255, 255, 0.2);
+  flex-shrink: 0;
+}
+
+.why-cta-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.why-cta-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-subheading-h3);
+  font-weight: 600;
+  color: #FFFFFF;
+  margin: 0 0 2px 0;
+  letter-spacing: -0.01em;
+}
+
+.why-cta-subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-desc);
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0;
+}
+
+.why-cta-right {
+  display: flex;
+  align-items: center;
+}
+
+.why-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #E5C058;
+  color: #073B35;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: var(--text-cta);
+  padding: 10px 22px;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  white-space: nowrap;
+}
+
+.why-cta-btn:hover {
+  background-color: #D4AF45;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+  color: #042420;
+}
+
+.why-cta-arrow {
+  transition: transform 0.25s ease;
+}
+
+.why-cta-btn:hover .why-cta-arrow {
+  transform: translateX(4px);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (max-width: 992px) {
+  .why-choose-section {
+    padding: 44px 0 48px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 22px;
+  }
+
+  .why-photo-card {
+    max-width: 460px;
+    height: 250px;
+    margin: 0 auto;
+  }
+
+  .why-cta-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .why-cta-right {
+    width: 100%;
+  }
+
+  .why-cta-btn {
+    width: 100%;
+    justify-content: center;
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  .why-choose-section {
+    padding: 38px 0 42px;
+  }
+
+  .why-header {
+    margin-bottom: 20px;
+  }
+
+  .why-photo-card {
+    height: 210px;
+  }
+
+  .why-benefit-row {
+    gap: 12px;
+    padding: 8px 0;
+  }
+
+  .why-benefit-icon-box {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    border-radius: 10px;
+  }
+
+  .why-cta-banner {
+    padding: 14px 18px;
+    border-radius: 12px;
+  }
+
+  .why-cta-divider-v {
+    display: none;
+  }
+
+  .why-cta-left {
+    gap: 12px;
+  }
+}

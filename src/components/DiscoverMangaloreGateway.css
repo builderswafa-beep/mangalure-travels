@@ -1,0 +1,290 @@
+/* ==========================================================================
+   Discover Mangalore Gateway Section — MangaloreTravells.com
+   Visual Gateway to Explore Mangalore Directory
+   Palette: Warm Ivory (#F5F1E7), Light Sand (#EDE7DB),
+            Dark Forest Green (#073B35), Antique Gold (#C29A38)
+   ========================================================================== */
+
+.discover-gateway-section {
+  position: relative;
+  width: 100%;
+  background-color: #F5F1E7;
+  padding: clamp(34px, 3.8vw, 44px) 0 clamp(16px, 1.8vw, 22px) 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  border-top: 1px solid rgba(7, 59, 53, 0.06);
+}
+
+.discover-gateway-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 48px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(24px, 3.5vw, 44px);
+  box-sizing: border-box;
+}
+
+/* ── Left Content Panel (approx 35% width) ────────────────────────────────── */
+.discover-gateway-content {
+  flex: 0 0 35%;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Eyebrow: EXPLORE MANGALORE — */
+.discover-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #C29A38;
+  margin-bottom: 8px;
+}
+
+.discover-eyebrow-icon {
+  color: #C29A38;
+  flex-shrink: 0;
+}
+
+.discover-eyebrow-dash {
+  display: inline-block;
+  width: 22px;
+  height: 1.5px;
+  background-color: #C29A38;
+  border-radius: 2px;
+}
+
+/* Heading: Discover Mangalore Coast, Culture and More */
+.discover-heading {
+  margin: 0 0 8px 0;
+  font-family: var(--font-serif);
+  line-height: 1.12;
+}
+
+.discover-heading-main {
+  display: block;
+  font-size: clamp(30px, 3.2vw, 38px);
+  font-weight: 600;
+  color: #073B35;
+  letter-spacing: -0.015em;
+}
+
+.discover-heading-sub {
+  display: block;
+  font-size: clamp(24px, 2.6vw, 31px);
+  font-weight: 500;
+  font-style: italic;
+  color: #C29A38;
+  margin-top: 2px;
+}
+
+/* Description */
+.discover-description {
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #475E58;
+  margin: 0 0 16px 0;
+}
+
+/* CTA: Explore Mangalore → */
+.discover-cta-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.discover-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, rgba(7, 59, 53, 0.96) 0%, rgba(4, 45, 41, 0.98) 100%);
+  color: #FAF8F2;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 9999px;
+  text-decoration: none;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 85, 0.38);
+  box-shadow: 
+    0 6px 18px rgba(7, 59, 53, 0.22),
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.3),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.2);
+  transition: all 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  min-height: 42px;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+}
+
+.discover-cta-btn:hover {
+  background: linear-gradient(135deg, #0A4E45 0%, #063B34 100%);
+  border-color: rgba(212, 175, 85, 0.7);
+  transform: translateY(-2.5px);
+  box-shadow: 
+    0 10px 26px rgba(7, 59, 53, 0.35),
+    0 0 14px rgba(212, 175, 85, 0.22),
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.45);
+}
+
+.discover-cta-arrow {
+  color: #D4AF55;
+  transition: transform 0.25s ease;
+}
+
+.discover-cta-btn:hover .discover-cta-arrow {
+  transform: translateX(3px);
+}
+
+/* ── Right Photographic Grid (approx 65% width) ─────────────────────────── */
+.discover-photo-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(12px, 1.4vw, 18px);
+  align-items: center;
+}
+
+.discover-photo-card {
+  display: block;
+  text-decoration: none;
+  outline: none;
+  position: relative;
+  overflow: hidden;
+  border-radius: 11px;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 4px 16px rgba(7, 59, 53, 0.08);
+  aspect-ratio: 16 / 11;
+  background-color: #E2DBD0;
+  transition: 
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.discover-photo-card:hover {
+  box-shadow: 0 8px 24px rgba(7, 59, 53, 0.16);
+  border-color: rgba(212, 175, 85, 0.6);
+  transform: translateY(-3px);
+}
+
+.discover-photo-card:focus-visible {
+  outline: 2px solid #073B35;
+  outline-offset: 2px;
+}
+
+.discover-photo-frame {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.discover-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.discover-photo-card:hover .discover-photo-img {
+  transform: scale(1.07);
+}
+
+/* ==========================================================================
+   Responsive Adaptations
+   ========================================================================== */
+
+/* Laptop / Small Desktop (1024px to 1280px) */
+@media (max-width: 1280px) {
+  .discover-gateway-container {
+    gap: 24px;
+  }
+}
+
+/* Tablet (769px to 1023px) */
+@media (max-width: 1023px) {
+  .discover-gateway-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+
+  .discover-gateway-content {
+    max-width: 100%;
+    flex: none;
+    width: 100%;
+  }
+
+  .discover-photo-grid {
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .discover-gateway-section {
+    padding: 28px 0;
+  }
+
+  .discover-gateway-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 0 16px;
+  }
+
+  .discover-gateway-content {
+    max-width: 100%;
+  }
+
+  .discover-heading-main {
+    font-size: 27px;
+  }
+
+  .discover-heading-sub {
+    font-size: 22px;
+  }
+
+  .discover-description {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+
+  .discover-photo-grid {
+    width: 100%;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+
+  .discover-photo-card {
+    border-radius: 8px;
+  }
+}
+
+/* Small Mobile (<= 480px) */
+@media (max-width: 480px) {
+  .discover-photo-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+
+  .discover-cta-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

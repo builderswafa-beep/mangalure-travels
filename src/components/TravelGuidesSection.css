@@ -1,0 +1,330 @@
+/* ==========================================================================
+   The Travel Journal Section — MangaloreTravells.com
+   Standalone Horizontal Editorial Card on Warm Ivory Canvas
+   Palette: Warm Ivory (#F5F1E7), Deep Evergreen (#042D29), 
+            Forest Green (#073B35), Muted Gold (#D4AF55), Warm Ivory Text (#F7F5EF)
+   ========================================================================== */
+
+.journal-section {
+  position: relative;
+  width: 100%;
+  background-color: #F5F1E7;
+  padding: clamp(14px, 1.8vw, 20px) 0 clamp(24px, 2.8vw, 34px) 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.journal-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 48px);
+  box-sizing: border-box;
+}
+
+/* ── Separate Premium Horizontal Card ────────────────────────────────────── */
+.journal-card {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  width: 100%;
+  min-height: 240px;
+  max-height: 270px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 26px rgba(7, 59, 53, 0.12);
+  border: 1px solid rgba(7, 59, 53, 0.08);
+  background-color: #073B35;
+  box-sizing: border-box;
+}
+
+/* ── Left Content Panel (~43% width) ─────────────────────────────────────── */
+.journal-content-panel {
+  position: relative;
+  flex: 0 0 43%;
+  max-width: 43%;
+  background: linear-gradient(135deg, #042D29 0%, #073B35 55%, #0A453E 100%);
+  padding: clamp(20px, 2.4vw, 28px) clamp(26px, 3vw, 40px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  z-index: 3;
+  box-sizing: border-box;
+}
+
+/* Subtle Topographic & Ambient Radial Glow */
+.journal-topography-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    radial-gradient(circle at 10% 25%, rgba(212, 175, 85, 0.07) 0%, transparent 48%),
+    radial-gradient(circle at 90% 80%, rgba(20, 86, 83, 0.3) 0%, transparent 55%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.journal-content-panel > :not(.journal-topography-bg) {
+  position: relative;
+  z-index: 2;
+}
+
+/* ── Eyebrow: Book Icon + THE TRAVEL JOURNAL + Gold Dash Rule ────────────── */
+.journal-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.journal-eyebrow-icon {
+  color: #D4AF55;
+  flex-shrink: 0;
+}
+
+.journal-eyebrow-text {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #D4AF55;
+}
+
+.journal-eyebrow-rule {
+  width: 24px;
+  height: 1.5px;
+  background: #D4AF55;
+  opacity: 0.85;
+  border-radius: 1px;
+  display: inline-block;
+  margin-left: 2px;
+}
+
+/* ── Main Editorial Heading ──────────────────────────────────────────────── */
+.journal-heading {
+  font-family: var(--font-serif);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.12;
+}
+
+.journal-heading-line1 {
+  display: block;
+  font-size: clamp(24px, 2.4vw, 31px);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #F7F5EF;
+}
+
+.journal-heading-line2 {
+  display: block;
+  margin-top: 1px;
+}
+
+.journal-heading-italic {
+  display: inline-block;
+  font-style: italic;
+  font-size: clamp(24px, 2.4vw, 31px);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: #D4AF55;
+}
+
+/* ── Supporting Description ──────────────────────────────────────────────── */
+.journal-description {
+  font-family: var(--font-sans);
+  font-size: clamp(12.5px, 1.0vw, 13.5px);
+  line-height: 1.48;
+  color: #CCD9D5;
+  max-width: 420px;
+  margin: 8px 0 14px 0;
+}
+
+/* ── Refined Outlined CTA Button ─────────────────────────────────────────── */
+.journal-cta-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.journal-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 8px 20px;
+  min-height: 40px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.10) 0%, rgba(255, 255, 255, 0.04) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(212, 175, 85, 0.65);
+  color: #F7F5EF;
+  box-shadow: 
+    0 4px 14px rgba(0, 0, 0, 0.22),
+    inset 0 1px 1px rgba(255, 255, 255, 0.35);
+  box-sizing: border-box;
+  transition: all 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  outline: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.journal-cta-btn:hover {
+  background: linear-gradient(135deg, rgba(212, 175, 85, 0.26) 0%, rgba(212, 175, 85, 0.12) 100%);
+  border-color: #F5D78B;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 
+    0 8px 22px rgba(212, 175, 85, 0.38),
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.55);
+}
+
+.journal-cta-btn:focus-visible {
+  outline: 2px solid #D4AF55;
+  outline-offset: 3px;
+}
+
+.journal-cta-arrow {
+  color: #D4AF55;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.journal-cta-btn:hover .journal-cta-arrow {
+  transform: translateX(4px);
+  color: #F5D78B;
+}
+
+/* ── Right Photographic Panel (~57% width — Straight Vertical Separation) ── */
+.journal-visual-panel {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: #052520;
+}
+
+.journal-scroll-layer {
+  position: absolute;
+  inset: -5%;
+  width: 110%;
+  height: 110%;
+  will-change: transform;
+}
+
+.journal-cursor-layer {
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+}
+
+.journal-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  display: block;
+}
+
+/* Subtle Natural Lighting Atmosphere */
+.journal-photo-glow {
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(to right, rgba(4, 45, 41, 0.2) 0%, transparent 15%),
+    linear-gradient(to top, rgba(0, 0, 0, 0.15) 0%, transparent 35%);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   Responsive Adaptations
+   ========================================================================== */
+
+/* Laptop / Small Desktop (1024px to 1280px) */
+@media (max-width: 1280px) {
+  .journal-card {
+    min-height: 230px;
+    max-height: 260px;
+  }
+
+  .journal-content-panel {
+    flex: 0 0 44%;
+    max-width: 44%;
+    padding: 20px 24px;
+  }
+}
+
+/* Tablet (769px to 1023px) */
+@media (max-width: 1023px) {
+  .journal-card {
+    flex-direction: column;
+    min-height: auto;
+    max-height: none;
+    border-radius: 12px;
+  }
+
+  .journal-content-panel {
+    flex: none;
+    max-width: 100%;
+    width: 100%;
+    padding: 24px 24px 20px 24px;
+  }
+
+  .journal-visual-panel {
+    width: 100%;
+    height: 220px;
+    flex: none;
+  }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .journal-section {
+    padding: 10px 0 20px 0;
+  }
+
+  .journal-container {
+    padding: 0 16px;
+  }
+
+  .journal-card {
+    flex-direction: column;
+    min-height: auto;
+    max-height: none;
+    border-radius: 11px;
+  }
+
+  .journal-content-panel {
+    flex: none;
+    max-width: 100%;
+    width: 100%;
+    padding: 20px 18px 18px 18px;
+  }
+
+  .journal-heading-line1,
+  .journal-heading-italic {
+    font-size: 24px;
+  }
+
+  .journal-description {
+    font-size: 12.5px;
+    margin-bottom: 12px;
+  }
+
+  .journal-visual-panel {
+    width: 100%;
+    height: 190px;
+    flex: none;
+  }
+
+  .journal-cta-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

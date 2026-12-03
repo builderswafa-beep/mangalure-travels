@@ -1,0 +1,311 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Font Families */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
+
+  /* Typography Scale Tokens */
+  --text-hero-h1: clamp(44px, 6vw, 88px);
+  --text-section-h2: clamp(34px, 4vw, 52px);
+  --text-subheading-h3: clamp(20px, 2.2vw, 24px);
+  --text-card-title: clamp(17px, 1.8vw, 20px);
+  --text-body: clamp(15px, 1.5vw, 16px);
+  --text-card-desc: clamp(13px, 1.3vw, 14px);
+  --text-eyebrow: clamp(11px, 1.1vw, 12px);
+  --text-cta: clamp(14px, 1.4vw, 15px);
+  --text-nav: clamp(14px, 1.4vw, 15px);
+
+  /* Line Heights */
+  --lh-heading: 1.12;
+  --lh-body: 1.6;
+
+  /* Letter Spacing */
+  --ls-eyebrow: 0.16em;
+  --ls-heading: -0.015em;
+
+  /* Brand Typography Colours - Light Backgrounds */
+  --color-heading-light: #073B35;
+  --color-card-title-light: #263D39;
+  --color-body-light: #52625B;
+
+  /* Brand Typography Colours - Dark & Ocean Backgrounds */
+  --color-heading-dark: #F7F5EF;
+  --color-body-dark: #C9D8DA;
+  --color-gold-accent: #D4AF55;
+
+  /* Legacy Fallbacks */
+  --color-cream: #F7F5EF;
+  --color-gold: #D4AF55;
+  --color-dark: #073B35;
+  --color-white: #ffffff;
+  --color-muted: rgba(255, 255, 255, 0.72);
+  --transition-fast: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-medium: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 1.1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html, body {
+  min-height: 100%;
+  font-family: var(--font-sans);
+  background: var(--color-dark);
+  overflow-x: clip;
+}
+
+input, button, textarea, select {
+  font-family: inherit;
+}
+
+#root {
+  min-height: 100%;
+}
+
+.app {
+  min-height: 100%;
+}
+
+/* ============================================================
+   Premium Motion Design Tokens & Micro-Interactions
+   ============================================================ */
+
+/* ============================================================
+   Premium Motion Design Tokens & Modern Glass Button System
+   Latest Liquid Glassmorphism, Specular Rim Highlights & Light Beam Rays
+   ============================================================ */
+
+/* Glass Variables */
+:root {
+  --glass-blur-sm: blur(8px);
+  --glass-blur-md: blur(14px);
+  --glass-blur-lg: blur(20px);
+  --glass-specular-gold: inset 0 1px 1.5px rgba(255, 255, 255, 0.75), inset 0 -1px 1px rgba(0, 0, 0, 0.15);
+  --glass-specular-emerald: inset 0 1px 1.5px rgba(255, 255, 255, 0.35), inset 0 -1px 1px rgba(0, 0, 0, 0.25);
+  --glass-specular-frost: inset 0 1px 1px rgba(255, 255, 255, 0.45), inset 0 -1px 1px rgba(0, 0, 0, 0.12);
+  --glass-gold-glow: 0 10px 28px rgba(212, 175, 85, 0.42), 0 2px 8px rgba(0, 0, 0, 0.2);
+  --glass-emerald-glow: 0 10px 28px rgba(7, 59, 53, 0.45), 0 2px 8px rgba(0, 0, 0, 0.24);
+}
+
+/* Base Glass Interactive Buttons */
+.btn--glass,
+.btn--magnetic,
+.btn--primary,
+.explore-services-btn,
+.discover-cta-btn,
+.journal-cta-btn,
+.footer-btn-cta,
+.package-card__cta-btn,
+.navbar__cta,
+.enquiry__submit,
+.dest-card__cta {
+  position: relative;
+  overflow: hidden;
+  will-change: transform, box-shadow;
+  transition: 
+    transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.28s cubic-bezier(0.2, 0.8, 0.2, 1),
+    background 0.28s ease,
+    border-color 0.28s ease,
+    color 0.25s ease;
+}
+
+/* Dynamic Angled Light Beam / Glass Ray Sweep on Hover */
+.btn--glass::after,
+.btn--shimmer::after,
+.btn--primary::after,
+.explore-services-btn::after,
+.discover-cta-btn::after,
+.journal-cta-btn::after,
+.footer-btn-cta::after,
+.package-card__cta-btn::after,
+.navbar__cta::after,
+.enquiry__submit::after,
+.dest-card__cta::after {
+  content: '';
+  position: absolute;
+  top: -60%;
+  left: -80%;
+  width: 55%;
+  height: 220%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.15) 20%,
+    rgba(255, 255, 255, 0.55) 50%,
+    rgba(255, 255, 255, 0.15) 80%,
+    transparent 100%
+  );
+  transform: rotate(26deg);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 2;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn--glass:hover::after,
+  .btn--shimmer:hover::after,
+  .btn--primary:hover::after,
+  .explore-services-btn:hover::after,
+  .discover-cta-btn:hover::after,
+  .journal-cta-btn:hover::after,
+  .footer-btn-cta:hover::after,
+  .package-card__cta-btn:hover::after,
+  .navbar__cta:hover::after,
+  .enquiry__submit:hover::after,
+  .dest-card__cta:hover::after {
+    opacity: 1;
+    animation: glassRaySweep 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  }
+}
+
+@keyframes glassRaySweep {
+  0% {
+    left: -80%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+/* Tactile Active Press State (Physical Click Response) */
+button:active,
+a.btn:active,
+.explore-services-btn:active,
+.discover-cta-btn:active,
+.journal-cta-btn:active,
+.footer-btn-cta:active,
+.package-card__cta-btn:active,
+.navbar__cta:active,
+.enquiry__submit:active,
+.floating-btn:active {
+  transform: translateY(0px) scale(0.97) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25) !important;
+}
+
+/* Arrow Micro-Motion (Smooth kinetic forward glide) */
+.btn__arrow-icon,
+.cta-arrow-icon,
+.discover-cta-arrow,
+.journal-cta-arrow,
+.explore-services-btn__arrow,
+.package-card__btn-arrow {
+  display: inline-block;
+  transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+button:hover .btn__arrow-icon,
+a:hover .btn__arrow-icon,
+button:hover .cta-arrow-icon,
+a:hover .cta-arrow-icon,
+.discover-cta-btn:hover .discover-cta-arrow,
+.journal-cta-btn:hover .journal-cta-arrow,
+.explore-services-btn:hover .explore-services-btn__arrow,
+.package-card__cta-btn:hover .package-card__btn-arrow {
+  transform: translateX(4px);
+}
+
+/* Global Entrance Reveal Animations */
+@keyframes mtEnterUp {
+  0% {
+    opacity: 0;
+    translate: 0 18px;
+  }
+  100% {
+    opacity: 1;
+    translate: none;
+  }
+}
+
+[data-mt-reveal="pending"] {
+  opacity: 0;
+  translate: 0 18px;
+}
+
+[data-mt-reveal="visible"] {
+  animation: mtEnterUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Global Icon Hover Micro-Animations */
+button svg.lucide,
+a svg.lucide,
+[role="button"] svg.lucide,
+.explore-cat-pill svg.lucide,
+.explore-help-card svg.lucide,
+.pkg-inclusion-item svg.lucide,
+.footer-social-btn svg.lucide,
+.navbar__icon-btn svg.lucide {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease;
+  transform-origin: center;
+}
+
+button:hover svg.lucide,
+a:hover svg.lucide,
+[role="button"]:hover svg.lucide,
+.explore-cat-pill:hover svg.lucide,
+.explore-help-card:hover svg.lucide,
+.pkg-inclusion-item:hover svg.lucide,
+.footer-social-btn:hover svg.lucide,
+.navbar__icon-btn:hover svg.lucide {
+  transform: translateY(-2px) scale(1.08);
+}
+
+button:hover svg.lucide-arrow-right,
+a:hover svg.lucide-arrow-right,
+[role="button"]:hover svg.lucide-arrow-right,
+button:hover svg.lucide-chevron-right,
+a:hover svg.lucide-chevron-right {
+  transform: translateX(4px);
+}
+
+button:hover svg.lucide-arrow-left,
+a:hover svg.lucide-arrow-left,
+button:hover svg.lucide-chevron-left,
+a:hover svg.lucide-chevron-left {
+  transform: translateX(-4px);
+}
+
+button:hover svg.lucide-heart,
+a:hover svg.lucide-heart,
+button:hover svg.lucide-bookmark,
+a:hover svg.lucide-bookmark,
+button:hover svg.lucide-bell,
+a:hover svg.lucide-bell,
+button:hover svg.lucide-search,
+a:hover svg.lucide-search,
+button:hover svg.lucide-share-2,
+a:hover svg.lucide-share-2 {
+  transform: translateY(-1px) scale(1.16);
+}
+
+button:hover svg.lucide-compass,
+a:hover svg.lucide-compass,
+button:hover svg.lucide-sparkles,
+a:hover svg.lucide-sparkles,
+button:hover svg.lucide-star,
+a:hover svg.lucide-star,
+.explore-cat-pill:hover svg.lucide,
+.explore-help-card:hover svg.lucide {
+  transform: translateY(-2px) rotate(8deg) scale(1.1);
+}
+
+/* Accessible Focus States */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-gold-accent) !important;
+  outline-offset: 3px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

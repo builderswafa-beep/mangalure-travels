@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none" stroke="currentColor">
+  <!-- Coastal headland / rocky hill -->
+  <path d="M 10 170 Q 60 140, 110 135 T 180 140" stroke="rgba(212,175,85,0.4)" stroke-width="1.8" />
+  <path d="M 0 178 Q 70 155, 125 150 T 180 158" stroke="rgba(212,175,85,0.25)" stroke-width="1.2" />
+  <path d="M 30 180 Q 90 168, 140 165" stroke="rgba(212,175,85,0.2)" stroke-width="1" />
+  
+  <!-- Ocean shore ripples -->
+  <path d="M 5 160 Q 30 158, 55 162" stroke="rgba(247,245,239,0.25)" stroke-width="1.2" />
+  <path d="M 15 168 Q 45 166, 75 170" stroke="rgba(247,245,239,0.2)" stroke-width="1" />
+  
+  <!-- Coastal Lighthouse Tower -->
+  <!-- Base foundation -->
+  <rect x="116" y="118" width="22" height="18" rx="2" stroke="rgba(212,175,85,0.5)" stroke-width="1.5" fill="rgba(7,59,53,0.6)" />
+  <line x1="116" y1="126" x2="138" y2="126" stroke="rgba(212,175,85,0.3)" stroke-width="1" />
+  
+  <!-- Tapered Tower body -->
+  <polygon points="119,118 135,118 132,60 122,60" stroke="rgba(212,175,85,0.55)" stroke-width="1.8" fill="rgba(7,59,53,0.7)" />
+  <!-- Tower horizontal bands -->
+  <line x1="121" y1="78" x2="133" y2="78" stroke="rgba(212,175,85,0.35)" stroke-width="1.2" />
+  <line x1="120" y1="96" x2="134" y2="96" stroke="rgba(212,175,85,0.35)" stroke-width="1.2" />
+  <!-- Windows -->
+  <rect x="125" y="70" width="4" height="6" rx="1" fill="rgba(212,175,85,0.6)" />
+  <rect x="125" y="88" width="4" height="6" rx="1" fill="rgba(212,175,85,0.6)" />
+  <rect x="125" y="104" width="4" height="7" rx="1" fill="rgba(212,175,85,0.6)" />
+  
+  <!-- Gallery platform & railing -->
+  <line x1="117" y1="60" x2="137" y2="60" stroke="rgba(212,175,85,0.7)" stroke-width="2" />
+  <rect x="119" y="55" width="16" height="5" stroke="rgba(212,175,85,0.5)" stroke-width="1" />
+  
+  <!-- Lantern room -->
+  <rect x="121" y="46" width="12" height="9" stroke="rgba(212,175,85,0.7)" stroke-width="1.5" fill="rgba(247,245,239,0.3)" />
+  <line x1="127" y1="46" x2="127" y2="55" stroke="rgba(212,175,85,0.5)" stroke-width="1" />
+  <!-- Dome roof and spire -->
+  <path d="M 121 46 Q 127 38, 133 46 Z" stroke="rgba(212,175,85,0.7)" stroke-width="1.5" fill="rgba(212,175,85,0.4)" />
+  <line x1="127" y1="38" x2="127" y2="32" stroke="rgba(212,175,85,0.8)" stroke-width="1.5" />
+  
+  <!-- Light beams -->
+  <path d="M 134 49 L 175 42 L 178 54 Z" fill="rgba(247,245,239,0.12)" />
+  
+  <!-- Palm tree 1 (Left of hill) -->
+  <path d="M 94 142 Q 91 125, 96 110" stroke="rgba(212,175,85,0.5)" stroke-width="2" stroke-linecap="round" />
+  <!-- Palm fronds -->
+  <path d="M 96 110 Q 86 102, 80 106" stroke="rgba(212,175,85,0.45)" stroke-width="1.4" />
+  <path d="M 96 110 Q 88 114, 82 122" stroke="rgba(212,175,85,0.45)" stroke-width="1.4" />
+  <path d="M 96 110 Q 98 98, 97 92" stroke="rgba(212,175,85,0.45)" stroke-width="1.4" />
+  <path d="M 96 110 Q 106 102, 112 108" stroke="rgba(212,175,85,0.45)" stroke-width="1.4" />
+  <path d="M 96 110 Q 104 116, 108 124" stroke="rgba(212,175,85,0.45)" stroke-width="1.4" />
+
+  <!-- Palm tree 2 (Smaller) -->
+  <path d="M 85 148 Q 80 134, 83 124" stroke="rgba(212,175,85,0.4)" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M 83 124 Q 75 118, 70 122" stroke="rgba(212,175,85,0.35)" stroke-width="1.2" />
+  <path d="M 83 124 Q 86 114, 84 109" stroke="rgba(212,175,85,0.35)" stroke-width="1.2" />
+  <path d="M 83 124 Q 92 118, 96 123" stroke="rgba(212,175,85,0.35)" stroke-width="1.2" />
+
+  <!-- Flying sea birds in distance -->
+  <path d="M 75 55 Q 80 50, 85 55 Q 90 50, 95 55" stroke="rgba(247,245,239,0.35)" stroke-width="1.2" fill="none" />
+  <path d="M 95 68 Q 98 64, 102 68 Q 106 64, 110 68" stroke="rgba(247,245,239,0.3)" stroke-width="1" fill="none" />
+  <path d="M 60 74 Q 63 71, 67 74 Q 71 71, 75 74" stroke="rgba(247,245,239,0.25)" stroke-width="0.9" fill="none" />
+</svg>

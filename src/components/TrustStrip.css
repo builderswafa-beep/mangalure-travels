@@ -1,0 +1,209 @@
+/* ==========================================================================
+   Four-Icon Trust Strip — MangaloreTravells.com
+   Position: Immediately after Travel Journal and before Site Footer
+   Design Tokens: Warm Ivory (#F7F4EC), Forest Green (#073B35), Muted Gold (#D4AF55)
+   ========================================================================== */
+
+.trust-strip {
+  width: 100%;
+  background-color: #F5F1E7;
+  border-top: 1px solid rgba(7, 59, 53, 0.08);
+  padding: clamp(16px, 1.8vw, 22px) 0;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 5;
+}
+
+.trust-strip-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 48px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.trust-item-wrapper {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+  user-select: none;
+}
+
+/* ── Icon Box & Micro-Interactions ───────────────────────────────────────── */
+.trust-icon-box {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.trust-icon {
+  color: #073B35;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), color 0.3s ease;
+}
+
+/* Ground shadow line for MapPin */
+.trust-icon-ground {
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 16px;
+  height: 3px;
+  background: #D4AF55;
+  border-radius: 50%;
+  opacity: 0.85;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hover States on Individual Icons */
+.trust-item:hover .trust-icon-box--pin .trust-icon {
+  transform: translateY(-4px);
+  color: #052b27;
+}
+
+.trust-item:hover .trust-icon-box--pin .trust-icon-ground {
+  transform: translateX(-50%) scale(0.7);
+  opacity: 0.5;
+}
+
+.trust-item:hover .trust-icon-box--shield .trust-icon {
+  transform: scale(1.08) translateY(-2px);
+  color: #052b27;
+}
+
+.trust-item:hover .trust-icon-box--tag .trust-icon {
+  transform: rotate(-8deg) scale(1.06);
+  color: #052b27;
+}
+
+.trust-item:hover .trust-icon-box--headset .trust-icon {
+  transform: scale(1.08) translateY(-2px);
+  color: #052b27;
+}
+
+/* ── Text Content ────────────────────────────────────────────────────────── */
+.trust-text-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.trust-title {
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #073B35;
+  letter-spacing: -0.01em;
+  transition: color 0.2s ease;
+}
+
+.trust-item:hover .trust-title {
+  color: #052b27;
+}
+
+.trust-desc {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: #52625B;
+  margin-top: 2px;
+}
+
+/* ── Subtle Vertical Dividers ────────────────────────────────────────────── */
+.trust-divider {
+  width: 1px;
+  height: 36px;
+  background: rgba(7, 59, 53, 0.12);
+  margin: 0 clamp(12px, 2.2vw, 36px);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Responsive Adaptations
+   ========================================================================== */
+
+/* Tablet (769px to 1024px) */
+@media (max-width: 1024px) {
+  .trust-strip-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 24px;
+  }
+
+  .trust-divider {
+    display: none;
+  }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .trust-strip {
+    padding: 18px 0;
+  }
+
+  .trust-strip-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px 12px;
+    padding: 0 16px;
+  }
+
+  .trust-item {
+    gap: 9px;
+    align-items: flex-start;
+  }
+
+  .trust-title {
+    font-size: 13px;
+  }
+
+  .trust-desc {
+    font-size: 11px;
+    line-height: 1.35;
+  }
+
+  .trust-icon-box {
+    width: 26px;
+    height: 26px;
+    margin-top: 1px;
+  }
+
+  .trust-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .trust-divider {
+    display: none;
+  }
+}
+
+/* Very Small Mobile (<= 360px) */
+@media (max-width: 360px) {
+  .trust-strip-container {
+    gap: 12px 8px;
+    padding: 0 12px;
+  }
+  
+  .trust-title {
+    font-size: 12px;
+  }
+  
+  .trust-desc {
+    font-size: 10px;
+  }
+}

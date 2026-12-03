@@ -1,0 +1,873 @@
+/* ============================================================================
+   JournalCategoryPage.css — Travel Journal 2.0 Category Listing Design System
+   Exact pixel-accurate reproduction of the 7 portfolio screens:
+   1. Travel News (Horizontal Editorial Cards)
+   2. Travel Guides (3-Column Vertical Grid)
+   3. Live Travel Alerts (Full-Width Status Notification Stack)
+   4. Events & Festivals (Horizontal Cultural Cards)
+   5. Food & Dining (Horizontal Dish Cards)
+   6. Travel & Transport (Horizontal Transport Cards)
+   7. Traveller Reviews (Horizontal Reviews & Quotes Cards + Review Trigger)
+   ============================================================================ */
+
+.portfolio-category-page {
+  background-color: #F8F5EF;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #18342F;
+}
+
+.portfolio-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
+/* ── 01. PANORAMIC EDITORIAL HERO ──────────────────────────── */
+.portfolio-hero-section {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 104px 0 54px;
+  color: #FFFFFF;
+  border-bottom: 1px solid rgba(221, 181, 74, 0.2);
+}
+
+.portfolio-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(5, 44, 38, 0.88) 0%, rgba(7, 59, 50, 0.92) 100%);
+  backdrop-filter: blur(2px);
+  z-index: 1;
+}
+
+.portfolio-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Breadcrumbs */
+.portfolio-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 20px;
+}
+
+.portfolio-breadcrumbs a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.portfolio-breadcrumbs a:hover {
+  color: #DDB54A;
+}
+
+.portfolio-breadcrumbs .current {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.breadcrumb-separator {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* Eyebrow Badge */
+.portfolio-eyebrow-wrap {
+  margin-bottom: 12px;
+}
+
+.portfolio-eyebrow-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #DDB54A;
+  background: rgba(221, 181, 74, 0.16);
+  border: 1px solid rgba(221, 181, 74, 0.4);
+  padding: 4px 12px;
+  border-radius: 9999px;
+}
+
+.portfolio-eyebrow-badge--live {
+  color: #F87171;
+  background: rgba(239, 68, 68, 0.18);
+  border-color: rgba(239, 68, 68, 0.4);
+}
+
+.portfolio-live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #EF4444;
+  box-shadow: 0 0 8px #EF4444;
+  animation: pulseLiveDot 1.8s infinite;
+}
+
+@keyframes pulseLiveDot {
+  0% { transform: scale(0.95); opacity: 0.75; }
+  50% { transform: scale(1.35); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.75; }
+}
+
+/* Hero Typography */
+.portfolio-hero-title {
+  font-family: var(--font-serif);
+  font-size: 2.65rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 12px 0;
+  color: #FFFFFF;
+}
+
+.portfolio-hero-subtitle {
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 720px;
+  margin: 0 0 24px 0;
+}
+
+/* Search Row */
+.portfolio-search-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.portfolio-search-box {
+  display: flex;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: 9999px;
+  padding: 5px 6px 5px 20px;
+  max-width: 520px;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.16);
+}
+
+.portfolio-search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.92rem;
+  color: #18342F;
+  background: transparent;
+  padding: 6px 0;
+}
+
+.portfolio-search-box input::placeholder {
+  color: #9CA3AF;
+}
+
+.portfolio-search-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #DDB54A;
+  color: #18342F;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.portfolio-search-btn:hover {
+  background: #CBA23B;
+  transform: scale(1.05);
+}
+
+.btn-portfolio-write-review {
+  background: #DDB54A;
+  color: #18342F;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.btn-portfolio-write-review:hover {
+  background: #E5BE53;
+  transform: translateY(-1px);
+}
+
+/* ── 02. FILTER CHIPS BAR ──────────────────────────────────── */
+.portfolio-chips-section {
+  background: #F8F5EF;
+  padding: 22px 0 10px;
+  border-bottom: 1px solid #EAE6DC;
+}
+
+.portfolio-chips-list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scrollbar-width: thin;
+}
+
+.portfolio-chips-list::-webkit-scrollbar {
+  height: 4px;
+}
+
+.portfolio-chips-list::-webkit-scrollbar-thumb {
+  background: #D5D0C5;
+  border-radius: 4px;
+}
+
+.portfolio-chip-btn {
+  background: #FFFFFF;
+  border: 1px solid #D5D0C5;
+  color: #18342F;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 7px 18px;
+  border-radius: 9999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.portfolio-chip-btn:hover {
+  background: #F2EFE8;
+  border-color: #073B32;
+  color: #073B32;
+}
+
+.portfolio-chip-btn--active {
+  background: #073B32 !important;
+  color: #FFFFFF !important;
+  border-color: #073B32 !important;
+  box-shadow: 0 2px 8px rgba(7, 59, 50, 0.18);
+}
+
+/* ── 03. MAIN CONTENT CONTAINER ────────────────────────────── */
+.portfolio-main-content {
+  flex: 1;
+  padding: 34px 0 68px;
+}
+
+/* Universal Circle Arrow Button */
+.portfolio-circle-arrow-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #F8F5EF;
+  border: 1px solid #EAE6DC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #073B32;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.portfolio-circle-arrow-btn:hover {
+  background: #073B32;
+  color: #FFFFFF;
+  border-color: #073B32;
+  transform: translateX(2px);
+}
+
+/* ── 04. HORIZONTAL EDITORIAL CARDS (News, Events, Food, Transport, Reviews) ── */
+.portfolio-horizontal-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Common Horizontal Card Shell */
+.portfolio-news-card,
+.portfolio-event-card,
+.portfolio-food-card,
+.portfolio-transport-card,
+.portfolio-review-card {
+  background: #FFFFFF;
+  border: 1px solid #EAE6DC;
+  border-radius: 16px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  min-height: 175px;
+}
+
+.portfolio-news-card:hover,
+.portfolio-event-card:hover,
+.portfolio-food-card:hover,
+.portfolio-transport-card:hover,
+.portfolio-review-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(7, 59, 50, 0.08);
+}
+
+/* Left Image Links & Thumbnail */
+.news-card-thumb-link,
+.event-card-thumb-link,
+.food-card-thumb-link,
+.transport-card-thumb-link,
+.review-card-thumb-wrap {
+  width: 280px;
+  min-width: 280px;
+  background: #EAE6DC;
+  position: relative;
+  overflow: hidden;
+  display: block;
+}
+
+.news-card-thumb-img,
+.event-card-thumb-img,
+.food-card-thumb-img,
+.transport-card-thumb-img,
+.review-card-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-news-card:hover .news-card-thumb-img,
+.portfolio-event-card:hover .event-card-thumb-img,
+.portfolio-food-card:hover .food-card-thumb-img,
+.portfolio-transport-card:hover .transport-card-thumb-img,
+.portfolio-review-card:hover .review-card-thumb-img {
+  transform: scale(1.04);
+}
+
+/* Right Content Bodies */
+.news-card-body,
+.event-card-body,
+.food-card-body,
+.transport-card-body,
+.review-card-body {
+  padding: 22px 28px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+}
+
+/* Metadata Header (News) */
+.news-card-meta-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #62736D;
+  margin-bottom: 8px;
+}
+
+.news-category-badge {
+  background: #E8F5E9;
+  color: #1B5E20;
+  font-weight: 700;
+  font-size: 0.74rem;
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.meta-bullet {
+  color: #CBD5E1;
+}
+
+.news-meta-date,
+.news-meta-readtime {
+  font-weight: 500;
+}
+
+/* Titles */
+.news-card-title,
+.event-card-title,
+.food-card-title,
+.transport-card-title,
+.review-place-title {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 8px 0;
+  color: #18342F;
+}
+
+.news-card-title a,
+.event-card-title a,
+.food-card-title a,
+.transport-card-title a {
+  color: #18342F;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.news-card-title a:hover,
+.event-card-title a:hover,
+.food-card-title a:hover,
+.transport-card-title a:hover {
+  color: #073B32;
+}
+
+/* Summary text */
+.news-card-summary,
+.event-card-description {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #62736D;
+  margin: 0 0 14px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Footer Rows */
+.news-card-footer,
+.event-card-footer,
+.food-card-footer,
+.transport-card-footer,
+.review-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.news-source-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: #62736D;
+}
+
+.source-icon {
+  color: #9CA3AF;
+}
+
+/* Specific Event Card Styling */
+.event-card-date-badge {
+  display: inline-block;
+  background: #E8F5E9;
+  color: #1B5E20;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  margin-bottom: 8px;
+  width: fit-content;
+}
+
+.event-card-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.85rem;
+  color: #62736D;
+  margin-bottom: 8px;
+}
+
+.location-pin-icon {
+  color: #DDB54A;
+}
+
+/* Specific Food & Transport Card Meta */
+.food-meta-cuisine,
+.transport-meta-mode {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #62736D;
+}
+
+/* Specific Reviews Card Styling */
+.review-header-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.review-star-rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.review-place-category {
+  font-size: 0.85rem;
+  color: #62736D;
+  margin-bottom: 8px;
+}
+
+.review-quote-text {
+  font-size: 0.94rem;
+  font-style: italic;
+  color: #18342F;
+  line-height: 1.5;
+  margin: 0 0 12px 0;
+  padding-left: 12px;
+  border-left: 3px solid #DDB54A;
+}
+
+.review-author-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: #62736D;
+}
+
+.verified-check-icon {
+  color: #10B981;
+}
+
+/* ── 05. TRAVEL GUIDES 3-COLUMN VERTICAL GRID ─────────────── */
+.portfolio-guides-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.portfolio-guide-card {
+  background: #FFFFFF;
+  border: 1px solid #EAE6DC;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-guide-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(7, 59, 50, 0.09);
+}
+
+.guide-card-thumb-wrap {
+  position: relative;
+  height: 210px;
+  background: #EAE6DC;
+  overflow: hidden;
+}
+
+.guide-card-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-guide-card:hover .guide-card-thumb-img {
+  transform: scale(1.04);
+}
+
+.guide-card-bookmark-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 2;
+}
+
+.guide-card-bookmark-btn:hover {
+  transform: scale(1.1);
+}
+
+.guide-card-bookmark-btn--saved {
+  background: #073B32;
+}
+
+.guide-card-body {
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+}
+
+.guide-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0 0 14px 0;
+  color: #18342F;
+}
+
+.guide-card-title a {
+  color: #18342F;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.guide-card-title a:hover {
+  color: #073B32;
+}
+
+.guide-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.guide-meta-tag-line {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #62736D;
+}
+
+/* ── 06. LIVE TRAVEL ALERTS (FULL-WIDTH STACK) ─────────────── */
+.portfolio-alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.portfolio-alert-card {
+  background: #FFFFFF;
+  border: 1px solid #EAE6DC;
+  border-radius: 14px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-alert-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(7, 59, 50, 0.06);
+}
+
+.alert-card-left {
+  flex-shrink: 0;
+}
+
+.alert-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alert-icon-box--advisory {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+.alert-icon-box--traffic {
+  background: #D1FAE5;
+  color: #059669;
+}
+
+.alert-icon-box--weather {
+  background: #DBEAFE;
+  color: #2563EB;
+}
+
+.alert-card-content {
+  flex: 1;
+}
+
+.alert-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.alert-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #18342F;
+  margin: 0;
+}
+
+.alert-severity-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  text-transform: capitalize;
+}
+
+.alert-badge--advisory {
+  background: #FEF3C7;
+  color: #B45309;
+}
+
+.alert-badge--update {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.alert-badge--weather {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+.alert-badge--reopened {
+  background: #DCFCE7;
+  color: #15803D;
+}
+
+.alert-card-description {
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: #62736D;
+  margin: 0 0 8px 0;
+}
+
+.alert-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: #9CA3AF;
+}
+
+.alert-card-action {
+  flex-shrink: 0;
+  color: #62736D;
+}
+
+.alert-card-arrow {
+  transition: transform 0.2s ease;
+}
+
+.portfolio-alert-card:hover .alert-card-arrow {
+  transform: translateX(4px);
+  color: #073B32;
+}
+
+/* ── 07. EMPTY STATE ───────────────────────────────────────── */
+.portfolio-empty-state {
+  text-align: center;
+  padding: 64px 20px;
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px dashed #D5D0C5;
+  margin: 20px 0;
+}
+
+.portfolio-empty-icon {
+  color: #9CA3AF;
+  margin-bottom: 14px;
+}
+
+.portfolio-empty-state h3 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: #18342F;
+  margin: 0 0 8px 0;
+}
+
+.portfolio-empty-state p {
+  font-size: 0.95rem;
+  color: #62736D;
+  margin: 0 0 20px 0;
+}
+
+.btn-portfolio-reset {
+  background: #073B32;
+  color: #FFFFFF;
+  border: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 9px 20px;
+  border-radius: 9999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-portfolio-reset:hover {
+  background: #052C26;
+}
+
+/* ── 08. RESPONSIVE MEDIA QUERIES ──────────────────────────── */
+@media (max-width: 992px) {
+  .portfolio-guides-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .portfolio-hero-section {
+    padding: 88px 0 42px;
+  }
+
+  .portfolio-hero-title {
+    font-size: 2.1rem;
+  }
+
+  .portfolio-news-card,
+  .portfolio-event-card,
+  .portfolio-food-card,
+  .portfolio-transport-card,
+  .portfolio-review-card {
+    flex-direction: column;
+  }
+
+  .news-card-thumb-link,
+  .event-card-thumb-link,
+  .food-card-thumb-link,
+  .transport-card-thumb-link,
+  .review-card-thumb-wrap {
+    width: 100%;
+    min-width: unset;
+    height: 200px;
+  }
+
+  .portfolio-guides-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-alert-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .alert-card-action {
+    display: none;
+  }
+}

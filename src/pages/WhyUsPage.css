@@ -1,0 +1,1064 @@
+/* ============================================================
+   Why Us Page — MangaloreTravells.com
+   Designed based on the approved premium reference layout
+   Tokens: #073B35 forest green, #D4AF55 muted gold,
+   #F7F3EA warm cream, #FAF8F3 light ivory, #103C35 text
+   ============================================================ */
+
+.why-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #F7F3EA;
+  color: #103C35;
+  overflow-x: clip;
+}
+
+/* ── Global Container ───────────────────────────────────────── */
+.why-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 48px);
+}
+
+/* ── 01. SECTION ONE: Cinematic Hero ────────────────────────── */
+.why-hero {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+  padding-top: 110px;
+  padding-bottom: 72px;
+  color: #F7F5EF;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.why-hero__bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 36%;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.why-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 46, 40, 0.94) 0%,
+    rgba(7, 59, 53, 0.88) 42%,
+    rgba(5, 46, 40, 0.45) 75%,
+    rgba(4, 28, 24, 0.25) 100%
+  );
+  backdrop-filter: blur(0.5px);
+}
+
+.why-hero__container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* Breadcrumbs */
+.why-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: rgba(247, 245, 239, 0.75);
+  margin-bottom: 20px;
+}
+
+.why-breadcrumb-link {
+  color: rgba(247, 245, 239, 0.85);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.why-breadcrumb-link:hover {
+  color: #D4AF55;
+}
+
+.why-breadcrumb-sep {
+  opacity: 0.5;
+}
+
+.why-breadcrumb-current {
+  color: #D4AF55;
+  font-weight: 500;
+}
+
+/* Eyebrow */
+.why-hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #D4AF55;
+  margin-bottom: 14px;
+}
+
+.why-hero__eyebrow-dash {
+  width: 22px;
+  height: 2.5px;
+  background-color: #D4AF55;
+  border-radius: 2px;
+}
+
+/* Heading */
+.why-hero__title {
+  font-family: var(--font-serif);
+  font-size: clamp(38px, 4.5vw, 60px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: #F7F5EF;
+  margin: 0 0 16px 0;
+  max-width: 760px;
+}
+
+.why-hero__title-sub {
+  display: block;
+  font-weight: 400;
+}
+
+.why-hero__title-sub em {
+  font-style: italic;
+  font-family: var(--font-serif);
+  color: #D4AF55;
+  font-weight: 500;
+}
+
+.why-hero__desc {
+  font-family: var(--font-sans);
+  font-size: clamp(14.5px, 1.25vw, 16.5px);
+  line-height: 1.62;
+  color: rgba(247, 245, 239, 0.9);
+  max-width: 620px;
+  margin: 0 0 clamp(24px, 3vw, 36px) 0;
+}
+
+/* Hero CTA Buttons */
+.why-hero__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.why-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #D4AF55 0%, #C29A38 100%);
+  color: #052E29;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 11px 26px;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(212, 175, 85, 0.35);
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  text-decoration: none;
+}
+
+.why-btn-primary:hover {
+  background: linear-gradient(135deg, #E2BC62 0%, #D4AF55 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 85, 0.45);
+}
+
+.why-btn-arrow {
+  transition: transform 0.2s ease;
+}
+
+.why-btn-primary:hover .why-btn-arrow {
+  transform: translateX(4px);
+}
+
+.why-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  color: #F7F5EF;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 10px 24px;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.why-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.18);
+  border-color: #D4AF55;
+  color: #D4AF55;
+  transform: translateY(-2px);
+}
+
+/* Gentle Curved Bottom Divider */
+.why-hero__curve-divider {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 48px;
+  z-index: 3;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.why-hero__curve-divider svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── 02. SECTION TWO: Our Story ─────────────────────────────── */
+.why-story-section {
+  position: relative;
+  padding: clamp(52px, 6vw, 76px) 0;
+  background-color: #F7F3EA;
+}
+
+.why-story-layout {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
+.why-story-content {
+  position: relative;
+}
+
+.why-section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8C7335;
+  margin-bottom: 12px;
+}
+
+.why-eyebrow-dash {
+  width: 20px;
+  height: 2px;
+  background-color: #D4AF55;
+  border-radius: 2px;
+}
+
+.why-section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 3.6vw, 46px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #103C35;
+  margin: 0 0 16px 0;
+}
+
+.why-section-title-sub {
+  display: block;
+  font-weight: 400;
+}
+
+.why-story-desc {
+  font-family: var(--font-sans);
+  font-size: clamp(14.5px, 1.2vw, 16px);
+  line-height: 1.65;
+  color: #52635E;
+  margin: 0 0 16px 0;
+  max-width: 500px;
+}
+
+.why-story-tagline {
+  font-family: var(--font-serif);
+  font-size: 16.5px;
+  font-style: italic;
+  font-weight: 500;
+  color: #8C7335;
+  margin: 0 0 28px 0;
+}
+
+.why-outline-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 1.5px solid #103C35;
+  color: #103C35;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.why-outline-cta:hover {
+  background: #103C35;
+  color: #FFFFFF;
+  border-color: #103C35;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(16, 60, 53, 0.2);
+}
+
+.why-outline-arrow {
+  transition: transform 0.22s ease;
+}
+
+.why-outline-cta:hover .why-outline-arrow {
+  transform: translateX(4px);
+}
+
+.why-story-watermark {
+  position: absolute;
+  left: -20px;
+  bottom: -30px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Right Story Photo Card */
+.why-story-media-wrap {
+  position: relative;
+}
+
+.why-story-photo-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #EDE6D8;
+  box-shadow: 
+    0 8px 24px rgba(7, 59, 53, 0.08),
+    0 20px 40px rgba(7, 59, 53, 0.06);
+  background: #E8ECE6;
+  transition: transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
+              box-shadow 0.4s ease;
+}
+
+.why-story-photo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+    0 12px 30px rgba(7, 59, 53, 0.12),
+    0 24px 50px rgba(7, 59, 53, 0.08);
+}
+
+.why-story-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.why-story-photo-card:hover .why-story-img {
+  transform: scale(1.025);
+}
+
+/* ── 03. SECTION THREE: Why Choose MangaloreTravells ────────── */
+.why-benefits-section {
+  position: relative;
+  padding: clamp(56px, 6vw, 76px) 0;
+  color: #F7F5EF;
+  overflow: hidden;
+}
+
+.why-benefits-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 30%;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.why-benefits-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(6, 45, 40, 0.94) 0%,
+    rgba(7, 59, 53, 0.90) 50%,
+    rgba(6, 45, 40, 0.96) 100%
+  );
+  backdrop-filter: blur(1.5px);
+}
+
+.why-benefits__container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Header */
+.why-benefits-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto clamp(36px, 4vw, 48px) auto;
+}
+
+.why-benefits-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #D4AF55;
+  margin-bottom: 10px;
+}
+
+.why-benefits-eyebrow-dash {
+  width: 20px;
+  height: 2px;
+  background-color: #D4AF55;
+  border-radius: 2px;
+}
+
+.why-benefits-title {
+  font-family: var(--font-serif);
+  font-size: clamp(34px, 3.8vw, 46px);
+  font-weight: 600;
+  color: #F7F5EF;
+  margin: 0 0 12px 0;
+  line-height: 1.15;
+}
+
+.why-benefits-subtitle {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(247, 245, 239, 0.85);
+  margin: 0;
+}
+
+/* 6 Benefit Cards in a 3-column, 2-row grid */
+.why-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.why-benefit-card {
+  background: #FAF8F3;
+  border-radius: 14px;
+  border: 1px solid rgba(237, 230, 216, 0.8);
+  padding: 22px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  box-shadow: 
+    0 6px 16px rgba(0, 0, 0, 0.15),
+    0 1px 3px rgba(0, 0, 0, 0.08);
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+              border-color 0.3s ease,
+              box-shadow 0.35s ease;
+}
+
+.why-benefit-card:hover {
+  transform: translateY(-5px);
+  border-color: #D4AF55;
+  box-shadow: 
+    0 12px 28px rgba(0, 0, 0, 0.25),
+    0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.why-benefit-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #F2EDE3;
+  border: 1px solid #E2DDD1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.why-benefit-icon {
+  color: #D4AF55;
+}
+
+.why-benefit-body {
+  flex: 1;
+}
+
+.why-benefit-name {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  font-weight: 700;
+  color: #103C35;
+  margin: 0 0 6px 0;
+  line-height: 1.25;
+}
+
+.why-benefit-desc {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.55;
+  color: #52635E;
+  margin: 0;
+}
+
+/* ── 04. SECTION FOUR: Authentic Travel Experiences ─────────── */
+.why-exp-section {
+  position: relative;
+  padding: clamp(52px, 6vw, 76px) 0;
+  background-color: #F7F3EA;
+}
+
+.why-exp-layout {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  gap: clamp(28px, 4vw, 52px);
+  align-items: center;
+}
+
+.why-exp-desc {
+  font-family: var(--font-sans);
+  font-size: clamp(14.5px, 1.2vw, 15.5px);
+  line-height: 1.62;
+  color: #52635E;
+  margin: 0 0 24px 0;
+}
+
+.why-text-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: #103C35;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.why-text-cta:hover {
+  color: #D4AF55;
+}
+
+.why-text-cta-arrow {
+  transition: transform 0.2s ease;
+}
+
+.why-text-cta:hover .why-text-cta-arrow {
+  transform: translateX(4px);
+}
+
+/* 3 Photographic Cards */
+.why-exp-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.why-exp-photo-card {
+  position: relative;
+  aspect-ratio: 16 / 13;
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  border: 1px solid #EDE6D8;
+  box-shadow: 
+    0 6px 18px rgba(7, 59, 53, 0.08),
+    0 1px 3px rgba(0, 0, 0, 0.04);
+  display: flex;
+  align-items: flex-end;
+  padding: 16px;
+  background-color: #073B35;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+              border-color 0.3s ease,
+              box-shadow 0.35s ease;
+}
+
+.why-exp-photo-card:hover {
+  transform: translateY(-6px);
+  border-color: #D4AF55;
+  box-shadow: 
+    0 12px 28px rgba(7, 59, 53, 0.16),
+    0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.why-exp-card__media {
+  position: absolute;
+  inset: 0;
+}
+
+.why-exp-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.why-exp-photo-card:hover .why-exp-card__img {
+  transform: scale(1.035);
+}
+
+.why-exp-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.05) 0%,
+    rgba(4, 30, 26, 0.45) 55%,
+    rgba(4, 28, 24, 0.92) 100%
+  );
+}
+
+.why-exp-card__footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.why-exp-card__icon {
+  color: #D4AF55;
+  flex-shrink: 0;
+}
+
+.why-exp-card__title {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+  letter-spacing: 0.01em;
+}
+
+/* ── 05. SECTION FIVE: Your Journey in Four Simple Steps ────── */
+.why-steps-section {
+  position: relative;
+  padding: clamp(52px, 6vw, 76px) 0;
+  background-color: #FAF8F3;
+  border-top: 1px solid rgba(237, 230, 216, 0.6);
+  border-bottom: 1px solid rgba(237, 230, 216, 0.6);
+}
+
+.why-steps-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto clamp(36px, 4vw, 52px) auto;
+}
+
+.why-steps-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8C7335;
+  margin-bottom: 10px;
+}
+
+.why-steps-title {
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 3.6vw, 44px);
+  font-weight: 600;
+  color: #103C35;
+  margin: 0;
+  line-height: 1.15;
+}
+
+/* Horizontal Timeline */
+.why-steps-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  position: relative;
+}
+
+.why-step-item {
+  position: relative;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Dotted Connecting Line */
+.why-step-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 26px;
+  left: calc(50% + 30px);
+  right: calc(-50% + 30px);
+  height: 2px;
+  border-top: 2px dotted #D4AF55;
+  opacity: 0.6;
+  z-index: 1;
+}
+
+.why-step-node {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 16px;
+}
+
+.why-step-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #073B35;
+  border: 2px solid #D4AF55;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #D4AF55;
+  box-shadow: 0 4px 14px rgba(7, 59, 53, 0.25);
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.why-step-item:hover .why-step-circle {
+  transform: scale(1.08);
+  background: #052E29;
+}
+
+.why-step-text {
+  max-width: 240px;
+}
+
+.why-step-heading {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 700;
+  color: #103C35;
+  margin: 0 0 6px 0;
+  line-height: 1.3;
+}
+
+.why-step-desc {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+  color: #52635E;
+  margin: 0;
+}
+
+/* ── 06. SECTION SIX: Final Conversion CTA ──────────────────── */
+.why-cta-section {
+  position: relative;
+  padding: clamp(52px, 6vw, 76px) 0;
+  background-color: #F7F3EA;
+}
+
+.why-cta-card {
+  position: relative;
+  background: #073B35;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 
+    0 12px 32px rgba(7, 59, 53, 0.18),
+    0 2px 6px rgba(0, 0, 0, 0.06);
+  display: grid;
+  grid-template-columns: 46% 54%;
+  min-height: 270px;
+}
+
+.why-cta-media {
+  position: relative;
+  height: 100%;
+  min-height: 240px;
+  overflow: hidden;
+}
+
+.why-cta-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.why-cta-media-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.15) 0%,
+    rgba(7, 59, 53, 0.4) 100%
+  );
+}
+
+.why-cta-curve {
+  position: absolute;
+  left: 45.5%;
+  top: 0;
+  bottom: 0;
+  width: 40px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.why-cta-curve svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.why-cta-content {
+  position: relative;
+  z-index: 3;
+  padding: clamp(28px, 4vw, 44px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #F7F5EF;
+}
+
+.why-cta-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #D4AF55;
+  margin-bottom: 8px;
+}
+
+.why-cta-eyebrow-dash {
+  width: 18px;
+  height: 2px;
+  background-color: #D4AF55;
+  border-radius: 2px;
+}
+
+.why-cta-title {
+  font-family: var(--font-serif);
+  font-size: clamp(28px, 3.2vw, 40px);
+  font-weight: 600;
+  color: #FFFFFF;
+  margin: 0 0 10px 0;
+  line-height: 1.15;
+}
+
+.why-cta-title-sub {
+  display: block;
+  font-weight: 400;
+}
+
+.why-cta-desc {
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: rgba(247, 245, 239, 0.85);
+  margin: 0 0 24px 0;
+  max-width: 460px;
+}
+
+.why-cta-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.why-cta-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #D4AF55 0%, #C29A38 100%);
+  color: #052E29;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(212, 175, 85, 0.35);
+  transition: all 0.25s ease;
+}
+
+.why-cta-btn-primary:hover {
+  background: linear-gradient(135deg, #E2BC62 0%, #D4AF55 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(212, 175, 85, 0.45);
+}
+
+.why-cta-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 9px 22px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.why-cta-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: #D4AF55;
+  color: #D4AF55;
+  transform: translateY(-2px);
+}
+
+/* ── Responsive Breakpoints ─────────────────────────────────── */
+
+/* Tablets (768px – 1024px) */
+@media (max-width: 1024px) {
+  .why-story-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .why-benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-exp-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .why-exp-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .why-cta-card {
+    grid-template-columns: 1fr;
+  }
+
+  .why-cta-media {
+    min-height: 200px;
+  }
+
+  .why-cta-curve {
+    display: none;
+  }
+}
+
+/* Mobile Devices (< 768px) */
+@media (max-width: 767px) {
+  .why-hero {
+    min-height: auto;
+    padding-top: 92px;
+    padding-bottom: 44px;
+  }
+
+  .why-hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .why-btn-primary,
+  .why-btn-secondary {
+    justify-content: center;
+  }
+
+  .why-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-exp-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-steps-timeline {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .why-step-item {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 16px;
+  }
+
+  .why-step-item:not(:last-child)::after {
+    top: 52px;
+    left: 25px;
+    right: auto;
+    width: 2px;
+    height: calc(100% - 20px);
+    border-top: none;
+    border-left: 2px dotted #D4AF55;
+  }
+
+  .why-step-text {
+    max-width: none;
+  }
+
+  .why-cta-content {
+    padding: 24px 20px;
+  }
+
+  .why-cta-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .why-cta-btn-primary,
+  .why-cta-btn-secondary {
+    justify-content: center;
+  }
+}
+
+/* Ultra Small Screens (< 360px) */
+@media (max-width: 360px) {
+  .why-hero__title {
+    font-size: 30px;
+  }
+
+  .why-section-title {
+    font-size: 28px;
+  }
+}
+
+/* Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  .why-hero-card,
+  .why-story-photo-card,
+  .why-story-img,
+  .why-benefit-card,
+  .why-exp-photo-card,
+  .why-exp-card__img,
+  .why-step-circle,
+  .why-btn-primary,
+  .why-btn-secondary,
+  .why-cta-btn-primary,
+  .why-cta-btn-secondary {
+    transition: none !important;
+    animation: none !important;
+  }
+}

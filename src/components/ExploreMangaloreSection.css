@@ -1,0 +1,669 @@
+/* ============================================================
+   Explore Mangalore Section — MangaloreTravells.com
+   Reference Design: Warm ivory background (#F7F5EF),
+   masked coastal lighthouse photo upper-right,
+   78% category card grid + 22% Explore by Interest sidebar,
+   practical travel info bar, and dual action CTAs.
+   ============================================================ */
+
+.explore-mangalore-section {
+  position: relative;
+  width: 100%;
+  padding: 110px 0 100px;
+  background-color: #F7F5EF;
+  color: #102B29;
+  overflow: hidden;
+  border-top: 1px solid #ECEAE3;
+}
+
+/* ── Section Container ──────────────────────────────────────── */
+.explore-mangalore-container {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 56px);
+}
+
+/* ── Upper-Right Masked Coastal Lighthouse Backdrop ─────────── */
+.mangalore-bg-wrap {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 58%;
+  height: 380px;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.mangalore-bg-lighthouse {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('/src/assets/mangalore-lighthouse-bg.jpg');
+  background-size: cover;
+  background-position: right top;
+  background-repeat: no-repeat;
+  opacity: 0.95;
+  /* Natural mask blending into #F7F5EF background */
+  mask-image: 
+    linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.6) 45%, transparent 92%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.6) 65%, transparent 100%);
+  mask-composite: intersect;
+  -webkit-mask-image: 
+    linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.6) 45%, transparent 92%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.6) 65%, transparent 100%);
+  -webkit-mask-composite: source-in;
+}
+
+.mangalore-bg-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    #F7F5EF 0%,
+    rgba(247, 245, 239, 0.85) 45%,
+    rgba(247, 245, 239, 0.2) 100%
+  );
+  pointer-events: none;
+}
+
+/* ── Section Heading ────────────────────────────────────────── */
+.mangalore-heading-wrap {
+  position: relative;
+  z-index: 4;
+  max-width: 680px;
+  margin-bottom: 44px;
+}
+
+.mangalore-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: var(--text-eyebrow);
+  font-weight: 700;
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-heading-light);
+  margin-bottom: 16px;
+}
+
+.mangalore-eyebrow__dash {
+  width: 26px;
+  height: 3px;
+  background-color: var(--color-gold-accent);
+  border-radius: 2px;
+}
+
+.mangalore-h2 {
+  font-family: var(--font-serif);
+  font-size: var(--text-section-h2);
+  font-weight: 600;
+  line-height: var(--lh-heading);
+  color: var(--color-heading-light);
+  letter-spacing: var(--ls-heading);
+  margin-bottom: 14px;
+}
+
+.mangalore-h2__sub {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: var(--text-subheading-h3);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--color-heading-light);
+  margin-top: 4px;
+  letter-spacing: -0.01em;
+}
+
+.mangalore-desc {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: var(--lh-body);
+  color: var(--color-body-light);
+  max-width: 580px;
+}
+
+/* ── Two-Part Desktop Layout ────────────────────────────────── */
+.mangalore-content-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  width: 100%;
+}
+
+.mangalore-grid-area {
+  flex: 0 0 77%;
+  width: 77%;
+  min-width: 0;
+}
+
+.mangalore-sidebar-area {
+  flex: 0 0 calc(23% - 22px);
+  width: calc(23% - 22px);
+  position: sticky;
+  top: 90px;
+}
+
+/* ── Main Category Grid: 3 columns x 2 rows initially ──────── */
+.mangalore-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  width: 100%;
+  transition: all 0.4s ease;
+}
+
+/* ── Tourism Category Card ──────────────────────────────────── */
+.tourism-cat-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 200px;
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  background-color: #1a332f;
+  box-shadow: 0 6px 20px rgba(16, 43, 41, 0.08);
+  transition: 
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  outline: none;
+}
+
+.tourism-cat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 36px rgba(7, 59, 53, 0.18);
+}
+
+.tourism-cat-card:focus-visible {
+  outline: 2px solid #C9E66B;
+  outline-offset: 3px;
+}
+
+/* Background Image Wrap */
+.tourism-cat-card__img-wrap {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.tourism-cat-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.tourism-cat-card:hover .tourism-cat-card__img {
+  transform: scale(1.05);
+}
+
+/* Bottom Dark Gradient for Legibility */
+.tourism-cat-card__gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(10, 28, 26, 0.94) 0%,
+    rgba(10, 28, 26, 0.62) 48%,
+    rgba(10, 28, 26, 0.12) 80%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Text Content Overlay */
+.tourism-cat-card__content {
+  position: absolute;
+  bottom: 14px;
+  left: 16px;
+  right: 50px;
+  z-index: 2;
+  color: #FFFFFF;
+  pointer-events: none;
+}
+
+.tourism-cat-card__icon-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.tourism-cat-card__icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold-accent);
+  flex-shrink: 0;
+}
+
+.tourism-cat-card__title {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-title);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.tourism-cat-card__desc {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-desc);
+  font-weight: 400;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.9);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+/* Circular Arrow Navigation Button */
+.tourism-cat-card__arrow-btn {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  z-index: 2;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #102B29;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.tourism-cat-card:hover .tourism-cat-card__arrow-btn {
+  background: #C9E66B;
+  color: #073B35;
+  transform: scale(1.08) translateX(2px);
+}
+
+/* ── Expand Categories Button Wrap ──────────────────────────── */
+.mangalore-expand-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.mangalore-expand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 24px;
+  background: #FFFFFF;
+  border: 1px solid #DFE5DD;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  color: #073B35;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(16, 43, 41, 0.04);
+  transition: all 0.22s ease;
+}
+
+.mangalore-expand-btn:hover {
+  background: #F1F4EE;
+  border-color: #073B35;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(7, 59, 53, 0.08);
+}
+
+/* ── Explore by Interest Sidebar ────────────────────────────── */
+.explore-by-interest {
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #DFE5DD;
+  border-radius: 16px;
+  padding: 18px 16px;
+  box-shadow: 0 4px 20px rgba(16, 43, 41, 0.04);
+}
+
+.explore-by-interest__header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #EFEFE8;
+  margin-bottom: 6px;
+}
+
+.explore-by-interest__header-icon {
+  color: #073B35;
+  display: flex;
+  align-items: center;
+}
+
+.explore-by-interest__title {
+  font-family: var(--font-sans);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #102B29;
+  letter-spacing: -0.01em;
+}
+
+.explore-by-interest__list {
+  display: flex;
+  flex-direction: column;
+}
+
+.explore-by-interest__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 8px;
+  border-bottom: 1px solid #F5F7F3;
+  text-decoration: none;
+  color: #102B29;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.explore-by-interest__item:last-child {
+  border-bottom: none;
+}
+
+.explore-by-interest__item:hover {
+  background-color: #F4F7F2;
+  color: #073B35;
+  padding-left: 12px;
+}
+
+.explore-by-interest__item-left {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.explore-by-interest__item-icon {
+  color: #073B35;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.explore-by-interest__item:hover .explore-by-interest__item-icon {
+  transform: scale(1.1);
+}
+
+.explore-by-interest__item-name {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.explore-by-interest__item-arrow {
+  color: #7A8A85;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.explore-by-interest__item:hover .explore-by-interest__item-arrow {
+  color: #073B35;
+  transform: translateX(3px);
+}
+
+.explore-by-interest__footer {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #EFEFE8;
+}
+
+.explore-by-interest__view-all-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  padding: 8px 12px;
+  background: transparent;
+  border: 1px dashed #C0CDC6;
+  border-radius: 8px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: #073B35;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.explore-by-interest__view-all-btn:hover {
+  background: #F1F5EF;
+  border-color: #073B35;
+}
+
+/* ── Practical Travel Information Bar ───────────────────────── */
+.travel-info-bar {
+  margin-top: 48px;
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #DFE5DD;
+  border-radius: 16px;
+  padding: 16px 28px;
+  box-shadow: 0 4px 18px rgba(16, 43, 41, 0.04);
+}
+
+.travel-info-bar__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  width: 100%;
+}
+
+.travel-info-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.travel-info-item:hover {
+  background-color: #F6F8F4;
+  transform: translateY(-2px);
+}
+
+.travel-info-item__icon-wrap {
+  flex-shrink: 0;
+  color: #073B35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(145deg, #FFFFFF 0%, #EFF5EA 55%, #DCEBD8 100%);
+  border: 1px solid rgba(7, 59, 53, 0.12);
+  border-radius: 11px;
+  box-shadow: 
+    0 4px 12px rgba(7, 59, 53, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.04),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -2px 3px rgba(7, 59, 53, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.travel-info-item:hover .travel-info-item__icon-wrap {
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 8px 18px rgba(7, 59, 53, 0.15), inset 0 1px 1px #FFFFFF;
+}
+
+.travel-info-item__icon {
+  filter: drop-shadow(0 2px 3px rgba(7, 59, 53, 0.25));
+}
+
+.travel-info-item__text {
+  min-width: 0;
+}
+
+.travel-info-item__title {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 700;
+  color: #102B29;
+  line-height: 1.25;
+  margin-bottom: 3px;
+}
+
+.travel-info-item__sub {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 400;
+  color: #53635E;
+  line-height: 1.35;
+}
+
+/* ── Bottom Call-to-Actions ─────────────────────────────────── */
+.mangalore-bottom-ctas {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 44px;
+  width: 100%;
+}
+
+.mangalore-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 14px 34px;
+  border-radius: 9999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  min-height: 48px;
+}
+
+.mangalore-btn--primary {
+  background: linear-gradient(135deg, #073B35 0%, #0e5440 100%);
+  color: #FFFFFF;
+  border: none;
+  box-shadow: 0 8px 24px rgba(7, 59, 53, 0.2);
+}
+
+.mangalore-btn--primary:hover {
+  background: linear-gradient(135deg, #0b4e47 0%, #136950 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(7, 59, 53, 0.28);
+}
+
+.mangalore-btn--secondary {
+  background: transparent;
+  color: #102B29;
+  border: 1.5px solid #102B29;
+}
+
+.mangalore-btn--secondary:hover {
+  background: #102B29;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(16, 43, 41, 0.15);
+}
+
+.mangalore-btn__arrow {
+  transition: transform 0.2s ease;
+}
+
+.mangalore-btn:hover .mangalore-btn__arrow {
+  transform: translateX(4px);
+}
+
+/* ── Responsive Breakpoints ─────────────────────────────────── */
+@media (max-width: 1200px) {
+  .mangalore-grid-area {
+    flex: 0 0 74%;
+    width: 74%;
+  }
+
+  .mangalore-sidebar-area {
+    flex: 0 0 calc(26% - 22px);
+    width: calc(26% - 22px);
+  }
+
+  .mangalore-cat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .travel-info-bar__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .mangalore-content-layout {
+    flex-direction: column;
+  }
+
+  .mangalore-grid-area {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .mangalore-sidebar-area {
+    flex: 1 1 100%;
+    width: 100%;
+    position: static;
+    margin-top: 24px;
+  }
+
+  .mangalore-bg-wrap {
+    width: 80%;
+    height: 320px;
+    opacity: 0.6;
+  }
+}
+
+@media (max-width: 640px) {
+  .explore-mangalore-section {
+    padding: 70px 0 60px;
+  }
+
+  .mangalore-cat-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .tourism-cat-card {
+    height: 180px;
+  }
+
+  .travel-info-bar__grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .travel-info-bar {
+    padding: 14px 16px;
+    margin-top: 32px;
+  }
+
+  .mangalore-bottom-ctas {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .mangalore-btn {
+    width: 100%;
+  }
+}

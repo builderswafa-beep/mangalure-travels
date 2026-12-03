@@ -1,0 +1,1345 @@
+/* ============================================================
+   ContactPage.css — MangaloreTravells.com
+   Premium Contact Us Page Styling
+   Color System: Forest Green (#073B35), Soft Sage (#E4EEEA),
+                 Warm Cream (#F7F4EC), Ivory (#FAF8F3), Gold (#D4AF55)
+   ============================================================ */
+
+.contact-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    #E4EEEA 0%,
+    #EDF2EE 28%,
+    #F7F4EC 65%,
+    #FAF8F3 100%
+  );
+  color: #102F29;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  position: relative;
+}
+
+/* Ensure Navbar on Contact Page is solid Forest Green */
+.contact-page .navbar {
+  background: #073B35 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.18) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.contact-page .navbar--scrolled {
+  background: rgba(5, 45, 39, 0.94) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+}
+
+/* Common Container */
+.contact-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 48px);
+}
+
+/* ============================================================
+   01. HERO SECTION: Two-Column Header
+   ============================================================ */
+.contact-hero {
+  position: relative;
+  padding-top: clamp(110px, 12vw, 140px);
+  padding-bottom: clamp(32px, 4vw, 48px);
+  overflow: hidden;
+}
+
+/* Very subtle background ambient wave near top right */
+.contact-hero::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -100px;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 221, 213, 0.45) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.contact-hero__container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 64px);
+}
+
+/* Breadcrumbs */
+.contact-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #65736E;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.contact-breadcrumb-link {
+  color: #073B35;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.contact-breadcrumb-link:hover {
+  color: #D4AF55;
+}
+
+.contact-breadcrumb-sep {
+  color: #9BA9A3;
+}
+
+.contact-breadcrumb-current {
+  color: #65736E;
+  font-weight: 500;
+}
+
+/* Eyebrow */
+.contact-hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #073B35;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  width: fit-content;
+}
+
+.contact-hero__eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #D4AF55;
+  box-shadow: 0 0 8px rgba(212, 175, 85, 0.5);
+}
+
+/* H1 Title */
+.contact-hero__title {
+  font-family: var(--font-serif);
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 1.05;
+  color: #073B35;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  margin-bottom: 6px;
+}
+
+/* Wavy gold accent */
+.contact-hero__wave-accent {
+  margin-bottom: 18px;
+  line-height: 0;
+}
+
+/* Description */
+.contact-hero__desc {
+  font-size: clamp(15px, 1.4vw, 17px);
+  line-height: 1.65;
+  color: #52625B;
+  max-width: 520px;
+}
+
+/* Right Media Column — 1:1 Aspect Ratio Photo Card */
+.contact-hero__media-col {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.contact-hero__photo-card {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 1 / 1;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 16px 36px rgba(7, 59, 53, 0.14), 0 4px 12px rgba(7, 59, 53, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  background: #FAF8F3;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.contact-hero__photo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 44px rgba(7, 59, 53, 0.18);
+}
+
+.contact-hero__photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transform: scale(1.04);
+  transition: transform 0.6s ease;
+}
+
+.contact-hero__photo-card:hover .contact-hero__photo-img {
+  transform: scale(1.08);
+}
+
+.contact-hero__photo-badge {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(7, 59, 53, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #FFFDF9;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  border: 1px solid rgba(212, 175, 85, 0.35);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+}
+
+.contact-hero__badge-icon {
+  color: #D4AF55;
+}
+
+/* ============================================================
+   02. INTERACTIVE TRAVEL SERVICE STRIP
+   ============================================================ */
+.contact-service-strip-sec {
+  margin-top: 10px;
+  margin-bottom: clamp(36px, 4.5vw, 56px);
+  position: relative;
+  z-index: 2;
+}
+
+.contact-service-strip {
+  background: #FFFFFF;
+  border: 1px solid #DFE5DE;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(7, 59, 53, 0.05);
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.contact-service-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 14px;
+  background: transparent;
+  border: none;
+  border-right: 1px solid #EBEFEA;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: #102F29;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  outline: none;
+}
+
+.contact-service-item:last-child {
+  border-right: none;
+}
+
+.contact-service-item:hover {
+  background: #F4FAF6;
+  color: #073B35;
+}
+
+.contact-service-item--active {
+  background: #EAF4EE;
+  color: #073B35;
+  font-weight: 700;
+  box-shadow: inset 0 -3px 0 #D4AF55;
+}
+
+.contact-service-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #EEF4F0;
+  color: #073B35;
+  transition: all 0.22s ease;
+  flex-shrink: 0;
+}
+
+.contact-service-item:hover .contact-service-icon-box {
+  background: #D4AF55;
+  color: #052D27;
+}
+
+.contact-service-item--active .contact-service-icon-box {
+  background: #073B35;
+  color: #D4AF55;
+}
+
+.contact-service-label {
+  white-space: nowrap;
+}
+
+/* ============================================================
+   03. ENQUIRY FORM & CONTACT INFO SECTION (2 COLUMNS)
+   ============================================================ */
+.contact-main-section {
+  position: relative;
+  z-index: 2;
+  margin-bottom: clamp(40px, 5vw, 64px);
+  scroll-margin-top: 100px;
+}
+
+.contact-main-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1.05fr);
+  gap: clamp(24px, 3.5vw, 36px);
+  align-items: stretch;
+}
+
+/* Left Card: Travel Enquiry Form */
+.contact-form-card {
+  background: #FFFDFA;
+  border: 1px solid #DFE5DE;
+  border-radius: 24px;
+  padding: clamp(28px, 4vw, 44px) clamp(22px, 3.5vw, 38px);
+  box-shadow: 0 10px 32px rgba(7, 59, 53, 0.05);
+  position: relative;
+}
+
+.contact-form__header {
+  margin-bottom: 26px;
+}
+
+.contact-form__title {
+  font-family: var(--font-serif);
+  font-size: clamp(26px, 2.5vw, 32px);
+  color: #073B35;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+.contact-form__subtitle {
+  font-size: 14.5px;
+  color: #65736E;
+  line-height: 1.5;
+}
+
+/* 2-Column Fields Grid */
+.contact-fields-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 20px;
+  margin-bottom: 26px;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-field--full {
+  grid-column: 1 / -1;
+}
+
+.contact-field__label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #102F29;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.contact-field__req {
+  color: #C0392B;
+  font-weight: 700;
+}
+
+/* Input Wrappers & Outline Icons */
+.contact-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.contact-input-wrap--textarea {
+  align-items: flex-start;
+}
+
+.contact-input-icon {
+  position: absolute;
+  left: 14px;
+  color: #073B35;
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.contact-input-icon--top {
+  top: 14px;
+}
+
+.contact-input,
+.contact-select,
+.contact-textarea {
+  width: 100%;
+  height: 50px;
+  padding: 12px 14px 12px 42px;
+  border: 1.5px solid #DCE3DC;
+  border-radius: 12px;
+  background: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: #102F29;
+  transition: all 0.22s ease;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.contact-select {
+  cursor: pointer;
+  padding-right: 32px;
+  line-height: normal;
+}
+
+.contact-input--date {
+  cursor: pointer;
+}
+
+.contact-textarea {
+  height: auto;
+  min-height: 96px;
+  padding: 12px 14px 12px 42px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.contact-input:focus,
+.contact-select:focus,
+.contact-textarea:focus {
+  border-color: #D4AF55;
+  box-shadow: 0 0 0 3px rgba(212, 175, 85, 0.2);
+  background: #FFFFFF;
+}
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: #9AA7A2;
+}
+
+/* Error State */
+.contact-field--error .contact-input,
+.contact-field--error .contact-select,
+.contact-field--error .contact-textarea {
+  border-color: #D32F2F;
+  background: #FFF9F9;
+}
+
+.contact-field__err-msg {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #D32F2F;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+/* Form Actions */
+.contact-form__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-submit-btn {
+  background: linear-gradient(135deg, #D4AF55 0%, #C29A38 100%);
+  color: #052D27;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 700;
+  height: 52px;
+  padding: 0 32px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 4px 14px rgba(212, 175, 85, 0.35);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  width: 100%;
+}
+
+.contact-submit-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(212, 175, 85, 0.45);
+}
+
+.contact-submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.contact-submit-btn:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+.contact-submit-btn__arrow {
+  transition: transform 0.25s ease;
+}
+
+.contact-submit-btn:hover .contact-submit-btn__arrow {
+  transform: translateX(4px);
+}
+
+.contact-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid rgba(5, 45, 39, 0.3);
+  border-top-color: #052D27;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.contact-form__privacy-note {
+  font-size: 12.5px;
+  color: #72827C;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.contact-privacy-link {
+  color: #073B35;
+  font-weight: 600;
+  text-decoration: underline;
+  margin-left: 6px;
+  transition: color 0.2s;
+}
+
+.contact-privacy-link:hover {
+  color: #D4AF55;
+}
+
+/* Alternative Quick WhatsApp Direct Action */
+.contact-form__wa-alternative {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px dashed #E0E6DF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #65736E;
+  flex-wrap: wrap;
+}
+
+.contact-wa-direct-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #0D6942;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.contact-wa-direct-link:hover {
+  color: #073B35;
+  transform: translateX(2px);
+}
+
+/* Success Card */
+.contact-form-success {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.contact-success-icon-wrap {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #E8F5EE;
+  color: #128C56;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  box-shadow: 0 4px 16px rgba(18, 140, 86, 0.15);
+}
+
+.contact-success-ref-pill {
+  display: inline-block;
+  background: #F1F6F3;
+  border: 1px solid #D7E5DC;
+  border-radius: 9999px;
+  padding: 4px 14px;
+  font-size: 12.5px;
+  color: #073B35;
+  margin-bottom: 12px;
+}
+
+.contact-success-title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  color: #073B35;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.contact-success-desc {
+  font-size: 14.5px;
+  color: #556660;
+  line-height: 1.6;
+  max-width: 480px;
+  margin: 0 auto 24px;
+}
+
+.contact-success-summary {
+  background: #F7FAF8;
+  border: 1px solid #E2EBE5;
+  border-radius: 14px;
+  padding: 16px 20px;
+  max-width: 480px;
+  margin: 0 auto 28px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+}
+
+.contact-summary-label {
+  color: #72827C;
+  font-weight: 500;
+}
+
+.contact-summary-val {
+  color: #073B35;
+  font-weight: 700;
+}
+
+.contact-success-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.contact-success-btn-wa {
+  background: #25D366;
+  color: #FFFFFF;
+  font-size: 14.5px;
+  font-weight: 700;
+  padding: 13px 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+  transition: all 0.25s;
+}
+
+.contact-success-btn-wa:hover {
+  background: #1EBE5D;
+  transform: translateY(-2px);
+}
+
+.contact-success-btn-reset {
+  background: transparent;
+  color: #073B35;
+  border: 1.5px solid #DCE3DC;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 11px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.contact-success-btn-reset:hover {
+  background: #F4FAF6;
+  border-color: #073B35;
+}
+
+/* ============================================================
+   Right Card: Deep Forest Green Contact Information
+   ============================================================ */
+.contact-info-card {
+  background: linear-gradient(155deg, #073B35 0%, #052D27 100%);
+  border: 1px solid rgba(212, 175, 85, 0.25);
+  border-radius: 24px;
+  padding: clamp(32px, 4vw, 44px) clamp(24px, 3vw, 36px);
+  box-shadow: 0 14px 36px rgba(7, 59, 53, 0.16);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-info__header {
+  margin-bottom: 32px;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-info__eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #D4AF55;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.contact-info__title {
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #FFFDF9;
+}
+
+.contact-info__title-highlight {
+  font-style: italic;
+  color: #D4AF55;
+  font-family: var(--font-serif);
+}
+
+/* Blocks */
+.contact-info__blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-info__block {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-info__icon-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(212, 175, 85, 0.12);
+  border: 1px solid rgba(212, 175, 85, 0.3);
+  color: #D4AF55;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-info__block-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info__block-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 4px;
+  display: block;
+}
+
+.contact-info__block-val {
+  font-size: 14.5px;
+  color: #FAF8F3;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.contact-info__contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-info__link {
+  color: #FAF8F3;
+  text-decoration: none;
+  font-size: 14.5px;
+  line-height: 1.5;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s ease;
+}
+
+.contact-info__link:hover {
+  color: #D4AF55;
+}
+
+.contact-info__tag {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  color: rgba(255, 255, 255, 0.85);
+  text-transform: uppercase;
+}
+
+.contact-info__tag--wa {
+  background: rgba(37, 211, 102, 0.2);
+  color: #55E48B;
+}
+
+/* Bottom Coastal Palm Line Art */
+.contact-info__bottom-decoration {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 240px;
+  pointer-events: none;
+  opacity: 0.85;
+  z-index: 1;
+}
+
+.contact-palm-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ============================================================
+   04. QUICK CONTACT CARDS SECTION
+   ============================================================ */
+.contact-quick-cards-sec {
+  position: relative;
+  z-index: 2;
+  margin-bottom: clamp(40px, 5vw, 64px);
+}
+
+.contact-quick-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.contact-quick-card {
+  background: #FFFDFA;
+  border: 1px solid #DFE5DE;
+  border-radius: 18px;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+  box-shadow: 0 4px 16px rgba(7, 59, 53, 0.04);
+  transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.contact-quick-card:hover {
+  transform: translateY(-5px);
+  border-color: #D4AF55;
+  box-shadow: 0 12px 28px rgba(7, 59, 53, 0.1);
+}
+
+.contact-quick-card__icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #E8F2EE;
+  color: #073B35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.25s ease;
+}
+
+.contact-quick-card:hover .contact-quick-card__icon-box {
+  background: #073B35;
+  color: #D4AF55;
+}
+
+.contact-quick-card__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-quick-card__title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #073B35;
+  margin-bottom: 3px;
+  transition: color 0.2s ease;
+}
+
+.contact-quick-card:hover .contact-quick-card__title {
+  color: #052D27;
+}
+
+.contact-quick-card__desc {
+  font-size: 13px;
+  color: #65736E;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.contact-quick-card__arrow-box {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #F0F4F1;
+  color: #073B35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.25s ease;
+}
+
+.contact-quick-card:hover .contact-quick-card__arrow-box {
+  background: #073B35;
+  color: #D4AF55;
+  transform: translateX(4px);
+}
+
+/* ============================================================
+   05. LOCATION AND LOCAL TRAVEL EXPERTISE
+   ============================================================ */
+.contact-location-sec {
+  position: relative;
+  z-index: 2;
+  margin-bottom: clamp(48px, 6vw, 72px);
+}
+
+.contact-location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 5vw, 64px);
+  align-items: center;
+}
+
+/* Map Column */
+.contact-map-col {
+  width: 100%;
+  min-width: 0;
+}
+
+.contact-map-card {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1.5px solid #DFE5DE;
+  box-shadow: 0 10px 30px rgba(7, 59, 53, 0.06);
+  background: #E8EEEA;
+}
+
+.contact-map-iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.contact-map-pin-pill {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background: #FFFFFF;
+  border: 1px solid #DFE5DE;
+  border-radius: 12px;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  font-size: 13px;
+  color: #073B35;
+}
+
+.contact-map-pin-icon {
+  color: #D4AF55;
+  flex-shrink: 0;
+}
+
+.contact-map-pin-pill strong {
+  display: block;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.contact-map-pin-pill span {
+  font-size: 11.5px;
+  color: #65736E;
+}
+
+/* Location Content */
+.contact-location-content {
+  position: relative;
+}
+
+.contact-location__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: #D4AF55;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.contact-location__eyebrow-dash {
+  width: 18px;
+  height: 2px;
+  background: #D4AF55;
+}
+
+.contact-location__title {
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 3.5vw, 42px);
+  font-weight: 700;
+  color: #073B35;
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+
+.contact-location__title-sub {
+  display: block;
+  font-weight: 600;
+}
+
+.contact-location__title-sub em {
+  font-style: italic;
+  color: #073B35;
+}
+
+.contact-location__desc {
+  font-size: clamp(15px, 1.4vw, 16.5px);
+  color: #52625B;
+  line-height: 1.65;
+  margin-bottom: 24px;
+  max-width: 520px;
+}
+
+.contact-location__cta-wrap {
+  margin-bottom: 20px;
+}
+
+.contact-location__cta-btn {
+  background: #073B35;
+  color: #FFFDF9;
+  padding: 12px 24px;
+  border-radius: 9999px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 14px rgba(7, 59, 53, 0.22);
+  transition: all 0.25s ease;
+}
+
+.contact-location__cta-btn:hover {
+  background: #0A4F47;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(7, 59, 53, 0.3);
+}
+
+.contact-location__decor {
+  position: absolute;
+  bottom: -20px;
+  right: 0;
+  width: 160px;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.contact-location-palm-svg {
+  width: 100%;
+  height: auto;
+}
+
+/* ============================================================
+   06. TRAVEL BENEFITS STRIP (Forest Green)
+   ============================================================ */
+.contact-benefits-sec {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(135deg, #073B35 0%, #052D27 100%);
+  margin-top: clamp(24px, 4vw, 40px);
+}
+
+.contact-benefits__wave-divider {
+  width: 100%;
+  line-height: 0;
+  transform: translateY(-1px);
+}
+
+.contact-benefits__wave-divider svg {
+  display: block;
+  width: 100%;
+  height: 32px;
+}
+
+.contact-benefits__content-wrap {
+  padding: 24px 0 44px 0;
+}
+
+.contact-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.contact-benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  padding-right: 18px;
+}
+
+.contact-benefit-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.contact-benefit-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(212, 175, 85, 0.12);
+  border: 1px solid rgba(212, 175, 85, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-benefit-icon {
+  color: #D4AF55;
+}
+
+.contact-benefit-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-benefit-title {
+  color: #FFFDF9;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.contact-benefit-desc {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN BREAKPOINTS
+   ============================================================ */
+
+/* Tablet (1024px and below) */
+@media (max-width: 1024px) {
+  .contact-main-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .contact-hero__container {
+    gap: 36px;
+  }
+
+  .contact-quick-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .contact-benefits-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 20px;
+  }
+
+  .contact-benefit-item:nth-child(2) {
+    border-right: none;
+  }
+}
+
+/* Mobile & Small Tablets (768px and below) */
+@media (max-width: 768px) {
+  .contact-hero {
+    padding-top: 100px;
+    padding-bottom: 28px;
+  }
+
+  .contact-hero__container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .contact-hero__media-col {
+    justify-content: center;
+  }
+
+  .contact-hero__photo-card {
+    max-width: 340px;
+  }
+
+  /* Service Strip: Horizontal scrolling with hidden scrollbar */
+  .contact-service-strip {
+    display: flex;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    border-radius: 14px;
+  }
+
+  .contact-service-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+  .contact-service-item {
+    flex: 0 0 auto;
+    padding: 14px 16px;
+  }
+
+  /* Form Grid to Single Column */
+  .contact-fields-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .contact-form-card {
+    padding: 24px 18px;
+    border-radius: 18px;
+  }
+
+  .contact-info-card {
+    padding: 28px 20px;
+    border-radius: 18px;
+  }
+
+  /* Location Section */
+  .contact-location-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .contact-map-col {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .contact-map-card {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 10;
+    min-height: auto;
+  }
+
+  .contact-location-content {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .contact-location__desc {
+    max-width: 100%;
+  }
+
+  .contact-location__decor {
+    display: none;
+  }
+
+  /* Benefits Strip */
+  .contact-benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .contact-benefit-item {
+    border-right: none;
+    padding-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 14px;
+  }
+
+  .contact-benefit-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+/* Small Mobile (430px and below) */
+@media (max-width: 430px) {
+  .contact-hero__title {
+    font-size: 38px;
+  }
+
+  .contact-hero__photo-card {
+    max-width: 100%;
+  }
+
+  .contact-quick-card {
+    padding: 16px 18px;
+    gap: 12px;
+  }
+
+  .contact-quick-card__icon-box {
+    width: 42px;
+    height: 42px;
+  }
+
+  .contact-map-card {
+    aspect-ratio: 16 / 10;
+    min-height: auto;
+  }
+}

@@ -1,0 +1,1273 @@
+/* ============================================================
+   Customize Package Section — MangaloreTravells.com
+   Reference Design: 32% Introduction + 68% Interactive Planner,
+   warm ivory (#F7F5EF), clean white card (#FFFFFF),
+   forest green (#073B35), and refined editorial typography.
+   ============================================================ */
+
+.customize-section {
+  position: relative;
+  width: 100%;
+  padding: 52px 0 54px;
+  background-color: #F7F5EF;
+  color: #102B29;
+  overflow: hidden;
+  border-top: 1px solid #ECEAE3;
+}
+
+/* ── Container ──────────────────────────────────────────────── */
+.customize-container {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 3.5vw, 48px);
+  box-sizing: border-box;
+}
+
+/* ── 32% / 68% Desktop Layout ───────────────────────────────── */
+.customize-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(24px, 3vw, 36px);
+  width: 100%;
+}
+
+/* ── Left Introduction Panel (32%) ──────────────────────────── */
+.customize-intro {
+  flex: 0 0 32%;
+  width: 32%;
+  min-width: 0;
+}
+
+.customize-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: var(--text-eyebrow);
+  font-weight: 700;
+  letter-spacing: var(--ls-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-heading-light);
+  margin-bottom: 8px;
+}
+
+.customize-eyebrow__dash {
+  width: 26px;
+  height: 3px;
+  background-color: var(--color-gold-accent);
+  border-radius: 2px;
+}
+
+.customize-h2 {
+  font-family: var(--font-serif);
+  font-size: var(--text-section-h2);
+  font-weight: 600;
+  line-height: var(--lh-heading);
+  color: var(--color-heading-light);
+  letter-spacing: var(--ls-heading);
+  margin-bottom: 8px;
+}
+
+.customize-h2__sub {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: var(--text-section-h2);
+  font-weight: 500;
+  font-style: italic;
+  color: var(--color-heading-light);
+  margin-top: 2px;
+}
+
+.customize-desc {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: var(--lh-body);
+  color: var(--color-body-light);
+  margin-bottom: 16px;
+}
+
+/* ── 3 Compact Supporting Benefits ──────────────────────────── */
+.customize-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.benefit-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.benefit-item__icon-wrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #FFFFFF 0%, #EFF5EA 55%, #DCEBD8 100%);
+  border: 1px solid rgba(7, 59, 53, 0.12);
+  color: #073B35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 
+    0 4px 12px rgba(7, 59, 53, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.04),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.95),
+    inset 0 -2px 3px rgba(7, 59, 53, 0.06);
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s ease;
+}
+
+.benefit-item:hover .benefit-item__icon-wrap {
+  transform: translateY(-2px) scale(1.08);
+  box-shadow: 0 8px 18px rgba(7, 59, 53, 0.16), inset 0 1px 1px #FFFFFF;
+}
+
+.benefit-item__icon-wrap svg {
+  filter: drop-shadow(0 2px 3px rgba(7, 59, 53, 0.25));
+}
+
+.benefit-item__title {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-title);
+  font-weight: 700;
+  color: var(--color-card-title-light);
+  line-height: 1.2;
+  margin-bottom: 1px;
+}
+
+.benefit-item__desc {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-desc);
+  font-weight: 400;
+  color: var(--color-body-light);
+  line-height: 1.35;
+}
+
+/* ── Decorative Genuine Coastal Fort Photograph ─────────────── */
+.customize-intro__photo-wrap {
+  position: relative;
+  width: 100%;
+  height: 110px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #DFE5DD;
+  box-shadow: 0 4px 16px rgba(16, 43, 41, 0.05);
+}
+
+.customize-intro__photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+.customize-intro__photo-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(7, 59, 53, 0.35) 0%, transparent 60%);
+}
+
+/* ── Right Interactive Trip Planner (68%) ───────────────────── */
+.customize-planner-wrap {
+  flex: 0 0 calc(68% - clamp(24px, 3vw, 36px));
+  width: calc(68% - clamp(24px, 3vw, 36px));
+  min-width: 0;
+}
+
+.planner-card {
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #DFE5DD;
+  border-radius: 18px;
+  padding: 22px 24px;
+  box-shadow: 0 8px 28px rgba(16, 43, 41, 0.05);
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* ── Step Progress Indicator ────────────────────────────────── */
+.trip-progress {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.trip-progress__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+.trip-progress__item {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  position: relative;
+}
+
+.trip-progress__item:last-child {
+  flex: 0 0 auto;
+}
+
+.trip-progress__step-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0 8px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.trip-progress__step-btn:disabled {
+  cursor: default;
+}
+
+.trip-progress__circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  transition: all 0.25s ease;
+}
+
+/* State Circles */
+.trip-progress__item.is-active .trip-progress__circle {
+  background: #073B35;
+  color: #FFFFFF;
+  box-shadow: 0 3px 12px rgba(7, 59, 53, 0.22);
+}
+
+.trip-progress__item.is-completed .trip-progress__circle {
+  background: #073B35;
+  color: #C9E66B;
+}
+
+.trip-progress__item.is-upcoming .trip-progress__circle {
+  background: #FFFFFF;
+  border: 1.5px solid #CCD8D1;
+  color: #7A8A85;
+}
+
+.trip-progress__label {
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #102B29;
+  white-space: nowrap;
+}
+
+.trip-progress__item.is-upcoming .trip-progress__label {
+  color: #7A8A85;
+}
+
+.trip-progress__line {
+  flex: 1;
+  height: 2px;
+  background: #DFE5DD;
+  margin: 0 10px;
+  margin-bottom: 16px;
+  transition: background 0.3s ease;
+}
+
+.trip-progress__line.is-filled {
+  background: #073B35;
+}
+
+/* ── Step Common Container & Header ─────────────────────────── */
+.planner-step {
+  animation: stepFadeIn 0.32s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes stepFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.planner-step__header {
+  margin-bottom: 14px;
+}
+
+.planner-step__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-subheading-h3);
+  font-weight: 600;
+  color: var(--color-heading-light);
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.planner-step__desc {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: 400;
+  color: var(--color-body-light);
+  line-height: 1.4;
+}
+
+/* ── Step 01: Destination Selection Grid ────────────────────── */
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.custom-dest-card {
+  position: relative !important;
+  transform: none !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  background: #FFFFFF;
+  border: 1.5px solid #DFE5DD;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.custom-dest-card:hover {
+  border-color: #073B35;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 14px rgba(7, 59, 53, 0.08);
+}
+
+.custom-dest-card.is-selected {
+  border-color: #073B35;
+  background: #F4F8F3;
+  box-shadow: 0 4px 14px rgba(7, 59, 53, 0.12);
+  transform: translateY(-2px) !important;
+}
+
+.custom-dest-card__media {
+  width: 100%;
+  height: 88px;
+  overflow: hidden;
+  background: #e5e9e3;
+}
+
+.custom-dest-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.custom-dest-card:hover .custom-dest-card__img {
+  transform: scale(1.05);
+}
+
+.custom-dest-card__footer {
+  padding: 7px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.custom-dest-card__name {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  color: #102B29;
+}
+
+.custom-dest-card__checkbox {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border: 1.5px solid #CCD8D1;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.custom-dest-card__checkbox.is-checked {
+  background: #073B35;
+  border-color: #073B35;
+  color: #FFFFFF;
+  animation: checkmarkPop 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes checkmarkPop {
+  0% { transform: scale(0.7); }
+  60% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* Explore More Destinations Button */
+.planner-step__more-dest {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.planner-step__more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: #073B35;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.planner-step__more-btn:hover {
+  background: #EAF2E7;
+}
+
+/* Flexible Option Box */
+.planner-flexible-box {
+  background: #F7F9F5;
+  border: 1px dashed #C0CDC6;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-top: 10px;
+}
+
+.planner-flexible-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.planner-flexible-input {
+  display: none;
+}
+
+.planner-flexible-custom {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border: 1.5px solid #073B35;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.planner-flexible-input:checked + .planner-flexible-custom {
+  background: #073B35;
+}
+
+.planner-flexible-input:checked + .planner-flexible-custom::after {
+  content: '';
+  width: 4px;
+  height: 8px;
+  border: solid #FFFFFF;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  position: absolute;
+  top: 1px;
+}
+
+.planner-flexible-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  color: #102B29;
+}
+
+.planner-flexible-icon {
+  color: #073B35;
+}
+
+/* Step Error Message */
+.planner-step__error {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #FDF2F2;
+  border: 1px solid #FACBCB;
+  border-radius: 8px;
+  font-size: 12.5px;
+  color: #C53030;
+  font-weight: 500;
+}
+
+/* ── Footer Controls ────────────────────────────────────────── */
+.planner-step__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #ECEFEA;
+  gap: 14px;
+}
+
+.planner-step__footer-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: #53635E;
+}
+
+.planner-step__info-icon {
+  color: #073B35;
+}
+
+.planner-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: var(--text-cta);
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  white-space: nowrap;
+  outline: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.planner-btn--next,
+.planner-btn--submit {
+  background: linear-gradient(135deg, rgba(7, 59, 53, 0.96) 0%, rgba(14, 84, 64, 0.98) 100%);
+  color: #FFFFFF;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 85, 0.4);
+  box-shadow: 
+    0 4px 16px rgba(7, 59, 53, 0.24),
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.35);
+}
+
+.planner-btn--next:hover,
+.planner-btn--submit:hover {
+  background: linear-gradient(135deg, #0b4e47 0%, #136950 100%);
+  transform: translateY(-2px);
+  border-color: rgba(212, 175, 85, 0.7);
+  box-shadow: 
+    0 8px 24px rgba(7, 59, 53, 0.35),
+    inset 0 1px 1.5px rgba(255, 255, 255, 0.5);
+}
+
+.planner-btn--back {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92) 0%, rgba(245, 248, 245, 0.85) 100%);
+  color: #073B35;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(7, 59, 53, 0.18);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06), inset 0 1px 1px #FFFFFF;
+}
+
+.planner-btn--back:hover {
+  background: #FFFFFF;
+  color: #042420;
+  border-color: rgba(7, 59, 53, 0.35);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(7, 59, 53, 0.12);
+}
+
+.planner-btn--whatsapp {
+  background: linear-gradient(135deg, #2EE871 0%, #1EBE5D 100%);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 
+    0 4px 16px rgba(37, 211, 102, 0.32),
+    inset 0 1.5px 1.5px rgba(255, 255, 255, 0.65);
+}
+
+.planner-btn--whatsapp:hover {
+  background: linear-gradient(135deg, #37F07A 0%, #19A852 100%);
+  transform: translateY(-2px);
+  box-shadow: 
+    0 8px 24px rgba(37, 211, 102, 0.45),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.85);
+}
+
+.planner-btn--reset {
+  background: #FFFFFF;
+  color: #073B35;
+  border: 1.5px solid #073B35;
+}
+
+.planner-btn--reset:hover {
+  background: #073B35;
+  color: #FFFFFF;
+}
+
+/* ── Step 02 & Step 03 Common Form Controls ─────────────────── */
+.planner-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.planner-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.planner-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #102B29;
+  margin-bottom: 5px;
+}
+
+.planner-label__icon {
+  color: #073B35;
+}
+
+.planner-select-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.planner-select,
+.planner-input,
+.planner-date-input,
+.planner-textarea {
+  width: 100%;
+  padding: 8px 12px;
+  background: #FFFFFF;
+  border: 1px solid #DFE5DD;
+  border-radius: 8px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: #102B29;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.planner-select:focus,
+.planner-input:focus,
+.planner-date-input:focus,
+.planner-textarea:focus {
+  border-color: #073B35;
+  box-shadow: 0 0 0 2px rgba(7, 59, 53, 0.1);
+}
+
+.planner-date-input.is-disabled {
+  background-color: #F5F7F4;
+  color: #9CA8A3;
+  cursor: not-allowed;
+}
+
+.planner-sub-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11.5px;
+  color: #53635E;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+/* Pill Radio / Multi-Select Groups */
+.planner-pill-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.planner-pill {
+  padding: 6px 14px;
+  background: #FFFFFF;
+  border: 1px solid #DFE5DD;
+  border-radius: 9999px;
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #53635E;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  outline: none;
+}
+
+.planner-pill:hover {
+  background: #F1F4EE;
+  color: #073B35;
+  border-color: #C0CDC6;
+}
+
+.planner-pill.is-active {
+  background: #073B35;
+  color: #FFFFFF;
+  border-color: #073B35;
+  box-shadow: 0 3px 10px rgba(7, 59, 53, 0.15);
+}
+
+.planner-pill__icon {
+  flex-shrink: 0;
+}
+
+.planner-pill__check {
+  color: #C9E66B;
+}
+
+/* Traveller Counters */
+.planner-counters-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.planner-counter-box {
+  background: #F7F9F5;
+  border: 1px solid #DFE5DD;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.planner-counter-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.planner-counter-label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #102B29;
+}
+
+.planner-counter-age {
+  font-size: 11px;
+  color: #7A8A85;
+}
+
+.planner-counter-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.planner-counter-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 1px solid #C0CDC6;
+  color: #073B35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.planner-counter-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.planner-counter-btn:not(:disabled):hover {
+  background: #073B35;
+  color: #FFFFFF;
+  border-color: #073B35;
+}
+
+.planner-counter-val {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  color: #102B29;
+  min-width: 16px;
+  text-align: center;
+}
+
+/* ── Step 03: Budget Cards Grid ─────────────────────────────── */
+.planner-budget-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.planner-budget-card {
+  background: #FFFFFF;
+  border: 1.5px solid #DFE5DD;
+  border-radius: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.planner-budget-card:hover {
+  border-color: #073B35;
+  background: #F9FBF8;
+}
+
+.planner-budget-card.is-selected {
+  border-color: #073B35;
+  background: #F4F8F3;
+  box-shadow: 0 3px 12px rgba(7, 59, 53, 0.08);
+}
+
+.planner-budget-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+.planner-budget-card__title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #102B29;
+}
+
+.planner-budget-card__radio {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: 1.5px solid #C0CDC6;
+  position: relative;
+}
+
+.planner-budget-card__radio.is-checked {
+  border-color: #073B35;
+}
+
+.planner-budget-card__radio.is-checked::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #073B35;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.planner-budget-card__sub {
+  font-size: 11px;
+  color: #66736D;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.planner-budget-card__est {
+  font-size: 11px;
+  font-weight: 700;
+  color: #073B35;
+}
+
+/* Contact Information Section */
+.planner-contact-section {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #ECEFEA;
+}
+
+.planner-contact-h4 {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #102B29;
+  margin-bottom: 10px;
+}
+
+.planner-phone-wrap {
+  display: flex;
+  align-items: center;
+  border: 1px solid #DFE5DD;
+  border-radius: 8px;
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.planner-phone-prefix {
+  padding: 8px 10px;
+  background: #F4F7F2;
+  font-size: 13px;
+  font-weight: 600;
+  color: #073B35;
+  border-right: 1px solid #DFE5DD;
+}
+
+.planner-input--phone {
+  border: none;
+  border-radius: 0;
+}
+
+.planner-error-msg {
+  font-size: 11.5px;
+  color: #C53030;
+  margin-top: 4px;
+}
+
+.planner-privacy-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: #7A8A85;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+.planner-privacy-icon {
+  color: #073B35;
+  flex-shrink: 0;
+}
+
+.planner-step__footer--step3 {
+  flex-wrap: wrap;
+}
+
+.planner-step__ctas-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ── Live Trip Summary ──────────────────────────────────────── */
+.planner-live-summary-wrap {
+  margin-top: 16px;
+}
+
+.trip-summary {
+  background: #F7F9F5;
+  border: 1px solid #DFE5DD;
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+
+.trip-summary__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #E5EBE2;
+}
+
+.trip-summary__title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #102B29;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.trip-summary__badge {
+  font-size: 10px;
+  font-weight: 700;
+  color: #073B35;
+  background: #E0EBDC;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.trip-summary__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.trip-summary__item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.trip-summary__label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #66736D;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.trip-summary__edit-btn {
+  background: none;
+  border: none;
+  font-size: 11px;
+  color: #073B35;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+}
+
+.trip-summary__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.trip-summary__chip {
+  display: inline-block;
+  background: #FFFFFF;
+  border: 1px solid #C4D2C9;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #073B35;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.trip-summary__val {
+  font-size: 13px;
+  font-weight: 600;
+  color: #102B29;
+}
+
+.trip-summary__val-sm {
+  font-size: 11.5px;
+  color: #53635E;
+  margin: 1px 0;
+}
+
+/* ── Successful Enquiry Confirmation State ──────────────────── */
+.enquiry-confirm {
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.enquiry-confirm__badge-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.enquiry-confirm__check-circle {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #EAF2E7;
+  color: #073B35;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.enquiry-confirm__ref {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #F0F4ED;
+  padding: 5px 14px;
+  border-radius: 9999px;
+  font-size: 12px;
+  color: #073B35;
+  margin-bottom: 14px;
+}
+
+.enquiry-confirm__ref strong {
+  color: #073B35;
+  letter-spacing: 0.05em;
+}
+
+.enquiry-confirm__title {
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  color: #102B29;
+  margin-bottom: 10px;
+}
+
+.enquiry-confirm__msg {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #53635E;
+  max-width: 580px;
+  margin: 0 auto 24px;
+}
+
+.enquiry-confirm__summary-box {
+  background: #F7F9F5;
+  border: 1px solid #DFE5DD;
+  border-radius: 14px;
+  padding: 18px 22px;
+  max-width: 620px;
+  margin: 0 auto 20px;
+  text-align: left;
+}
+
+.enquiry-confirm__summary-h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #073B35;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #E0E8DC;
+  padding-bottom: 6px;
+}
+
+.enquiry-confirm__summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.enquiry-confirm__summary-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.enquiry-confirm__summary-icon {
+  color: #073B35;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.enquiry-confirm__label {
+  display: block;
+  font-size: 11px;
+  color: #7A8A85;
+  text-transform: uppercase;
+}
+
+.enquiry-confirm__val {
+  font-size: 13px;
+  font-weight: 700;
+  color: #102B29;
+}
+
+.enquiry-confirm__timenote {
+  font-size: 13px;
+  color: #40524D;
+  margin-bottom: 24px;
+}
+
+.enquiry-confirm__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ── Responsive Breakpoints ─────────────────────────────────── */
+@media (max-width: 1024px) {
+  .customize-layout {
+    flex-direction: column;
+  }
+
+  .customize-intro {
+    flex: 1 1 100%;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .customize-planner-wrap {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .customize-intro__photo-wrap {
+    display: none; /* Hide decorative photo on tablet/mobile to keep focus on planner */
+  }
+
+  .trip-summary__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .customize-section {
+    padding: 44px 0 48px;
+  }
+
+  .dest-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .planner-counters-row {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-budget-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-step__ctas-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .planner-btn {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .planner-step__footer {
+    flex-direction: column-reverse;
+  }
+
+  .trip-summary__list {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-confirm__summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .dest-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,199 @@
+/* ============================================================
+   Enquiry Panel — compact horizontal search form
+   ============================================================ */
+
+.enquiry {
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  padding: 14px 16px;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-left: auto;
+}
+
+.enquiry__field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0 14px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.enquiry__field:first-child {
+  padding-left: 4px;
+}
+
+.enquiry__field:last-of-type {
+  border-right: none;
+}
+
+.enquiry__label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  white-space: nowrap;
+}
+
+.enquiry__select-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.enquiry__select,
+.enquiry__input {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--color-white);
+  background: transparent;
+  border: none;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  min-width: 120px;
+  padding-right: 20px;
+}
+
+.enquiry__input {
+  min-width: 110px;
+  color-scheme: dark;
+}
+
+.enquiry__select option {
+  background: #1a1a2e;
+  color: var(--color-white);
+}
+
+.enquiry__select-icon {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.4);
+  pointer-events: none;
+}
+
+/* Submit button */
+.enquiry__submit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #052924;
+  background: linear-gradient(135deg, rgba(245, 204, 98, 0.96) 0%, rgba(212, 175, 85, 0.92) 50%, rgba(194, 154, 56, 0.95) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 9999px;
+  padding: 10px 22px;
+  cursor: pointer;
+  flex-shrink: 0;
+  margin-left: 10px;
+  box-shadow: 
+    0 4px 16px rgba(212, 175, 85, 0.32),
+    inset 0 1.5px 1.5px rgba(255, 255, 255, 0.75),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.12);
+  transition: all 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+}
+
+.enquiry__submit:hover {
+  background: linear-gradient(135deg, #FAD77A 0%, #D4AF55 50%, #C49B37 100%);
+  transform: translateY(-2px);
+  box-shadow: 
+    0 8px 24px rgba(212, 175, 85, 0.48),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.9);
+  border-color: rgba(255, 255, 255, 0.85);
+  color: #021E1A;
+}
+
+/* Error */
+.enquiry__error {
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  color: #f07070;
+  padding-top: 6px;
+}
+
+/* Success state */
+.enquiry--success {
+  align-items: center;
+  flex-direction: row;
+  gap: 16px;
+}
+
+.enquiry__success-msg {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.85);
+  flex: 1;
+}
+
+.enquiry__reset {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  background: transparent;
+  border: 1px solid rgba(201, 168, 76, 0.4);
+  border-radius: 2px;
+  padding: 7px 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.enquiry__reset:hover {
+  background: rgba(201, 168, 76, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .enquiry {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .enquiry {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .enquiry__field {
+    border-right: none;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 0 0 10px 0;
+  }
+
+  .enquiry__submit {
+    margin-left: 0;
+    justify-content: center;
+    padding: 12px 20px;
+  }
+}

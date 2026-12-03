@@ -1,0 +1,625 @@
+/* ==========================================================================
+   EXPLORE INTEREST PAGE STYLES — MangaloreTravells
+   ========================================================================== */
+
+.interest-page {
+  background-color: #F7F5EF;
+  color: #18352F;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+}
+
+.interest-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.interest-topbar {
+  background: #052B26;
+  padding: 85px 0 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.interest-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.interest-breadcrumbs a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+}
+
+.interest-breadcrumbs a:hover {
+  color: #D4AF55;
+}
+
+.interest-breadcrumbs .sep {
+  color: rgba(255, 255, 255, 0.35);
+  font-size: 0.75rem;
+}
+
+.interest-breadcrumbs .current {
+  color: #D4AF55;
+  font-weight: 600;
+}
+
+/* Hero */
+.interest-hero {
+  position: relative;
+  min-height: 320px;
+  padding: 40px 0 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.interest-hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.interest-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.75);
+}
+
+.interest-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 43, 38, 0.94) 0%,
+    rgba(7, 59, 53, 0.85) 50%,
+    rgba(5, 43, 38, 0.45) 100%
+  );
+}
+
+.interest-hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+}
+
+.interest-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #E9B43D;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.interest-title {
+  font-family: var(--font-serif);
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0 0 6px 0;
+  line-height: 1.15;
+}
+
+.interest-subtitle {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #F4E8C1;
+  margin: 0 0 12px 0;
+}
+
+.interest-overview {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0;
+}
+
+/* Filter & Search Controls */
+.interest-controls-sec {
+  background: #FFFFFF;
+  border-bottom: 1px solid rgba(7, 59, 53, 0.1);
+  padding: 18px 0;
+  position: sticky;
+  top: 64px;
+  z-index: 20;
+  box-shadow: 0 4px 16px rgba(7, 59, 53, 0.04);
+}
+
+.interest-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.interest-chips-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.interest-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #F7F5EF;
+  color: #18352F;
+  border: 1px solid rgba(7, 59, 53, 0.14);
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.interest-chip:hover {
+  border-color: #073B35;
+  background: #EFECE3;
+}
+
+.interest-chip.active {
+  background: #073B35;
+  color: #FFFFFF;
+  border-color: #073B35;
+}
+
+.interest-chip-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(7, 59, 53, 0.1);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.interest-chip.active .interest-chip-count {
+  background: rgba(255, 255, 255, 0.2);
+  color: #F4E8C1;
+}
+
+.interest-search-box {
+  position: relative;
+  min-width: 260px;
+  flex: 0 1 320px;
+}
+
+.interest-search-ico {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #65736D;
+  pointer-events: none;
+}
+
+.interest-search-input {
+  width: 100%;
+  padding: 9px 34px 9px 36px;
+  border-radius: 999px;
+  border: 1px solid rgba(7, 59, 53, 0.18);
+  background: #F7F5EF;
+  font-size: 0.84rem;
+  color: #18352F;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.interest-search-input:focus {
+  border-color: #073B35;
+  background: #FFFFFF;
+}
+
+.interest-search-clear {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #65736D;
+  cursor: pointer;
+  padding: 2px;
+  display: inline-flex;
+}
+
+/* Listings Section */
+.interest-main-sec {
+  padding: 36px 24px 70px;
+}
+
+.interest-sec-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.interest-sec-title {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #18352F;
+  margin: 0;
+}
+
+.interest-sec-count {
+  font-size: 0.84rem;
+  color: #65736D;
+  font-weight: 600;
+}
+
+.interest-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.interest-listing-card {
+  background: #FFFFFF;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(7, 59, 53, 0.08);
+  box-shadow: 0 4px 16px rgba(7, 59, 53, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.interest-listing-card:hover {
+  transform: translateY(-3px);
+  border-color: #D4AF55;
+  box-shadow: 0 10px 24px rgba(7, 59, 53, 0.09);
+}
+
+.interest-card-media {
+  position: relative;
+  height: 196px;
+  display: block;
+  text-decoration: none;
+  background: #073B35;
+  overflow: hidden;
+}
+
+.interest-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Neutral Editorial Placeholder when real photo is unavailable */
+.interest-card-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #073B35 0%, #0D4D45 60%, #125E54 100%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder-pattern {
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  background-image: radial-gradient(#D4AF55 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.placeholder-center {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 16px;
+  text-align: center;
+}
+
+.placeholder-icon-ring {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(212, 175, 85, 0.55);
+  background: rgba(5, 43, 38, 0.55);
+  color: #F4E8C1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder-place-type {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: 0.03em;
+}
+
+.placeholder-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.68rem;
+  color: rgba(244, 232, 193, 0.8);
+}
+
+.interest-card-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(5, 43, 38, 0.9);
+  color: #FFFFFF;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  backdrop-filter: blur(4px);
+}
+
+.interest-card-verified {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #073B35;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.interest-card-content {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.interest-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  line-height: 1.3;
+}
+
+.interest-card-title a {
+  color: #18352F;
+  text-decoration: none;
+}
+
+.interest-card-title a:hover {
+  color: #073B35;
+}
+
+.interest-card-meta {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: #52635D;
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+
+.meta-pin {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #073B35;
+}
+
+.interest-card-desc {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: #475569;
+  margin: 0 0 16px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.interest-card-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid rgba(7, 59, 53, 0.08);
+}
+
+.interest-card-district {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #65736D;
+}
+
+.interest-empty-state {
+  background: #FFFFFF;
+  border: 1px solid rgba(7, 59, 53, 0.1);
+  border-radius: 14px;
+  padding: 48px 24px;
+  text-align: center;
+  color: #18352F;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.interest-empty-state h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+}
+
+.interest-empty-state p {
+  margin: 0;
+  color: #65736D;
+  font-size: 0.9rem;
+}
+
+.interest-reset-btn {
+  margin-top: 8px;
+  background: #073B35;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.interest-card-price {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #073B35;
+}
+
+.interest-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #073B35;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.interest-card-cta:hover {
+  color: #D4AF55;
+}
+
+/* Other Interests */
+.other-interests-sec {
+  margin-top: 50px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(7, 59, 53, 0.1);
+}
+
+.other-interests-title {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #18352F;
+  margin: 0 0 20px 0;
+}
+
+.other-interests-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.other-interest-pill-card {
+  position: relative;
+  height: 120px;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(7, 59, 53, 0.08);
+  transition: transform 0.2s ease;
+}
+
+.other-interest-pill-card:hover {
+  transform: translateY(-2px);
+}
+
+.other-interest-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.other-interest-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 20%, rgba(5, 43, 38, 0.9) 100%);
+}
+
+.other-interest-info {
+  position: relative;
+  z-index: 1;
+  color: #FFFFFF;
+}
+
+.other-interest-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #F4E8C1;
+}
+
+.other-interest-info h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0 0 2px 0;
+}
+
+.other-interest-info span {
+  font-size: 0.72rem;
+  color: #E9B43D;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (max-width: 1024px) {
+  .interest-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .interest-controls-sec {
+    position: static;
+  }
+
+  .interest-search-box {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .interest-title {
+    font-size: 2.1rem;
+  }
+
+  .interest-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .other-interests-grid {
+    grid-template-columns: 1fr;
+  }
+}

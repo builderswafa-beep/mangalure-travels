@@ -1,0 +1,594 @@
+/* ==========================================================================
+   MangaloreTravells — Premium Site Footer
+   ========================================================================== */
+
+.mt-site-footer {
+  position: relative;
+  width: 100%;
+  color: #F7F5EF;
+  background-color: #063B30;
+  font-family: var(--font-sans);
+  overflow: hidden;
+  border-top: 1px solid rgba(212, 175, 85, 0.22);
+}
+
+/* Screen reader utility */
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+/* --------------------------------------------------------------------------
+   Top Curved Wave Transition (Ivory -> Forest Green)
+   -------------------------------------------------------------------------- */
+.footer-wave-transition {
+  width: 100%;
+  height: 48px;
+  background-color: #F7F5EF;
+  line-height: 0;
+  margin-bottom: -1px;
+}
+
+.footer-wave-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   Main Footer Wrapper & Background Artwork
+   -------------------------------------------------------------------------- */
+.footer-main-wrap {
+  position: relative;
+  background-color: #063B30;
+  padding-top: 36px;
+}
+
+.footer-silhouette {
+  position: absolute;
+  bottom: 50px;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 120px;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.12;
+}
+
+.footer-silhouette-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.footer-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 24px 36px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* --------------------------------------------------------------------------
+   4-Column Grid Layout
+   -------------------------------------------------------------------------- */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr 1.15fr 1.15fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.footer-col {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* --------------------------------------------------------------------------
+   Column 01: Brand Identity
+   -------------------------------------------------------------------------- */
+.footer-col-brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  margin-bottom: 14px;
+}
+
+.footer-logo-mark {
+  width: 34px;
+  height: 34px;
+  background-color: var(--color-gold-accent);
+  color: #042C24;
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.footer-logo-text {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-heading-dark);
+  letter-spacing: -0.01em;
+}
+
+.footer-logo-italic {
+  font-style: italic;
+  color: var(--color-gold-accent);
+  margin-left: 2px;
+}
+
+.footer-brand-desc {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-desc);
+  line-height: 1.6;
+  color: var(--color-body-dark);
+  margin: 0 0 20px 0;
+  max-width: 290px;
+}
+
+.footer-social-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.04) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 
+    0 4px 10px rgba(0, 0, 0, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.4),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #E2ECE5;
+  text-decoration: none;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1),
+              box-shadow 0.25s ease,
+              background 0.25s ease,
+              color 0.25s ease;
+}
+
+.footer-social-btn svg {
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.4));
+}
+
+.footer-social-btn:hover {
+  background: linear-gradient(145deg, #E2B968 0%, #C49839 100%);
+  color: #042C24;
+  border-color: #E2B968;
+  transform: translateY(-3px) scale(1.08);
+  box-shadow: 0 8px 18px rgba(212, 175, 85, 0.35);
+}
+
+/* --------------------------------------------------------------------------
+   Column Headings & Accordion Triggers
+   -------------------------------------------------------------------------- */
+.footer-col-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+.footer-col-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-subheading-h3);
+  font-weight: 600;
+  color: var(--color-gold-accent);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.footer-accordion-icon {
+  display: none;
+  color: #D4AF55;
+  transition: transform 0.25s ease;
+}
+
+.footer-accordion-icon.is-open {
+  transform: rotate(180deg);
+}
+
+/* --------------------------------------------------------------------------
+   Column 02: Quick Links List
+   -------------------------------------------------------------------------- */
+.footer-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-nav-item {
+  margin-bottom: 8px;
+}
+
+.footer-nav-link {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-desc);
+  color: var(--color-body-dark);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-link-chevron {
+  font-size: 0.72rem;
+  color: var(--color-gold-accent);
+  transition: transform 0.2s ease;
+}
+
+.footer-nav-link:hover {
+  color: var(--color-heading-dark);
+  transform: translateX(3px);
+}
+
+.footer-nav-link:hover .footer-link-chevron {
+  transform: translateX(2px);
+}
+
+/* --------------------------------------------------------------------------
+   Column 03: Our Services List
+   -------------------------------------------------------------------------- */
+.footer-services-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-svc-item {
+  margin-bottom: 9px;
+}
+
+.footer-svc-link {
+  font-family: var(--font-sans);
+  font-size: var(--text-card-desc);
+  color: var(--color-body-dark);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-svc-icon {
+  color: var(--color-gold-accent);
+  filter: drop-shadow(0 1.5px 2px rgba(0, 0, 0, 0.45));
+  flex-shrink: 0;
+}
+
+.footer-svc-link:hover {
+  color: var(--color-heading-dark);
+  transform: translateX(3px);
+}
+
+/* --------------------------------------------------------------------------
+   Column 04: Get in Touch & CTA
+   -------------------------------------------------------------------------- */
+.footer-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+  margin-bottom: 18px;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-sans);
+  font-size: var(--text-card-desc);
+  color: var(--color-body-dark);
+}
+
+.footer-contact-icon {
+  color: var(--color-gold-accent);
+  filter: drop-shadow(0 1.5px 2.5px rgba(0, 0, 0, 0.45));
+  flex-shrink: 0;
+}
+
+.footer-wa-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-contact-link {
+  color: var(--color-body-dark);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-contact-link:hover {
+  color: var(--color-heading-dark);
+}
+
+.footer-cta-wrap {
+  margin-top: 6px;
+}
+
+.footer-btn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, rgba(245, 204, 98, 0.96) 0%, rgba(212, 175, 85, 0.92) 50%, rgba(194, 154, 56, 0.95) 100%);
+  color: #042C24;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: var(--text-cta);
+  padding: 10px 22px;
+  border-radius: 9999px;
+  text-decoration: none;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 
+    0 6px 20px rgba(212, 175, 85, 0.35),
+    0 2px 6px rgba(0, 0, 0, 0.12),
+    inset 0 1.5px 1.5px rgba(255, 255, 255, 0.75),
+    inset 0 -1px 1px rgba(0, 0, 0, 0.12);
+  transition: all 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-btn-cta:hover {
+  background: linear-gradient(135deg, #FAD77A 0%, #D4AF55 50%, #C49B37 100%);
+  transform: translateY(-2.5px);
+  box-shadow: 
+    0 10px 28px rgba(212, 175, 85, 0.48),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.9);
+  border-color: rgba(255, 255, 255, 0.85);
+  color: #021E19;
+}
+
+/* --------------------------------------------------------------------------
+   Compact Copyright Bottom Bar
+   -------------------------------------------------------------------------- */
+.footer-bottom-bar {
+  background-color: #042C24;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 2;
+  padding: 16px 24px;
+}
+
+.footer-bottom-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding-right: 84px; /* Clearance for floating WhatsApp/Back-to-top actions */
+  box-sizing: border-box;
+}
+
+.footer-copyright-text {
+  font-family: var(--font-sans);
+  font-size: clamp(12px, 1.2vw, 13px);
+  color: #9AB0A6;
+}
+
+.footer-legal-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-legal-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(12px, 1.2vw, 13px);
+  color: #9AB0A6;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  text-decoration: none;
+}
+
+.footer-legal-link:hover {
+  color: #F7F5EF;
+}
+
+.footer-legal-divider {
+  color: rgba(255, 255, 255, 0.25);
+  font-size: 0.78rem;
+}
+
+.footer-back-top-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #D4AF55;
+  background: linear-gradient(145deg, rgba(212, 175, 85, 0.22) 0%, rgba(212, 175, 85, 0.06) 100%);
+  color: #D4AF55;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.3),
+    inset 0 1px 1px rgba(212, 175, 85, 0.5),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.2);
+  transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
+  margin-left: 6px;
+}
+
+.footer-back-top-btn svg {
+  filter: drop-shadow(0 1.5px 2px rgba(0, 0, 0, 0.4));
+}
+
+.footer-back-top-btn:hover {
+  background: linear-gradient(145deg, #E2B968 0%, #C49839 100%);
+  color: #042C24;
+  box-shadow: 0 6px 16px rgba(212, 175, 85, 0.45);
+  transform: translateY(-2px) scale(1.08);
+}
+
+/* --------------------------------------------------------------------------
+   Lightweight Accessible Legal Modal Dialog
+   -------------------------------------------------------------------------- */
+.footer-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(4, 44, 36, 0.75);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.footer-modal-dialog {
+  background-color: #FFFFFF;
+  color: #102B29;
+  border-radius: 16px;
+  max-width: 540px;
+  width: 100%;
+  padding: 28px 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  position: relative;
+  animation: footerModalFadeIn 0.25s ease-out;
+}
+
+@keyframes footerModalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.footer-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #E6ECE3;
+  padding-bottom: 12px;
+}
+
+.footer-modal-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: #063B30;
+  margin: 0;
+}
+
+.footer-modal-close {
+  background: none;
+  border: none;
+  color: #53635E;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.footer-modal-close:hover {
+  background-color: #F7F5EF;
+  color: #102B29;
+}
+
+.footer-modal-body p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #53635E;
+  margin: 0 0 12px 0;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .footer-col-header {
+    cursor: pointer;
+    padding: 8px 0;
+    margin-bottom: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .footer-accordion-icon {
+    display: block;
+  }
+
+  .footer-nav-list,
+  .footer-services-list {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s cubic-bezier(0.25, 1, 0.5, 1), padding 0.3s ease;
+    padding-top: 0;
+  }
+
+  .footer-nav-list.is-expanded,
+  .footer-services-list.is-expanded {
+    max-height: 300px;
+    padding-top: 12px;
+  }
+
+  .footer-bottom-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding-bottom: 72px; /* Extra bottom clearance on mobile for floating buttons */
+    padding-right: 0;
+  }
+
+  .footer-btn-cta {
+    width: 100%;
+    justify-content: center;
+  }
+}

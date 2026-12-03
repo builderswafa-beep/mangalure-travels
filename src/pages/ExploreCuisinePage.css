@@ -1,0 +1,783 @@
+/* ==========================================================================
+   ExploreCuisinePage.css â€” Dedicated Mangalorean Cuisine & Local Food Directory
+   ========================================================================== */
+
+.cuisine-page {
+  min-height: 100vh;
+  background-color: #F8F6F0;
+  color: #1A2E2B;
+  font-family: var(--font-sans);
+}
+
+.cuisine-container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ── Topbar Breadcrumbs ─────────────────────────────────────────────────── */
+.cuisine-topbar {
+  background-color: #052B26;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 85px 0 14px 0;
+}
+
+.cuisine-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.cuisine-breadcrumbs a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+.cuisine-breadcrumbs a:hover {
+  color: #D4AF55;
+}
+
+.cuisine-breadcrumbs .sep {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.cuisine-breadcrumbs .current {
+  color: #D4AF55;
+  font-weight: 600;
+}
+
+/* ── Hero Section ──────────────────────────────────────────────────────── */
+.cuisine-hero {
+  position: relative;
+  background-color: #062D28;
+  color: #FFFFFF;
+  padding: 68px 0 60px;
+  overflow: hidden;
+}
+
+.cuisine-hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.cuisine-hero__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.28;
+  filter: saturate(1.2);
+}
+
+.cuisine-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(6, 45, 40, 0.95) 0%, rgba(7, 59, 53, 0.88) 100%);
+}
+
+.cuisine-hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 860px;
+}
+
+.cuisine-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(212, 175, 85, 0.15);
+  border: 1px solid rgba(212, 175, 85, 0.35);
+  color: #E6C875;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.cuisine-title {
+  font-family: var(--font-serif);
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #FFFFFF;
+  margin: 0 0 12px;
+}
+
+.cuisine-subtitle {
+  display: block;
+  font-size: 20px;
+  font-weight: 400;
+  color: #E2E8F0;
+  margin-top: 8px;
+  font-family: var(--font-sans);
+}
+
+.cuisine-desc {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #CBD5E1;
+  margin: 0 0 32px;
+}
+
+.cuisine-hero-stats {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 12px 28px;
+  border-radius: 12px;
+}
+
+.cuisine-stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.cuisine-stat .num {
+  font-size: 22px;
+  font-weight: 700;
+  color: #E6C875;
+  font-family: var(--font-serif);
+}
+
+.cuisine-stat .lbl {
+  font-size: 12px;
+  color: #E2E8F0;
+  font-weight: 500;
+}
+
+.cuisine-stat-sep {
+  width: 1px;
+  height: 28px;
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* ── Controls Section ──────────────────────────────────────────────────── */
+.cuisine-controls-sec {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E2E8F0;
+  padding: 20px 0 16px;
+  position: sticky;
+  top: 76px;
+  z-index: 10;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+}
+
+.cuisine-controls-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.cuisine-search-box {
+  position: relative;
+  flex: 1;
+  min-width: 280px;
+}
+
+.cuisine-search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748B;
+}
+
+.cuisine-search-box input {
+  width: 100%;
+  height: 44px;
+  padding: 0 42px 0 38px;
+  border: 1.5px solid #CBD5E1;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #0F172A;
+  background-color: #F8FAFC;
+  transition: all 0.2s ease;
+}
+
+.cuisine-search-box input:focus {
+  outline: none;
+  border-color: #073B35;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 0 3px rgba(7, 59, 53, 0.1);
+}
+
+.cuisine-search-clear {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748B;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.cuisine-search-clear:hover {
+  color: #0F172A;
+}
+
+/* Dietary segmented buttons */
+.cuisine-diet-filter {
+  display: inline-flex;
+  align-items: center;
+  background-color: #F1F5F9;
+  padding: 4px;
+  border-radius: 10px;
+  gap: 4px;
+}
+
+.diet-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: none;
+  background: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.diet-btn:hover {
+  color: #0F172A;
+}
+
+.diet-btn--active {
+  background-color: #FFFFFF;
+  color: #073B35;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.diet-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.diet-dot--veg { background-color: #16A34A; }
+.diet-dot--seafood { background-color: #0284C7; }
+.diet-dot--nonveg { background-color: #DC2626; }
+
+/* Category pills */
+.cuisine-cat-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+
+.cuisine-cat-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.cuisine-pill {
+  padding: 7px 16px;
+  border-radius: 20px;
+  border: 1px solid #E2E8F0;
+  background-color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 500;
+  color: #475569;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.cuisine-pill:hover {
+  background-color: #F8FAFC;
+  border-color: #CBD5E1;
+  color: #073B35;
+}
+
+.cuisine-pill--active {
+  background-color: #073B35;
+  border-color: #073B35;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+/* ── Main Results Section ───────────────────────────────────────────────── */
+.cuisine-main-sec {
+  padding: 40px 24px 60px;
+}
+
+.cuisine-results-header {
+  margin-bottom: 28px;
+}
+
+.cuisine-results-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+}
+
+.cuisine-results-sub {
+  font-size: 14px;
+  color: #64748B;
+}
+
+/* Dishes Grid */
+.cuisine-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 28px;
+}
+
+.cuisine-card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #E6ECE9;
+  box-shadow: 0 4px 18px rgba(7, 59, 53, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cuisine-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(7, 59, 53, 0.1);
+  border-color: #D4AF55;
+}
+
+.cuisine-card__media {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  background-color: #E2E8F0;
+  display: block;
+}
+
+.cuisine-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.cuisine-card:hover .cuisine-card__img {
+  transform: scale(1.05);
+}
+
+.cuisine-card__overlay-tags {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+}
+
+.cuisine-card__badge {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  backdrop-filter: blur(4px);
+}
+
+.badge-seafood {
+  background: rgba(2, 132, 199, 0.9);
+  color: #FFFFFF;
+}
+
+.badge-veg {
+  background: rgba(22, 163, 74, 0.9);
+  color: #FFFFFF;
+}
+
+.badge-nonveg {
+  background: rgba(185, 28, 28, 0.9);
+  color: #FFFFFF;
+}
+
+.cuisine-spice-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #FBBF24;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cuisine-card__content {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.cuisine-card__header {
+  margin-bottom: 8px;
+}
+
+.cuisine-card__name {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 700;
+  color: #073B35;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.cuisine-card__name a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.cuisine-card__name a:hover {
+  color: #D4AF55;
+}
+
+.cuisine-card__kannada {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748B;
+}
+
+.cuisine-card__tagline {
+  font-size: 14px;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
+.cuisine-card__ingredients {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.ing-tag {
+  background-color: #F1F5F9;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.ing-more {
+  background-color: #E2E8F0;
+  color: #64748B;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.cuisine-card__places {
+  background-color: #FAF8F2;
+  border-left: 3px solid #D4AF55;
+  padding: 10px 12px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 18px;
+}
+
+.places-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #8C6A1D;
+  margin-bottom: 4px;
+}
+
+.places-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.place-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1E293B;
+}
+
+.cuisine-card__footer {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid #F1F5F9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cuisine-card__type {
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748B;
+  text-transform: capitalize;
+}
+
+.cuisine-card__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #073B35;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.cuisine-card__cta:hover {
+  color: #D4AF55;
+  transform: translateX(3px);
+}
+
+/* Empty state */
+.cuisine-empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px dashed #CBD5E1;
+}
+
+.empty-icon {
+  color: #94A3B8;
+  margin-bottom: 16px;
+}
+
+.cuisine-empty-state h3 {
+  font-size: 20px;
+  color: #0F172A;
+  margin: 0 0 8px;
+}
+
+.cuisine-empty-state p {
+  color: #64748B;
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.cuisine-reset-btn {
+  background-color: #073B35;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.cuisine-reset-btn:hover {
+  background-color: #052D28;
+}
+
+/* ── Four Traditions Section ────────────────────────────────────────────── */
+.cuisine-traditions-sec {
+  background-color: #073B35;
+  color: #FFFFFF;
+  padding: 72px 0;
+}
+
+.cuisine-traditions-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 52px;
+}
+
+.cuisine-traditions-header .eyebrow {
+  color: #D4AF55;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.cuisine-traditions-header .title {
+  font-family: var(--font-serif);
+  font-size: 34px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 10px 0 14px;
+}
+
+.cuisine-traditions-header .desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #CBD5E1;
+}
+
+.traditions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.tradition-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 28px 22px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.2s ease;
+}
+
+.tradition-card:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-color: #D4AF55;
+}
+
+.tradition-num {
+  font-size: 26px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: #D4AF55;
+  margin-bottom: 12px;
+}
+
+.tradition-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0 0 10px;
+}
+
+.tradition-desc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #CBD5E1;
+  margin: 0 0 18px;
+  flex: 1;
+}
+
+.tradition-dishes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tradition-dishes span {
+  background: rgba(212, 175, 85, 0.15);
+  border: 1px solid rgba(212, 175, 85, 0.3);
+  color: #E6C875;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* ── CTA Banner ─────────────────────────────────────────────────────────── */
+.cuisine-cta-sec {
+  padding: 60px 0;
+  background-color: #F8F6F0;
+}
+
+.cuisine-cta-banner {
+  background: linear-gradient(135deg, #052D28 0%, #073B35 100%);
+  border: 1px solid #D4AF55;
+  border-radius: 18px;
+  padding: 40px 48px;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.cuisine-cta-title {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  margin: 0 0 8px;
+  color: #FFFFFF;
+}
+
+.cuisine-cta-desc {
+  font-size: 15px;
+  color: #CBD5E1;
+  max-width: 580px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.cuisine-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #D4AF55;
+  color: #073B35;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 14px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.cuisine-cta-btn:hover {
+  background: #E5BE64;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(212, 175, 85, 0.3);
+}
+
+/* ── Responsive Queries ─────────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .traditions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .cuisine-title {
+    font-size: 30px;
+  }
+  .cuisine-subtitle {
+    font-size: 16px;
+  }
+  .cuisine-grid {
+    grid-template-columns: 1fr;
+  }
+  .traditions-grid {
+    grid-template-columns: 1fr;
+  }
+  .cuisine-cta-banner {
+    padding: 30px 24px;
+  }
+}
