@@ -1,35 +1,45 @@
-import { useMemo, useEffect } from 'react'
+import { useMemo, useEffect, useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
-import {
-  MapPin,
-  ExternalLink,
-  ArrowLeft,
-  CheckCircle2,
-  Compass,
-} from 'lucide-react'
+import { MapPin, ExternalLink, ArrowLeft, Compass, Route, Clock, Bus, Info, X } from 'lucide-react'
 import Navbar from '../components/Navbar'
 import SiteFooter from '../components/SiteFooter'
-import {
-  NEARBY_DESTINATIONS,
-  getNearbyDestinationBySlug,
-} from '../data/exploreDiscoveryData'
+import { nearbyDestinationService } from '../services/nearbyDestinationService'
+import NearbyDestinationCard from '../components/NearbyDestinationCard'
 import './ExploreDiscoveryPages.css'
 
 export default function ExploreNearbyDestinationDetailPage() {
   const { destSlug } = useParams()
+  const [galleryOpen, setGalleryOpen] = useState(false)
 
   const destination = useMemo(() => {
-    return getNearbyDestinationBySlug(destSlug) || NEARBY_DESTINATIONS[0]
+    return nearbyDestinationService.getBySlug(destSlug)
   }, [destSlug])
 
   useEffect(() => {
+    if (!destination) return
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
     document.title = `${destination.name} | Nearby Destinations — MangaloreTravells`
   }, [destination])
 
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-    destination.mapsQuery || `${destination.name}, ${destination.location}`
-  )}`
+  if (!destination) {
+    return (
+      <div className="disc-page">
+        <Navbar />
+        <main className="disc-container disc-detail-main">
+          <h1>Destination not found</h1>
+          <Link className="disc-btn-outline" to="/explore-mangalore/nearby-destinations">Back to nearby destinations</Link>
+        </main>
+        <SiteFooter />
+      </div>
+    )
+  }
+
+  const allDestinations = nearbyDestinationService.getPublished()
+  const related = allDestinations
+    .filter((item) => item.slug !== destination.slug)
+    .slice(0, 4)
+  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination.mapsQuery || `${destination.name}, ${destination.location}`)}`
+  const gallery = Array.isArray(destination.gallery) ? destination.gallery : []
 
   return (
     <div className="disc-page">
@@ -93,26 +103,38 @@ export default function ExploreNearbyDestinationDetailPage() {
             </div>
           </div>
 
-          {/* Right Column: Large Authentic Photograph + Supporting Gallery */}
+          {/* Right Column: Single Destination Photograph */}
           <div className="disc-detail-gallery">
             <div className="disc-detail-hero-photo">
-              <img src={destination.image} alt={destination.name} />
+              {destination.image ? (
+                <img src={destination.image} alt={destination.imageAlt || `${destination.name} destination photograph`} />
+              ) : (
+                <div className="nearby-card__fallback"><MapPin size={24} /><span>Photo pending review</span></div>
+              )}
             </div>
-
-            {Array.isArray(destination.gallery) && destination.gallery.length > 0 && (
-              <div className="disc-support-gallery">
-                {destination.gallery.map((imgSrc, idx) => (
-                  <div key={idx} className="disc-support-thumb">
-                    <img
-                      src={imgSrc}
-                      alt={`${destination.name} scenic view ${idx + 2}`}
-                      loading="lazy"
-                    />
-                  </div>
-                ))}
-              </div>
+            {gallery.length > 0 && (
+              <button type="button" className="nearby-gallery-button" onClick={() => setGalleryOpen(true)}>
+                View Photos
+              </button>
             )}
           </div>
+        </div>
+
+        <div className="nearby-about-grid">
+          <section className="disc-section-block nearby-about">
+            <h2 className="disc-section-heading">About the Destination</h2>
+            <p className="disc-prose">{destination.fullIntro}</p>
+            {destination.about && <p className="disc-prose">{destination.about}</p>}
+          </section>
+          <aside className="nearby-travel-info" aria-label="Quick travel information">
+            <h2>Quick Travel Information</h2>
+            {destination.location && <div><MapPin size={16} /><span><strong>Location</strong>{destination.location}</span></div>}
+            {destination.distanceFromMangaluru && <div><Route size={16} /><span><strong>Distance</strong>{destination.distanceFromMangaluru}</span></div>}
+            {destination.duration && <div><Clock size={16} /><span><strong>Trip duration</strong>{destination.duration}</span></div>}
+            {destination.bestTime && <div><Info size={16} /><span><strong>Best time</strong>{destination.bestTime}</span></div>}
+            {destination.transport && <div><Bus size={16} /><span><strong>Transport</strong>{destination.transport}</span></div>}
+            <a href={mapsUrl} target="_blank" rel="noreferrer" className="nearby-info-link">Get Directions <ExternalLink size={14} /></a>
+          </aside>
         </div>
 
         {/* Places to Explore */}
@@ -120,30 +142,56 @@ export default function ExploreNearbyDestinationDetailPage() {
           destination.placesToExplore.length > 0 && (
             <section className="disc-section-block">
               <h2 className="disc-section-heading">Places to Explore</h2>
-              <div className="disc-highlights-grid">
+              <div className="nearby-attraction-grid">
                 {destination.placesToExplore.map((place, idx) => (
-                  <div key={idx} className="disc-highlight-item">
-                    <CheckCircle2 size={17} />
+                  <article key={idx} className="nearby-attraction-card">
+                    {place.image ? <img src={place.image} alt={place.imageAlt || place.name} loading="lazy" /> : <div className="nearby-attraction-fallback"><MapPin size={16} /></div>}
                     <div>
-                      <div style={{ fontWeight: 700, marginBottom: '2px' }}>
-                        {place.name}
-                      </div>
-                      <div
-                        style={{
-                          fontWeight: 400,
-                          fontSize: '0.84rem',
-                          color: '#4B5563',
-                        }}
-                      >
-                        {place.note}
-                      </div>
+                      <h3>{place.name}</h3>
+                      {place.location && <p className="nearby-attraction-location">{place.location}</p>}
+                      <p>{place.note}</p>
+                      {place.detailUrl && <Link to={place.detailUrl}>View Details <ExternalLink size={13} /></Link>}
                     </div>
-                  </div>
+                  </article>
                 ))}
               </div>
             </section>
           )}
+
+        {destination.howToReach && (
+          <section className="disc-section-block">
+            <h2 className="disc-section-heading">How to Reach</h2>
+            <p className="disc-prose">{destination.howToReach}</p>
+          </section>
+        )}
+
+        {Array.isArray(destination.travelTips) && destination.travelTips.length > 0 && (
+          <section className="nearby-travel-tips">
+            <h2>Travel Tips</h2>
+            <ul>{destination.travelTips.map((tip, index) => <li key={index}><Info size={15} /><span>{tip}</span></li>)}</ul>
+          </section>
+        )}
+
+        {related.length > 0 && (
+          <section className="nearby-related">
+            <h2 className="disc-section-heading">Explore Other Nearby Destinations</h2>
+            <div className="nearby-card-grid nearby-card-grid--related">
+              {related.map((item) => <NearbyDestinationCard key={item.id} destination={item} compact />)}
+            </div>
+          </section>
+        )}
       </main>
+
+      {galleryOpen && (
+        <div className="nearby-gallery-modal" role="dialog" aria-modal="true" aria-label={`${destination.name} photographs`}>
+          <button type="button" className="nearby-gallery-close" onClick={() => setGalleryOpen(false)} aria-label="Close gallery"><X size={20} /></button>
+          <div className="nearby-gallery-grid">
+            {gallery.map((image, index) => (
+              <img key={index} src={typeof image === 'string' ? image : image.src} alt={typeof image === 'string' ? `${destination.name} photograph ${index + 1}` : image.alt} loading="lazy" />
+            ))}
+          </div>
+        </div>
+      )}
 
       <SiteFooter />
     </div>

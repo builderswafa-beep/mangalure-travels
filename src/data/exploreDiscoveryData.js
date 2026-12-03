@@ -119,6 +119,19 @@ export const NEARBY_DESTINATIONS = [
     slug: 'udupi-malpe',
     name: 'Udupi & Malpe',
     location: 'Udupi District, Karnataka',
+    distanceFromMangaluru: 'Approximately 58 km',
+    duration: 'Full day or overnight',
+    bestTime: 'October to March',
+    transport: 'NH 66 road route, Udupi railway station and intercity buses',
+    howToReach: 'From Mangaluru, NH 66 provides the road and intercity bus connection toward Udupi and Malpe. Udupi has a railway station on the Konkan Railway line; local transport is available for Malpe Beach.',
+    travelTips: [
+      'Check sea conditions before entering the water.',
+      'St. Mary’s Island ferry operations are weather and season dependent.',
+      'Temple visits may require advance confirmation of darshan rules.',
+      'Allow separate time for Udupi town and Malpe Beach.',
+    ],
+    about:
+      'Udupi is closely associated with the Krishna temple tradition and vegetarian cuisine of coastal Karnataka, while Malpe is known for its working harbour and accessible Arabian Sea beach.',
     description:
       "Explore Udupi's coastal atmosphere, beaches and nearby attractions, including Malpe Beach.",
     fullIntro:
@@ -126,15 +139,28 @@ export const NEARBY_DESTINATIONS = [
     placesToExplore: [
       {
         name: 'Malpe Beach',
+        location: 'Malpe, Udupi District',
         note: 'Popular Arabian Sea shoreline in Udupi District with coastal views and harbour activity.',
       },
       {
         name: 'Udupi Sri Krishna Matha',
+        location: 'Udupi, Udupi District',
         note: 'Historic temple complex in Udupi known for its spiritual heritage and traditional Udupi cuisine.',
+      },
+      {
+        name: 'St. Mary’s Islands',
+        location: 'Off the coast near Malpe',
+        note: 'Basalt rock formations and island scenery reached by authorised ferry services when operating.',
+      },
+      {
+        name: 'Kaup Beach and Lighthouse',
+        location: 'Kaup, Udupi District',
+        note: 'A coastal beach and lighthouse area south of Udupi.',
       },
     ],
     image: realUdupiMalpeImg,
-    gallery: [discoverCoastalLighthouseImg, coastalSunsetLandscapeImg],
+    imageAlt: 'Coastal destination view of Udupi and Malpe',
+    gallery: [],
     mapsQuery: 'Udupi and Malpe Beach, Udupi District, Karnataka',
   },
   {
@@ -142,6 +168,19 @@ export const NEARBY_DESTINATIONS = [
     slug: 'bekal-fort',
     name: 'Bekal Fort',
     location: 'Kasaragod District, Kerala',
+    distanceFromMangaluru: 'Approximately 65 km',
+    duration: 'Half day or day trip',
+    bestTime: 'October to March',
+    transport: 'NH 66 road route and Kasaragod-area rail connections',
+    howToReach: 'Bekal can be reached by road on NH 66 from Mangaluru. Kasaragod and Bekal Fort stations provide the nearest rail connections, followed by local road transport.',
+    travelTips: [
+      'Check opening hours and ticket information before visiting.',
+      'Carry drinking water and sun protection for exposed ramparts.',
+      'Use designated walkways around the fort structures.',
+      'Confirm monsoon access and weather conditions.',
+    ],
+    about:
+      'Bekal Fort is a large laterite coastal fort with sweeping views of the Arabian Sea. Its stepped ramparts, observation points and open shoreline make it one of the principal heritage attractions of northern Kerala.',
     description:
       'Visit the historic Bekal Fort overlooking the Arabian Sea and enjoy its coastal surroundings.',
     fullIntro:
@@ -149,6 +188,7 @@ export const NEARBY_DESTINATIONS = [
     placesToExplore: [
       {
         name: 'Bekal Fort Ramparts',
+        location: 'Bekal, Kasaragod District',
         note: 'Historic laterite stone walls, observation tower, and coastal sea bastions.',
       },
       {
@@ -157,7 +197,8 @@ export const NEARBY_DESTINATIONS = [
       },
     ],
     image: realBekalFortImg,
-    gallery: [introCoastalFortImg],
+    imageAlt: 'Bekal Fort in Kasaragod District, Kerala',
+    gallery: [],
     mapsQuery: 'Bekal Fort, Kasaragod District, Kerala',
   },
   {
@@ -165,6 +206,19 @@ export const NEARBY_DESTINATIONS = [
     slug: 'murudeshwar',
     name: 'Murudeshwar',
     location: 'Uttara Kannada District, Karnataka',
+    distanceFromMangaluru: 'Approximately 155 km',
+    duration: 'Full day or overnight',
+    bestTime: 'October to March',
+    transport: 'NH 66 road route and Murdeshwar railway station',
+    howToReach: 'Murudeshwar is accessible by NH 66 and intercity buses from Mangaluru. Murdeshwar railway station is on the Konkan Railway line and is the nearest rail stop for local travel.',
+    travelTips: [
+      'Temple rules and photography restrictions may apply in some areas.',
+      'Plan beach visits around local sea conditions.',
+      'Allow time for the gopura and seafront approach.',
+      'Confirm elevator or viewing arrangements locally.',
+    ],
+    about:
+      'Murudeshwar lies on the Uttara Kannada coast, combining a prominent temple complex with a large Shiva statue and views across the Arabian Sea.',
     description:
       'Discover the famous coastal destination known for its Shiva statue, temple and Arabian Sea views.',
     fullIntro:
@@ -184,7 +238,8 @@ export const NEARBY_DESTINATIONS = [
       },
     ],
     image: realMurudeshwarImg,
-    gallery: [discoverBeachSunsetImg],
+    imageAlt: 'Murudeshwar coastal temple and Shiva statue',
+    gallery: [],
     mapsQuery: 'Murudeshwar Temple, Uttara Kannada, Karnataka',
   },
   {
@@ -192,6 +247,19 @@ export const NEARBY_DESTINATIONS = [
     slug: 'coorg-madikeri',
     name: 'Coorg / Madikeri',
     location: 'Kodagu District, Karnataka',
+    distanceFromMangaluru: 'Approximately 135 km',
+    duration: '2–3 days',
+    bestTime: 'October to May',
+    transport: 'Road and intercity bus services via the Western Ghats',
+    howToReach: 'Madikeri is reached by road from Mangaluru through the Western Ghats. No single direct passenger rail station serves Madikeri; road or bus connections are the standard approach.',
+    travelTips: [
+      'Monsoon travel requires caution on ghat roads.',
+      'Book plantation stays and guided estate visits in advance.',
+      'Carry a light jacket because hill temperatures vary.',
+      'Use local transport and avoid restricted plantation access.',
+    ],
+    about:
+      'Madikeri is the principal town of Kodagu, set among forested hills and coffee estates. The wider region is known for cool weather, plantation landscapes and access to hill viewpoints.',
     description:
       'Explore the green hills, coffee-growing region and scenic landscapes of Kodagu.',
     fullIntro:
@@ -207,7 +275,8 @@ export const NEARBY_DESTINATIONS = [
       },
     ],
     image: realCoorgHillsImg,
-    gallery: [waterfallCleanImg],
+    imageAlt: 'Green hill landscape in Kodagu District',
+    gallery: [],
     mapsQuery: 'Madikeri, Kodagu District, Karnataka',
   },
 ]

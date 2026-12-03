@@ -65,6 +65,7 @@ import { travelJournalService } from '../services/travelJournalService'
 import { packageService } from '../services/packageService'
 import { imageAssetService, curatedPresets } from '../services/imageAssetService'
 import { analyticsService } from '../services/analyticsService'
+import { nearbyDestinationService } from '../services/nearbyDestinationService'
 import './AdminDashboardPage.css'
 
 export default function AdminDashboardPage() {
@@ -161,6 +162,7 @@ export default function AdminDashboardPage() {
   const [busRoutes, setBusRoutes] = useState([])
   const [events, setEvents] = useState([])
   const [destinationsList, setDestinationsList] = useState([])
+  const [nearbyDestinationsList, setNearbyDestinationsList] = useState([])
 
   // Tour Packages Management
   const [packagesList, setPackagesList] = useState([])
@@ -281,6 +283,7 @@ export default function AdminDashboardPage() {
     setBusRoutes(exploreMangaloreService.getBusRoutes())
     setEvents(exploreMangaloreService.getEvents())
     setDestinationsList(destinationService.getAllDestinations())
+    setNearbyDestinationsList(nearbyDestinationService.getAll())
     setJournalArticles(travelJournalService.getArticles({ includeDrafts: true }))
     setJournalAlerts(travelJournalService.getLiveAlerts({ includeExpired: true }))
     setJournalEvents(travelJournalService.getEvents())
@@ -2302,6 +2305,66 @@ export default function AdminDashboardPage() {
                   <option value="Adventure">Adventure</option>
                 </select>
               </div>
+            </div>
+
+            <div className="admin-table-wrap" style={{ marginBottom: '20px' }}>
+              <div style={{ padding: '16px 18px', borderBottom: '1px solid #E2E8F0' }}>
+                <h3 style={{ margin: 0, color: '#073B35', fontSize: '1rem' }}>Nearby Destinations CMS</h3>
+                <p style={{ margin: '4px 0 0', color: '#64748B', fontSize: '12px' }}>
+                  Edit cover photography and publication visibility for the Explore Mangalore nearby-destination directory.
+                </p>
+              </div>
+              <table className="admin-table">
+                <thead>
+                  <tr>
+                    <th>Destination</th>
+                    <th>Location</th>
+                    <th>Distance</th>
+                    <th>Photo</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {nearbyDestinationsList.map((dest) => (
+                    <tr key={dest.id}>
+                      <td><strong>{dest.name}</strong></td>
+                      <td>{dest.location}</td>
+                      <td>{dest.distanceFromMangaluru || 'Not verified'}</td>
+                      <td>
+                        <input
+                          type="url"
+                          value={dest.image || ''}
+                          aria-label={`${dest.name} cover photograph URL`}
+                          onChange={(event) =>
+                            setNearbyDestinationsList((items) =>
+                              items.map((item) => item.id === dest.id ? { ...item, image: event.target.value } : item)
+                            )
+                          }
+                          onBlur={(event) => {
+                            nearbyDestinationService.update(dest.slug, { image: event.target.value })
+                            showNotify(`${dest.name} cover photograph updated`)
+                          }}
+                          style={{ width: '260px', maxWidth: '100%' }}
+                        />
+                      </td>
+                      <td>
+                        <button
+                          type="button"
+                          className={`toggle-status-btn ${dest.published !== false ? 'active' : ''}`}
+                          onClick={() => {
+                            const next = dest.published === false
+                            nearbyDestinationService.update(dest.slug, { published: next })
+                            setNearbyDestinationsList(nearbyDestinationService.getAll())
+                            showNotify(`${dest.name} ${next ? 'published' : 'unpublished'}`)
+                          }}
+                        >
+                          {dest.published !== false ? 'Published' : 'Draft'}
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
 
             {/* Destinations Table */}

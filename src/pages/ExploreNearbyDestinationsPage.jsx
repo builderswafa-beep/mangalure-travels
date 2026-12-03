@@ -1,12 +1,18 @@
-import { useEffect } from 'react'
+import { useEffect, useMemo } from 'react'
 import { Link } from 'react-router-dom'
-import { MapPin, ArrowRight, Compass } from 'lucide-react'
+import { Compass } from 'lucide-react'
 import Navbar from '../components/Navbar'
 import SiteFooter from '../components/SiteFooter'
-import { NEARBY_DESTINATIONS } from '../data/exploreDiscoveryData'
+import NearbyDestinationCard from '../components/NearbyDestinationCard'
+import { nearbyDestinationService } from '../services/nearbyDestinationService'
 import './ExploreDiscoveryPages.css'
 
 export default function ExploreNearbyDestinationsPage() {
+  const destinations = useMemo(
+    () => nearbyDestinationService.getPublished(),
+    []
+  )
+
   useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
     document.title = 'Nearby Destinations | Explore Mangalore — MangaloreTravells'
@@ -41,54 +47,18 @@ export default function ExploreNearbyDestinationsPage() {
 
           <div className="disc-hero-right">
             <img
-              src={NEARBY_DESTINATIONS[1].image}
-              alt="Bekal Fort overlooking the Arabian Sea"
+              src={destinations[1]?.image || destinations[0]?.image}
+              alt={destinations[1]?.imageAlt || destinations[0]?.imageAlt || 'Regional destination near Mangaluru'}
             />
           </div>
         </div>
       </header>
 
-      {/* ── 4 Destination Cards (2x2 Grid) ────────────────────────── */}
+      {/* ── Compact Destination Grid ─────────────────────────────── */}
       <main className="disc-container disc-main">
-        <div className="disc-grid-2">
-          {NEARBY_DESTINATIONS.map((dest) => (
-            <article key={dest.id} className="disc-card">
-              <Link
-                to={`/explore-mangalore/nearby-destinations/${dest.slug}`}
-                className="disc-card-media"
-              >
-                <img src={dest.image} alt={dest.name} loading="lazy" />
-                <span className="disc-card-badge">
-                  <MapPin size={12} />
-                  <span>{dest.location}</span>
-                </span>
-              </Link>
-
-              <div className="disc-card-body">
-                <h2 className="disc-card-title">
-                  <Link to={`/explore-mangalore/nearby-destinations/${dest.slug}`}>
-                    {dest.name}
-                  </Link>
-                </h2>
-
-                <div className="disc-card-loc">
-                  <MapPin size={14} />
-                  <span>{dest.location}</span>
-                </div>
-
-                <p className="disc-card-desc">{dest.description}</p>
-
-                <div className="disc-card-footer">
-                  <Link
-                    to={`/explore-mangalore/nearby-destinations/${dest.slug}`}
-                    className="disc-btn-dark disc-btn-dark--full"
-                  >
-                    <span>Explore Destination</span>
-                    <ArrowRight size={14} />
-                  </Link>
-                </div>
-              </div>
-            </article>
+        <div className="nearby-card-grid">
+          {destinations.map((dest) => (
+            <NearbyDestinationCard key={dest.id} destination={dest} />
           ))}
         </div>
       </main>
