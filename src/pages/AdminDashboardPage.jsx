@@ -67,7 +67,102 @@ import { packageService } from '../services/packageService'
 import { imageAssetService, curatedPresets } from '../services/imageAssetService'
 import { analyticsService } from '../services/analyticsService'
 import { nearbyDestinationService } from '../services/nearbyDestinationService'
+import { getConfirmedEventDates } from '../utils/eventUtils'
+import realPanamburImg from '../assets/real_panambur_beach.jpg'
+import realKudroliImg from '../assets/real_kudroli_temple.jpg'
+import kudremukhImg from '../assets/journal/kudremukh_featured.jpg'
 import './AdminDashboardPage.css'
+
+const EMPTY_JOURNAL_EVENT_FORM = {
+  title: '',
+  slug: '',
+  dates: '',
+  season: '',
+  location: 'Mangalore, Karnataka',
+  venue: '',
+  organizer: '',
+  category: 'Cultural Events',
+  badge: 'Seasonal',
+  statusLabel: 'Seasonal Calendar',
+  eventStatus: 'seasonal',
+  dateStatus: 'awaiting',
+  startDate: '',
+  endDate: '',
+  startTime: '',
+  endTime: '',
+  shortIntro: '',
+  description: '',
+  about: '',
+  traditions: '',
+  highlights: '',
+  schedule: '',
+  scheduleSource: '',
+  howToReach: '',
+  visitorInfo: '',
+  etiquette: '',
+  entryInformation: '',
+  image: '',
+  imageAlt: '',
+  imageSource: '',
+  imageSourceUrl: '',
+  imageLicense: '',
+  imageLicenseUrl: '',
+  imageAttribution: '',
+  officialSourceUrl: '',
+  directionsUrl: '',
+  latitude: '',
+  longitude: '',
+  relatedEvents: '',
+  lastVerifiedDate: '',
+  seoTitle: '',
+  seoDescription: '',
+  status: 'draft',
+}
+
+const JOURNAL_EVENT_INPUTS = [
+  { key: 'title', label: 'Event name', required: true },
+  { key: 'slug', label: 'URL slug' },
+  { key: 'category', label: 'Category' },
+  { key: 'badge', label: 'Card label' },
+  { key: 'statusLabel', label: 'Date status label' },
+  { key: 'location', label: 'Location' },
+  { key: 'venue', label: 'Venue' },
+  { key: 'organizer', label: 'Organizer / reference' },
+  { key: 'season', label: 'Annual or seasonal period' },
+  { key: 'startDate', label: 'Confirmed start date', type: 'date' },
+  { key: 'endDate', label: 'Confirmed end date', type: 'date' },
+  { key: 'startTime', label: 'Start time (IST)', type: 'time' },
+  { key: 'endTime', label: 'End time (IST)', type: 'time' },
+  { key: 'scheduleSource', label: 'Date / schedule source' },
+  { key: 'officialSourceUrl', label: 'Official event website' },
+  { key: 'directionsUrl', label: 'Directions URL' },
+  { key: 'latitude', label: 'Map latitude', type: 'number' },
+  { key: 'longitude', label: 'Map longitude', type: 'number' },
+  { key: 'lastVerifiedDate', label: 'Last verified date', type: 'date' },
+  { key: 'image', label: 'Photograph URL' },
+  { key: 'imageAlt', label: 'Photograph alt text' },
+  { key: 'imageSource', label: 'Photograph source' },
+  { key: 'imageSourceUrl', label: 'Photograph source page URL' },
+  { key: 'imageAttribution', label: 'Photographer / attribution' },
+  { key: 'imageLicense', label: 'Photograph license' },
+  { key: 'imageLicenseUrl', label: 'License URL' },
+  { key: 'relatedEvents', label: 'Related event IDs (comma or line separated)' },
+  { key: 'seoTitle', label: 'SEO title' },
+]
+
+const JOURNAL_EVENT_TEXTAREAS = [
+  { key: 'shortIntro', label: 'Short introduction' },
+  { key: 'description', label: 'About the event', required: true },
+  { key: 'about', label: 'Additional background / significance' },
+  { key: 'traditions', label: 'Celebrations and traditions' },
+  { key: 'highlights', label: 'Event highlights (one per line)' },
+  { key: 'schedule', label: 'Confirmed schedule (one item per line)' },
+  { key: 'howToReach', label: 'How to reach / transport details' },
+  { key: 'visitorInfo', label: 'Visitor information (one item per line)' },
+  { key: 'etiquette', label: 'Cultural etiquette / photography guidance' },
+  { key: 'entryInformation', label: 'Entry information' },
+  { key: 'seoDescription', label: 'SEO description' },
+]
 
 export default function AdminDashboardPage() {
   const [activeTab, setActiveTab] = useState('overview') // overview, listings, submissions, corrections, busRoutes, events, destinations, journal, enquiries, users, media
@@ -139,15 +234,8 @@ export default function AdminDashboardPage() {
     pendingPosts: []
   })
   const [transportHubForm, setTransportHubForm] = useState(null)
-  const [newEventForm, setNewEventForm] = useState({
-    title: '',
-    dates: 'Seasonal / Annual',
-    location: 'Mangalore, Karnataka',
-    category: 'Cultural',
-    badge: 'Annual Season',
-    description: '',
-    image: ''
-  })
+  const [newEventForm, setNewEventForm] = useState({ ...EMPTY_JOURNAL_EVENT_FORM })
+  const [editingJournalEventId, setEditingJournalEventId] = useState(null)
   const [newAlertForm, setNewAlertForm] = useState({
     title: '',
     location: 'Mangalore',
@@ -183,7 +271,7 @@ export default function AdminDashboardPage() {
     originalPrice: 1999,
     pricingUnit: '/ person',
     badge: 'Popular',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+    image: realPanamburImg,
     description: '',
     inclusions: 'AC Cab, Sightseeing, Driver Allowance',
     highlights: 'Scenic beaches, Temple tour, Coastal meals'
@@ -270,7 +358,7 @@ export default function AdminDashboardPage() {
     duration: '2 – 3 Days',
     budgetTier: 'Mid-range',
     badge: 'Popular',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+    image: realPanamburImg,
     shortDesc: '',
     headline: '',
     published: true,
@@ -289,7 +377,7 @@ export default function AdminDashboardPage() {
     setNearbyDestinationsList(nearbyDestinationService.getAll())
     setJournalArticles(travelJournalService.getArticles({ includeDrafts: true }))
     setJournalAlerts(travelJournalService.getLiveAlerts({ includeExpired: true }))
-    setJournalEvents(travelJournalService.getEvents())
+    setJournalEvents(travelJournalService.getEvents({ includeDrafts: true }))
     setJournalReviews(travelJournalService.getReviews({ includePending: true }))
     setJournalPosts(travelJournalService.getPosts('all', 'latest', { includePending: true }))
     setJournalAuditReport(travelJournalService.getJournalAuditReport())
@@ -364,7 +452,7 @@ export default function AdminDashboardPage() {
             id: 'med-1',
             name: 'Panambur Beach Golden Sunset',
             category: 'destinations',
-            url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+            url: realPanamburImg,
             altText: 'Scenic golden hour at Panambur Beach Mangalore',
             caption: 'Main featured photography for Panambur and coastal experiences',
             date: 'Uploaded Today'
@@ -373,7 +461,7 @@ export default function AdminDashboardPage() {
             id: 'med-2',
             name: 'Kudroli Temple Illuminations',
             category: 'attractions',
-            url: 'https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=1200&q=80',
+            url: realKudroliImg,
             altText: 'Kudroli Gokarnanatheshwara Temple decorated for Dasara festival',
             caption: 'Heritage and spiritual tourism hero photography',
             date: 'Uploaded Today'
@@ -382,7 +470,7 @@ export default function AdminDashboardPage() {
             id: 'med-3',
             name: 'Kudremukh Grassland Peak',
             category: 'packages',
-            url: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80',
+            url: kudremukhImg,
             altText: 'Kudremukh rolling green Shola hills trek',
             caption: 'Trekking & hill station package hero image',
             date: 'Uploaded Today'
@@ -708,7 +796,7 @@ export default function AdminDashboardPage() {
       duration: '2 – 3 Days',
       budgetTier: 'Mid-range',
       badge: 'Popular',
-      image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+      image: realPanamburImg,
       shortDesc: '',
       headline: '',
       published: true,
@@ -821,33 +909,144 @@ export default function AdminDashboardPage() {
 
   const handleCreateJournalEvent = (e) => {
     e.preventDefault()
-    if (!newEventForm.title.trim() || !newEventForm.description.trim()) return
+    if (!newEventForm.title.trim() || !newEventForm.description.trim()) {
+      showNotify('Event name and description are required.', 'warning')
+      return
+    }
+
+    const existing = editingJournalEventId
+      ? travelJournalService.getEvents({ includeDrafts: true }).find((event) => event.id === editingJournalEventId)
+      : null
+    const slug = newEventForm.slug.trim() ||
+      existing?.slug ||
+      newEventForm.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+    const splitValues = (value) => value.split(/\r?\n|,/).map((item) => item.trim()).filter(Boolean)
+    const imageMeta = newEventForm.imageLicense.trim() && newEventForm.imageSourceUrl.trim()
+      ? {
+          alt: newEventForm.imageAlt.trim(),
+          source: newEventForm.imageSource.trim(),
+          sourceUrl: newEventForm.imageSourceUrl.trim(),
+          attribution: newEventForm.imageAttribution.trim(),
+          license: newEventForm.imageLicense.trim(),
+          licenseUrl: newEventForm.imageLicenseUrl.trim(),
+        }
+      : null
 
     const eventObj = {
       ...newEventForm,
-      id: `evt-${Date.now()}`,
-      slug: newEventForm.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+      id: existing?.id || `evt-${Date.now()}`,
+      slug,
+      dates: newEventForm.startDate
+        ? `${newEventForm.startDate}${newEventForm.endDate ? ` – ${newEventForm.endDate}` : ''}`
+        : newEventForm.season,
+      seasonalPeriod: newEventForm.season,
+      source: newEventForm.organizer,
+      highlights: splitValues(newEventForm.highlights),
+      schedule: splitValues(newEventForm.schedule),
+      relatedEvents: splitValues(newEventForm.relatedEvents),
+      latitude: newEventForm.latitude ? Number(newEventForm.latitude) : null,
+      longitude: newEventForm.longitude ? Number(newEventForm.longitude) : null,
+      imageMeta,
+    }
+
+    if (eventObj.dateStatus === 'confirmed' && !getConfirmedEventDates(eventObj)) {
+      showNotify('Enter a valid confirmed start date and an end date that is not earlier.', 'warning')
+      return
+    }
+
+    if (
+      eventObj.dateStatus === 'confirmed' &&
+      !eventObj.scheduleSource.trim() &&
+      !eventObj.officialSourceUrl.trim()
+    ) {
+      showNotify('Add an organizer or official reference for confirmed dates.', 'warning')
+      return
+    }
+
+    if (
+      eventObj.status === 'published' &&
+      eventObj.image &&
+      (!imageMeta?.alt || !imageMeta?.source || !imageMeta?.sourceUrl ||
+        !imageMeta?.attribution || !imageMeta?.license || !imageMeta?.licenseUrl)
+    ) {
+      showNotify('Add image alt text, attribution, source, and license details before publishing.', 'warning')
+      return
+    }
+
+    if (Boolean(eventObj.startTime) !== Boolean(eventObj.endTime)) {
+      showNotify('Enter both start and end times, or leave both blank.', 'warning')
+      return
     }
 
     travelJournalService.adminSaveEvent(eventObj)
-    setJournalEvents(travelJournalService.getEvents())
+    setJournalEvents(travelJournalService.getEvents({ includeDrafts: true }))
+    setNewEventForm({ ...EMPTY_JOURNAL_EVENT_FORM })
+    setEditingJournalEventId(null)
+    showNotify(`Event "${eventObj.title}" ${existing ? 'updated' : 'saved'}${eventObj.status === 'draft' ? ' as a draft' : ''}.`)
+  }
+
+  const handleEditJournalEvent = (event) => {
+    const listToText = (value) => Array.isArray(value) ? value.join('\n') : value || ''
+    setEditingJournalEventId(event.id)
     setNewEventForm({
-      title: '',
-      dates: 'Confirmed 2026',
-      location: 'Mangalore, Karnataka',
-      category: 'Cultural',
-      badge: 'Confirmed 2026',
-      description: '',
-      image: 'https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=1200&q=80'
+      ...EMPTY_JOURNAL_EVENT_FORM,
+      title: event.title || '',
+      slug: event.slug || '',
+      dates: event.dates || '',
+      season: event.seasonalPeriod || event.season || '',
+      location: event.location || '',
+      venue: event.venue || '',
+      organizer: event.organizer || event.source || '',
+      category: event.category || 'Cultural Events',
+      badge: event.badge || '',
+      statusLabel: event.statusLabel || '',
+      eventStatus: event.eventStatus || 'seasonal',
+      dateStatus: event.dateStatus || (event.startDate ? 'confirmed' : 'awaiting'),
+      startDate: event.startDate || '',
+      endDate: event.endDate || '',
+      startTime: event.startTime || '',
+      endTime: event.endTime || '',
+      shortIntro: event.shortIntro || '',
+      description: event.description || '',
+      about: event.about || '',
+      traditions: event.traditions || '',
+      highlights: listToText(event.highlights),
+      schedule: listToText(event.schedule),
+      scheduleSource: event.scheduleSource || '',
+      howToReach: event.howToReach || '',
+      visitorInfo: listToText(event.visitorInfo),
+      etiquette: event.etiquette || '',
+      entryInformation: event.entryInformation || '',
+      image: event.image || '',
+      imageAlt: event.imageMeta?.alt || '',
+      imageSource: event.imageMeta?.source || '',
+      imageSourceUrl: event.imageMeta?.sourceUrl || '',
+      imageLicense: event.imageMeta?.license || '',
+      imageLicenseUrl: event.imageMeta?.licenseUrl || '',
+      imageAttribution: event.imageMeta?.attribution || '',
+      officialSourceUrl: event.officialSourceUrl || '',
+      directionsUrl: event.directionsUrl || '',
+      latitude: event.latitude ?? '',
+      longitude: event.longitude ?? '',
+      relatedEvents: listToText(event.relatedEvents),
+      lastVerifiedDate: event.lastVerifiedDate || '',
+      seoTitle: event.seoTitle || '',
+      seoDescription: event.seoDescription || '',
+      status: event.status || 'published',
     })
-    showNotify(`Event "${eventObj.title}" added to 2026 Calendar!`)
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const handleCancelJournalEventEdit = () => {
+    setEditingJournalEventId(null)
+    setNewEventForm({ ...EMPTY_JOURNAL_EVENT_FORM })
   }
 
   const handleDeleteJournalEvent = (eventId, title) => {
     if (window.confirm(`Delete event "${title}"?`)) {
       travelJournalService.adminDeleteEvent(eventId)
-      setJournalEvents(travelJournalService.getEvents())
-      showNotify(`Event "${title}" removed from 2026 Calendar`, 'warning')
+      setJournalEvents(travelJournalService.getEvents({ includeDrafts: true }))
+      showNotify(`Event "${title}" removed`, 'warning')
     }
   }
 
@@ -955,13 +1154,14 @@ export default function AdminDashboardPage() {
       setJournalHeroForm(updated)
       showNotify('Updated Travel Journal Hero background photo')
     } else if (targetType === 'journal-event') {
-      const evts = travelJournalService.getEvents()
+      const evts = travelJournalService.getEvents({ includeDrafts: true })
       const ev = evts.find(e => e.id === targetId || e.slug === targetId)
       if (ev) {
         ev.image = newImageUrl
+        ev.imageMeta = null
         travelJournalService.adminSaveEvent(ev)
-        setJournalEvents(travelJournalService.getEvents())
-        showNotify(`Updated photo for event "${ev.title}"`)
+        setJournalEvents(travelJournalService.getEvents({ includeDrafts: true }))
+        showNotify(`Updated photo for "${ev.title}". Add image source, attribution, and license details before publishing.`)
       }
     }
   }
@@ -988,7 +1188,7 @@ export default function AdminDashboardPage() {
         originalPrice: 1999,
         pricingUnit: '/ person',
         badge: 'Popular',
-        image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+        image: realPanamburImg,
         description: '',
         inclusions: 'AC Cab, Sightseeing, Driver Allowance',
         highlights: 'Scenic beaches, Temple tour, Coastal meals'
@@ -1117,7 +1317,7 @@ export default function AdminDashboardPage() {
       exploreListings: exploreMangaloreService.getListings(),
       visualAssets: imageAssetService.getAllAssets(),
       journalArticles: travelJournalService.getArticles(),
-      journalEvents: travelJournalService.getEvents(),
+      journalEvents: travelJournalService.getEvents({ includeDrafts: true }),
       leads: enquiriesList
     }
     const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' })
@@ -2933,7 +3133,7 @@ export default function AdminDashboardPage() {
                 {/* Add Event Form */}
                 <div className="admin-table-card" style={{ padding: '24px' }}>
                   <h3 style={{ fontSize: '16px', fontWeight: 700, color: '#052B26', marginBottom: '14px' }}>
-                    Publish New 2026 Festival or Regional Event
+                    {editingJournalEventId ? 'Edit Event or Festival' : 'Add Event or Festival'}
                   </h3>
                   <form onSubmit={handleCreateJournalEvent} style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '12px' }}>
@@ -2952,14 +3152,13 @@ export default function AdminDashboardPage() {
                       </div>
                       <div>
                         <label style={{ fontSize: '12px', fontWeight: 600, color: '#4B5563', display: 'block', marginBottom: '4px' }}>
-                          Confirmed 2026 Dates *
+                          Annual / Seasonal Period
                         </label>
                         <input
                           type="text"
-                          required
-                          placeholder="e.g. Oct 12 – Oct 22, 2026"
-                          value={newEventForm.dates}
-                          onChange={(e) => setNewEventForm({ ...newEventForm, dates: e.target.value })}
+                          placeholder="e.g. September – October (annual)"
+                          value={newEventForm.season}
+                          onChange={(e) => setNewEventForm({ ...newEventForm, season: e.target.value })}
                           style={{ width: '100%', padding: '8px 12px', border: '1px solid #D1D5DB', borderRadius: '6px' }}
                         />
                       </div>
@@ -2988,10 +3187,14 @@ export default function AdminDashboardPage() {
                           onChange={(e) => setNewEventForm({ ...newEventForm, category: e.target.value })}
                           style={{ width: '100%', padding: '8px 12px', border: '1px solid #D1D5DB', borderRadius: '6px' }}
                         >
-                          <option value="Cultural">Cultural</option>
+                          <option value="Cultural Events">Cultural Events</option>
+                          <option value="Kambala">Kambala</option>
+                          <option value="Temple Festivals">Temple Festivals</option>
+                          <option value="Church Festivals">Church Festivals</option>
                           <option value="Traditional Sport">Traditional Sport</option>
                           <option value="Beach Festival">Beach Festival</option>
-                          <option value="Religious">Religious</option>
+                          <option value="Religious Festivals">Religious Festivals</option>
+                          <option value="Food Festival">Food Festival</option>
                           <option value="Food & Music">Food & Music</option>
                         </select>
                       </div>
@@ -3035,25 +3238,105 @@ export default function AdminDashboardPage() {
                       />
                     </div>
 
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: '12px' }}>
+                      {[
+                        { key: 'eventStatus', label: 'Schedule type', options: [['annual', 'Annual'], ['seasonal', 'Seasonal'], ['one-time', 'One-time']] },
+                        { key: 'dateStatus', label: 'Date confirmation', options: [['confirmed', 'Confirmed'], ['tentative', 'Tentative'], ['seasonal', 'Seasonal only'], ['awaiting', 'Awaiting announcement']] },
+                        { key: 'status', label: 'Publication status', options: [['draft', 'Draft'], ['published', 'Published']] },
+                      ].map((field) => (
+                        <label key={field.key} style={{ fontSize: '12px', fontWeight: 600, color: '#4B5563' }}>
+                          <span style={{ display: 'block', marginBottom: '4px' }}>{field.label}</span>
+                          <select
+                            value={newEventForm[field.key]}
+                            onChange={(e) => setNewEventForm((current) => ({ ...current, [field.key]: e.target.value }))}
+                            style={{ width: '100%', padding: '8px 12px', border: '1px solid #D1D5DB', borderRadius: '6px' }}
+                          >
+                            {field.options.map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+                          </select>
+                        </label>
+                      ))}
+                      {JOURNAL_EVENT_INPUTS
+                        .filter((field) => !['title', 'category', 'badge', 'location', 'season', 'image'].includes(field.key))
+                        .map((field) => (
+                          <label key={field.key} style={{ fontSize: '12px', fontWeight: 600, color: '#4B5563' }}>
+                            <span style={{ display: 'block', marginBottom: '4px' }}>{field.label}</span>
+                            <input
+                              type={field.type || 'text'}
+                              required={field.key === 'startDate' && newEventForm.dateStatus === 'confirmed'}
+                              step={field.type === 'number' ? 'any' : undefined}
+                              value={newEventForm[field.key] ?? ''}
+                              onChange={(e) => setNewEventForm((current) => ({ ...current, [field.key]: e.target.value }))}
+                              style={{ width: '100%', padding: '8px 12px', border: '1px solid #D1D5DB', borderRadius: '6px' }}
+                            />
+                          </label>
+                        ))}
+                    </div>
+
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '12px' }}>
+                      {JOURNAL_EVENT_TEXTAREAS.filter((field) => field.key !== 'description').map((field) => (
+                        <label key={field.key} style={{ fontSize: '12px', fontWeight: 600, color: '#4B5563' }}>
+                          <span style={{ display: 'block', marginBottom: '4px' }}>{field.label}</span>
+                          <textarea
+                            rows={field.key === 'about' ? 4 : 3}
+                            value={newEventForm[field.key]}
+                            onChange={(e) => setNewEventForm((current) => ({ ...current, [field.key]: e.target.value }))}
+                            style={{ width: '100%', padding: '8px 12px', border: '1px solid #D1D5DB', borderRadius: '6px', resize: 'vertical' }}
+                          />
+                        </label>
+                      ))}
+                    </div>
+
+                    <p style={{ margin: 0, color: '#6B7280', fontSize: '12px' }}>
+                      Exact dates are calendar-eligible only when marked confirmed. Published photographs need alt text, attribution, source, and license details.
+                    </p>
+
                     <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+                      {newEventForm.image && (
+                        <button
+                          type="button"
+                          className="admin-btn admin-btn-outline"
+                          onClick={() => setNewEventForm((current) => ({
+                            ...current,
+                            image: '',
+                            imageAlt: '',
+                            imageSource: '',
+                            imageSourceUrl: '',
+                            imageLicense: '',
+                            imageLicenseUrl: '',
+                            imageAttribution: '',
+                          }))}
+                        >
+                          Remove Photograph
+                        </button>
+                      )}
+                      {editingJournalEventId && (
+                        <button
+                          type="button"
+                          className="admin-btn admin-btn-outline"
+                          onClick={handleCancelJournalEventEdit}
+                          style={{ marginRight: '8px' }}
+                        >
+                          Cancel
+                        </button>
+                      )}
                       <button type="submit" className="admin-btn admin-btn-primary">
-                        <Plus size={15} />
-                        <span>Publish Event</span>
+                        {editingJournalEventId ? <Save size={15} /> : <Plus size={15} />}
+                        <span>{editingJournalEventId ? 'Save Event Changes' : 'Save Event'}</span>
                       </button>
                     </div>
                   </form>
                 </div>
 
-                {/* 2026 Events Table */}
+                {/* Managed Events */}
                 <div className="admin-table-card">
                   <table className="admin-table">
                     <thead>
                       <tr>
                         <th>Event</th>
-                        <th>Dates</th>
+                        <th>Dates / Season</th>
                         <th>Location</th>
                         <th>Category</th>
-                        <th>Badge</th>
+                        <th>Status</th>
                         <th style={{ textAlign: 'right' }}>Actions</th>
                       </tr>
                     </thead>
@@ -3062,11 +3345,15 @@ export default function AdminDashboardPage() {
                         <tr key={evt.id}>
                           <td>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                              <img
-                                src={evt.image}
-                                alt=""
-                                style={{ width: '44px', height: '44px', borderRadius: '6px', objectFit: 'cover' }}
-                              />
+                              {evt.image ? (
+                                <img
+                                  src={evt.image}
+                                  alt=""
+                                  style={{ width: '44px', height: '44px', borderRadius: '6px', objectFit: 'cover' }}
+                                />
+                              ) : (
+                                <span aria-hidden="true" style={{ width: '44px', height: '44px', borderRadius: '6px', background: '#E8EDE5' }} />
+                              )}
                               <div>
                                 <strong>{evt.title}</strong>
                                 <div style={{ fontSize: '12px', color: '#6B7280' }}>
@@ -3077,20 +3364,25 @@ export default function AdminDashboardPage() {
                           </td>
                           <td>
                             <span style={{ fontSize: '13px', fontWeight: 600, color: '#073B35' }}>
-                              {evt.dates}
+                              {evt.startDate
+                                ? `${evt.startDate}${evt.endDate ? ` – ${evt.endDate}` : ''}`
+                                : evt.seasonalPeriod || evt.season || evt.dates || 'Awaiting announcement'}
                             </span>
+                            <div style={{ fontSize: '11px', color: '#6B7280' }}>{evt.dateStatus || 'seasonal / unconfirmed'}</div>
                           </td>
                           <td>{evt.location}</td>
                           <td>
                             <span className="cat-badge">{evt.category}</span>
                           </td>
                           <td>
-                            <span className="status-badge live">{evt.badge || '2026'}</span>
+                            <span className={`status-badge ${evt.status === 'draft' ? 'pending' : 'live'}`}>
+                              {evt.status || 'published'}
+                            </span>
                           </td>
                           <td>
                             <div className="table-actions" style={{ justifyContent: 'flex-end' }}>
                               <Link
-                                to={`/travel-journal/event/${evt.slug || evt.id}`}
+                                to={`/travel-journal/events/${evt.slug || evt.id}`}
                                 target="_blank"
                                 rel="noreferrer"
                                 className="icon-action-btn view"
@@ -3098,6 +3390,14 @@ export default function AdminDashboardPage() {
                               >
                                 <Eye size={15} />
                               </Link>
+                              <button
+                                type="button"
+                                onClick={() => handleEditJournalEvent(evt)}
+                                className="icon-action-btn"
+                                title="Edit event"
+                              >
+                                <Edit3 size={15} />
+                              </button>
                               <button
                                 type="button"
                                 onClick={() => handleDeleteJournalEvent(evt.id, evt.title)}

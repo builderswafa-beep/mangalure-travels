@@ -46,6 +46,7 @@ import {
 } from '../data/travelJournalData'
 import discoverBeachSunsetImg from '../assets/discover-beach-sunset.jpg'
 import { travelJournalService } from '../services/travelJournalService'
+import { getEventDateBadge, getEventDateStatusLabel } from '../utils/eventUtils'
 
 import './TravelJournalPage.css'
 
@@ -999,23 +1000,26 @@ export default function TravelJournalPage() {
 
                 <div className="events-sidebar-list">
                   {upcomingEvents.slice(0, 2).map((ev, evIdx) => {
-                    const seasonBadge = (ev.season || ev.statusLabel || 'Seasonal').split('(')[0].trim()
-                    const parts = seasonBadge.split(/\s+/)
-                    const monthStr = parts[0] || 'Seasonal'
-                    const dayStr = parts.length > 1 ? parts.slice(1).join(' ') : 'Annual'
-                    const locStr = (ev.location || 'Mangalore').split(',')[0]
+                    const dateBadge = getEventDateBadge(ev)
 
                     return (
-                      <Link key={ev.id || `event-${evIdx}`} to={`/travel-journal/events/${ev.slug}`} className="event-sidebar-item">
-                        <div className="event-date-badge">
-                          <span className="event-date-month">{monthStr}</span>
-                          <span className="event-date-day" style={{ fontSize: dayStr.length > 5 ? '0.68rem' : undefined }}>{dayStr}</span>
+                      <Link
+                        key={ev.id || `event-${evIdx}`}
+                        to={`/travel-journal/events/${ev.slug}`}
+                        className="event-sidebar-item"
+                        aria-label={`${ev.title}, ${dateBadge.primary}, ${dateBadge.secondary}`}
+                      >
+                        <div className="event-date-badge" aria-hidden="true">
+                          <span className="event-date-month">{dateBadge.primary}</span>
+                          <span className="event-date-day">{dateBadge.secondary}</span>
                         </div>
                         <div className="event-sidebar-info">
                           <span className="event-sidebar-tag">{ev.badge || ev.category || 'Festival'}</span>
                           <h4 className="event-sidebar-title">{ev.title}</h4>
-                          <span className="event-sidebar-loc"><MapPin size={11} /> {locStr}</span>
+                          <span className="event-sidebar-loc"><MapPin size={11} /> {ev.venue || ev.location || 'Dakshina Kannada'}</span>
                         </div>
+                        <span className="event-sidebar-status">{getEventDateStatusLabel(ev)}</span>
+                        <ArrowRight size={14} className="event-sidebar-arrow" aria-hidden="true" />
                       </Link>
                     )
                   })}

@@ -1,5 +1,12 @@
 // Destinations data for MangaloreTravells carousel
-// Using high-quality Unsplash images as placeholders — replace with licensed professional photographs.
+// Using verified, exact-location photography.
+
+import mangalorePanamburImg from '../assets/real_panambur_beach.jpg'
+import udupiMalpeImg from '../assets/nearby/udupi-malpe.webp'
+import coorgRajasSeatImg from '../assets/nearby/coorg-rajas-seat-alt.webp'
+import chikmagalurMullayanagiriImg from '../assets/nearby/chikmagalur-mullayanagiri.jpg'
+import gokarnaOmBeachImg from '../assets/nearby/gokarna-om-beach.jpg'
+import goaPalolemImg from '../assets/verified/goa-palolem-beach.jpg'
 
 export const destinations = [
   {
@@ -11,9 +18,9 @@ export const destinations = [
     state: 'Karnataka',
     // Mangalore coastal scene
     bgImage:
-      'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=1920&q=85&auto=format&fit=crop',
+      mangalorePanamburImg,
     thumbImage:
-      'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600&q=80&auto=format&fit=crop',
+      mangalorePanamburImg,
     accentColor: '#4a7fa5',
     packages: ['Coastal Weekend', 'Heritage Trail', 'Seafood & Culture'],
   },
@@ -26,9 +33,9 @@ export const destinations = [
     state: 'Karnataka',
     // Indian temple / coastal Karnataka
     bgImage:
-      'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1920&q=85&auto=format&fit=crop',
+      udupiMalpeImg,
     thumbImage:
-      'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&q=80&auto=format&fit=crop',
+      udupiMalpeImg,
     accentColor: '#7a5c3a',
     packages: ['Temple Circuit', 'Island Hopping', 'Culinary Journey'],
   },
@@ -39,11 +46,11 @@ export const destinations = [
     description:
       'Mist-laden coffee estates, cascading waterfalls, and rolling hills carpeted in emerald — Coorg is nature at its most cinematic.',
     state: 'Karnataka',
-    // Lush green plantation hills — a confirmed working Unsplash image
+    // Raja's Seat viewpoint, Madikeri (Coorg)
     bgImage:
-      'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1920&q=85&auto=format&fit=crop',
+      coorgRajasSeatImg,
     thumbImage:
-      'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80&auto=format&fit=crop',
+      coorgRajasSeatImg,
     accentColor: '#3d6b45',
     packages: ['Coffee Trail', 'Waterfall Escape', 'Coorg Expedition'],
   },
@@ -56,9 +63,9 @@ export const destinations = [
     state: 'Karnataka',
     // Misty mountain with greenery
     bgImage:
-      'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920&q=85&auto=format&fit=crop',
+      chikmagalurMullayanagiriImg,
     thumbImage:
-      'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80&auto=format&fit=crop',
+      chikmagalurMullayanagiriImg,
     accentColor: '#5a7a52',
     packages: ['Peak Trek', 'Plantation Stay', 'Waterfalls & Peaks'],
   },
@@ -71,9 +78,9 @@ export const destinations = [
     state: 'Karnataka',
     // Pristine beach / Indian ocean coast
     bgImage:
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=85&auto=format&fit=crop',
+      gokarnaOmBeachImg,
     thumbImage:
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80&auto=format&fit=crop',
+      gokarnaOmBeachImg,
     accentColor: '#c97c3a',
     packages: ['Beach Retreat', 'Temple & Tide', 'Hidden Coves'],
   },
@@ -86,9 +93,9 @@ export const destinations = [
     state: 'Goa',
     // Goa beach sunset
     bgImage:
-      'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1920&q=85&auto=format&fit=crop',
+      goaPalolemImg,
     thumbImage:
-      'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&q=80&auto=format&fit=crop',
+      goaPalolemImg,
     accentColor: '#a07840',
     packages: ['Beach Week', 'Heritage Goa', 'Goa Uncovered'],
   },

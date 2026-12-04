@@ -5,6 +5,7 @@ import SiteFooter from '../components/SiteFooter'
 import PostCreationModal from '../components/journal/PostCreationModal'
 import ReviewCard from '../components/journal/ReviewCard'
 import { travelJournalService } from '../services/travelJournalService'
+import { formatEventDateLabel, getEventDateGroup, getEventDateStatusLabel } from '../utils/eventUtils'
 import {
   ChevronRight,
   Search,
@@ -29,7 +30,6 @@ import {
 import cleanLighthouseImg from '../assets/discover-coastal-lighthouse.jpg'
 import kudremukhCleanImg from '../assets/journal/kudremukh_clean.jpg'
 import discoverBeachSunsetImg from '../assets/discover-beach-sunset.jpg'
-import dasaraStoryImg from '../assets/journal/dasara_pristine.jpg'
 import foodStoryImg from '../assets/journal/food_clean.jpg'
 import airportStoryImg from '../assets/journal/airport_clean.jpg'
 
@@ -156,7 +156,6 @@ export default function JournalCategoryPage({ defaultSlug }) {
           title: 'Events & Festivals',
           subtitle: 'Discover traditional celebrations, Kambala races, temple festivals and cultural events across the district.',
           placeholder: 'Search events and festivals...',
-          bgImage: dasaraStoryImg,
           chips: [
             { id: 'all', label: 'All Events' },
             { id: 'kambala', label: 'Kambala' },
@@ -257,8 +256,8 @@ export default function JournalCategoryPage({ defaultSlug }) {
 
       {/* ── 01. PANORAMIC EDITORIAL HERO ───────────────────────── */}
       <header
-        className="portfolio-hero-section"
-        style={{ backgroundImage: `url(${config.bgImage})` }}
+        className={`portfolio-hero-section${mode === 'events' ? ' portfolio-hero-section--text-first' : ''}`}
+        style={mode === 'events' ? undefined : { backgroundImage: `url(${config.bgImage})` }}
       >
         <div className="portfolio-hero-overlay" />
         <div className="portfolio-container portfolio-hero-content">
@@ -346,7 +345,7 @@ export default function JournalCategoryPage({ defaultSlug }) {
             <>
               {/* ── VIEW 1: TRAVEL NEWS (Horizontal Cards) ────────── */}
               {mode === 'news' && (
-                <div className="portfolio-horizontal-cards-list">
+                <div className="portfolio-event-grid">
                   {dataList.map((item) => (
                     <article key={item.id} className="portfolio-news-card">
                       <Link to={`/travel-journal/article/${item.slug}`} className="news-card-thumb-link">
@@ -495,48 +494,65 @@ export default function JournalCategoryPage({ defaultSlug }) {
 
               {/* ── VIEW 4: EVENTS & FESTIVALS (Horizontal Cards) ── */}
               {mode === 'events' && (
-                <div className="portfolio-horizontal-cards-list">
-                  {dataList.map((event) => (
-                    <article key={event.id} className="portfolio-event-card">
-                      <Link to={`/travel-journal/events/${event.slug}`} className="event-card-thumb-link">
-                        <img
-                          src={event.image}
-                          alt={event.title}
-                          className="event-card-thumb-img"
-                          loading="lazy"
-                        />
-                      </Link>
+                <div className="portfolio-event-groups">
+                  {[
+                    { id: 'upcoming', title: 'Upcoming confirmed events' },
+                    { id: 'ongoing', title: 'Ongoing events' },
+                    { id: 'seasonal', title: 'Annual & seasonal observances' },
+                    { id: 'past', title: 'Past events' },
+                  ].map((group) => {
+                    const events = dataList.filter((event) => getEventDateGroup(event) === group.id)
+                    if (!events.length) return null
 
-                      <div className="event-card-body">
-                        <div className="event-card-date-badge">
-                          {event.season || event.date || 'Sep - Oct (Annual)'}
+                    return (
+                      <section key={group.id} className="portfolio-event-group">
+                        <h2 className="portfolio-event-group-title">{group.title}</h2>
+                        <div className="portfolio-horizontal-cards-list">
+                          {events.map((event) => (
+                            <Link
+                              key={event.id}
+                              to={`/travel-journal/events/${event.slug}`}
+                              className={`portfolio-event-card${event.imageMeta?.license ? ' has-event-image' : ' no-event-image'}`}
+                            >
+                              {event.imageMeta?.license && event.image && (
+                                <div className="event-card-thumb-link">
+                                  <img
+                                    src={event.image}
+                                    alt={event.imageMeta.alt || event.title}
+                                    className="event-card-thumb-img"
+                                    loading="lazy"
+                                    decoding="async"
+                                  />
+                                </div>
+                              )}
+
+                              <div className="event-card-body">
+                                <div className="event-card-meta-row">
+                                  <span className="event-card-category">{event.category || 'Cultural event'}</span>
+                                  <span className="event-card-date-badge">{formatEventDateLabel(event)}</span>
+                                  <span className="event-card-status">{getEventDateStatusLabel(event)}</span>
+                                </div>
+
+                                <h2 className="event-card-title">{event.title}</h2>
+
+                                <div className="event-card-location">
+                                  <MapPin size={14} className="location-pin-icon" />
+                                  <span>{event.venue || event.location || 'Dakshina Kannada'}</span>
+                                </div>
+
+                                <p className="event-card-description">{event.shortIntro || event.description}</p>
+
+                                <div className="event-card-footer">
+                                  <span>View Event</span>
+                                  <ArrowRight size={15} aria-hidden="true" />
+                                </div>
+                              </div>
+                            </Link>
+                          ))}
                         </div>
-
-                        <h2 className="event-card-title">
-                          <Link to={`/travel-journal/events/${event.slug}`}>
-                            {event.title}
-                          </Link>
-                        </h2>
-
-                        <div className="event-card-location">
-                          <MapPin size={14} className="location-pin-icon" />
-                          <span>{event.location || 'Dakshina Kannada'}</span>
-                        </div>
-
-                        <p className="event-card-description">{event.description}</p>
-
-                        <div className="event-card-footer">
-                          <Link
-                            to={`/travel-journal/events/${event.slug}`}
-                            className="portfolio-circle-arrow-btn"
-                            aria-label={`View details for ${event.title}`}
-                          >
-                            <ArrowRight size={15} />
-                          </Link>
-                        </div>
-                      </div>
-                    </article>
-                  ))}
+                      </section>
+                    )
+                  })}
                 </div>
               )}
 

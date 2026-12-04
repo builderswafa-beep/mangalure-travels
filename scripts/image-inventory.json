@@ -1,0 +1,4554 @@
+[
+  {
+    "file": "carouselDestinations.js",
+    "path": "carouselDestinations[0].image",
+    "recordId": "mangalore",
+    "recordName": "MANGALORE",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "carouselDestinations.js",
+    "path": "carouselDestinations[1].image",
+    "recordId": "udupi",
+    "recordName": "UDUPI",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-malpe.webp"
+  },
+  {
+    "file": "carouselDestinations.js",
+    "path": "carouselDestinations[2].image",
+    "recordId": "coorg",
+    "recordName": "COORG",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "carouselDestinations.js",
+    "path": "carouselDestinations[3].image",
+    "recordId": "chikmagalur",
+    "recordName": "CHIKMAGALUR",
+    "key": "image",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "carouselDestinations.js",
+    "path": "carouselDestinations[4].image",
+    "recordId": "gokarna",
+    "recordName": "GOKARNA",
+    "key": "image",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "carouselDestinations.js",
+    "path": "carouselDestinations[5].image",
+    "recordId": "murudeshwar",
+    "recordName": "MURUDESHWAR",
+    "key": "image",
+    "value": "/src/assets/nearby/murudeshwar-statue.webp"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[0].image",
+    "recordId": "mangalore",
+    "recordName": "Mangalore",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[1].image",
+    "recordId": "udupi",
+    "recordName": "Udupi",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-malpe.webp"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[2].image",
+    "recordId": "coorg",
+    "recordName": "Coorg",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[3].image",
+    "recordId": "gokarna",
+    "recordName": "Gokarna",
+    "key": "image",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[4].image",
+    "recordId": "chikmagalur",
+    "recordName": "Chikmagalur",
+    "key": "image",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[5].image",
+    "recordId": "murudeshwar",
+    "recordName": "Murudeshwar",
+    "key": "image",
+    "value": "/src/assets/nearby/murudeshwar-statue.webp"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[6].image",
+    "recordId": "bekal",
+    "recordName": "Bekal",
+    "key": "image",
+    "value": "/src/assets/bekal-fort.jpg"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[7].image",
+    "recordId": "agumbe",
+    "recordName": "Agumbe",
+    "key": "image",
+    "value": "/src/assets/nearby/agumbe-barkana.jpg"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[8].image",
+    "recordId": "dharmasthala",
+    "recordName": "Dharmasthala",
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[9].image",
+    "recordId": "kukke-subrahmanya",
+    "recordName": "Kukke Subrahmanya",
+    "key": "image",
+    "value": "/src/assets/real_kukke_temple.jpg"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[10].image",
+    "recordId": "sakleshpur",
+    "recordName": "Sakleshpur",
+    "key": "image",
+    "value": "/src/assets/verified/manjarabad-fort.jpg"
+  },
+  {
+    "file": "customPackageData.js",
+    "path": "plannerDestinations[11].image",
+    "recordId": "mysore",
+    "recordName": "Mysore",
+    "key": "image",
+    "value": "/src/assets/verified/mysore-palace.jpg"
+  },
+  {
+    "file": "destinations.js",
+    "path": "destinations[0].bgImage",
+    "recordId": "mangalore",
+    "recordName": "Mangalore",
+    "key": "bgImage",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "destinations.js",
+    "path": "destinations[1].bgImage",
+    "recordId": "udupi",
+    "recordName": "Udupi",
+    "key": "bgImage",
+    "value": "/src/assets/nearby/udupi-malpe.webp"
+  },
+  {
+    "file": "destinations.js",
+    "path": "destinations[2].bgImage",
+    "recordId": "coorg",
+    "recordName": "Coorg",
+    "key": "bgImage",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "destinations.js",
+    "path": "destinations[3].bgImage",
+    "recordId": "chikmagalur",
+    "recordName": "Chikmagalur",
+    "key": "bgImage",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "destinations.js",
+    "path": "destinations[4].bgImage",
+    "recordId": "gokarna",
+    "recordName": "Gokarna",
+    "key": "bgImage",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "destinations.js",
+    "path": "destinations[5].bgImage",
+    "recordId": "goa",
+    "recordName": "Goa",
+    "key": "bgImage",
+    "value": "/src/assets/verified/goa-palolem-beach.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "experienceCategories[0].image",
+    "recordId": "coastal",
+    "recordName": "Coastal Escapes",
+    "key": "image",
+    "value": "/src/assets/discover-beach-sunset.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "experienceCategories[1].image",
+    "recordId": "hills",
+    "recordName": "Hill Retreats",
+    "key": "image",
+    "value": "/src/assets/service-customized-packages.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "experienceCategories[2].image",
+    "recordId": "spiritual",
+    "recordName": "Spiritual Journeys",
+    "key": "image",
+    "value": "/src/assets/discover-temple-heritage.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "experienceCategories[3].image",
+    "recordId": "nature",
+    "recordName": "Nature & Adventure",
+    "key": "image",
+    "value": "/src/assets/service-adventure-nature.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "experienceCategories[4].image",
+    "recordId": "heritage",
+    "recordName": "Heritage & Culture",
+    "key": "image",
+    "value": "/src/assets/bekal-fort.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "escapeDurations[0].image",
+    "recordId": "1-day",
+    "recordName": "One-Day Trips",
+    "key": "image",
+    "value": "/src/assets/nearby/maravanthe-coast.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "escapeDurations[1].image",
+    "recordId": "weekend",
+    "recordName": "2 – 3 Day Trips",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "escapeDurations[2].image",
+    "recordId": "extended",
+    "recordName": "4+ Day Trips",
+    "key": "image",
+    "value": "/src/assets/coastal-sunset-landscape.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "hiddenGemsData[0].image",
+    "recordId": "kaup-beach",
+    "recordName": "Kaup Beach",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-kaup-lighthouse.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "hiddenGemsData[1].image",
+    "recordId": "agumbe",
+    "recordName": "Agumbe",
+    "key": "image",
+    "value": "/src/assets/nearby/agumbe-sunset.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "hiddenGemsData[2].image",
+    "recordId": "kudremukh",
+    "recordName": "Kudremukh",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_featured.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "hiddenGemsData[3].image",
+    "recordId": "maravanthe",
+    "recordName": "Maravanthe",
+    "key": "image",
+    "value": "/src/assets/nearby/maravanthe-coast.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[0].image",
+    "recordId": "mangalore",
+    "recordName": "Mangalore",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[0].heroImage",
+    "recordId": "mangalore",
+    "recordName": "Mangalore",
+    "key": "heroImage",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[0].spotlightImage",
+    "recordId": "mangalore",
+    "recordName": "Mangalore",
+    "key": "spotlightImage",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[1].image",
+    "recordId": "udupi",
+    "recordName": "Udupi",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-malpe.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[1].heroImage",
+    "recordId": "udupi",
+    "recordName": "Udupi",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/udupi-malpe.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[1].spotlightImage",
+    "recordId": "udupi",
+    "recordName": "Udupi",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/udupi-krishna-matha.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[2].image",
+    "recordId": "coorg",
+    "recordName": "Coorg",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[2].heroImage",
+    "recordId": "coorg",
+    "recordName": "Coorg",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[2].spotlightImage",
+    "recordId": "coorg",
+    "recordName": "Coorg",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[3].image",
+    "recordId": "chikmagalur",
+    "recordName": "Chikmagalur",
+    "key": "image",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[3].heroImage",
+    "recordId": "chikmagalur",
+    "recordName": "Chikmagalur",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[3].spotlightImage",
+    "recordId": "chikmagalur",
+    "recordName": "Chikmagalur",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[4].image",
+    "recordId": "gokarna",
+    "recordName": "Gokarna",
+    "key": "image",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[4].heroImage",
+    "recordId": "gokarna",
+    "recordName": "Gokarna",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[4].spotlightImage",
+    "recordId": "gokarna",
+    "recordName": "Gokarna",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[5].image",
+    "recordId": "kudremukh",
+    "recordName": "Kudremukh",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_featured.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[5].heroImage",
+    "recordId": "kudremukh",
+    "recordName": "Kudremukh",
+    "key": "heroImage",
+    "value": "/src/assets/journal/kudremukh_featured.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[5].spotlightImage",
+    "recordId": "kudremukh",
+    "recordName": "Kudremukh",
+    "key": "spotlightImage",
+    "value": "/src/assets/journal/kudremukh_featured.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[6].image",
+    "recordId": "maravanthe",
+    "recordName": "Maravanthe",
+    "key": "image",
+    "value": "/src/assets/nearby/maravanthe-coast.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[6].heroImage",
+    "recordId": "maravanthe",
+    "recordName": "Maravanthe",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/maravanthe-coast.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[6].spotlightImage",
+    "recordId": "maravanthe",
+    "recordName": "Maravanthe",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/maravanthe-coast.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[7].image",
+    "recordId": "kukke-subramanya",
+    "recordName": "Kukke Subramanya",
+    "key": "image",
+    "value": "/src/assets/real_kukke_temple.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[7].heroImage",
+    "recordId": "kukke-subramanya",
+    "recordName": "Kukke Subramanya",
+    "key": "heroImage",
+    "value": "/src/assets/real_kukke_temple.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[7].spotlightImage",
+    "recordId": "kukke-subramanya",
+    "recordName": "Kukke Subramanya",
+    "key": "spotlightImage",
+    "value": "/src/assets/real_kukke_temple.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[8].image",
+    "recordId": "agumbe",
+    "recordName": "Agumbe",
+    "key": "image",
+    "value": "/src/assets/nearby/agumbe-sunset.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[8].heroImage",
+    "recordId": "agumbe",
+    "recordName": "Agumbe",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/agumbe-sunset.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[8].spotlightImage",
+    "recordId": "agumbe",
+    "recordName": "Agumbe",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/agumbe-sunset.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[9].image",
+    "recordId": "murudeshwar",
+    "recordName": "Murudeshwar",
+    "key": "image",
+    "value": "/src/assets/nearby/murudeshwar-temple.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[9].heroImage",
+    "recordId": "murudeshwar",
+    "recordName": "Murudeshwar",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/murudeshwar-temple.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[9].spotlightImage",
+    "recordId": "murudeshwar",
+    "recordName": "Murudeshwar",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/murudeshwar-temple.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[10].image",
+    "recordId": "dharmasthala",
+    "recordName": "Dharmasthala",
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[10].heroImage",
+    "recordId": "dharmasthala",
+    "recordName": "Dharmasthala",
+    "key": "heroImage",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[10].spotlightImage",
+    "recordId": "dharmasthala",
+    "recordName": "Dharmasthala",
+    "key": "spotlightImage",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[11].image",
+    "recordId": "bekal",
+    "recordName": "Bekal",
+    "key": "image",
+    "value": "/src/assets/bekal-fort.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[11].heroImage",
+    "recordId": "bekal",
+    "recordName": "Bekal",
+    "key": "heroImage",
+    "value": "/src/assets/bekal-fort.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[11].spotlightImage",
+    "recordId": "bekal",
+    "recordName": "Bekal",
+    "key": "spotlightImage",
+    "value": "/src/assets/bekal-fort.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[12].image",
+    "recordId": "kaup",
+    "recordName": "Kaup (Kapu)",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-kaup-lighthouse.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[12].heroImage",
+    "recordId": "kaup",
+    "recordName": "Kaup (Kapu)",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/udupi-kaup-lighthouse.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[12].spotlightImage",
+    "recordId": "kaup",
+    "recordName": "Kaup (Kapu)",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/udupi-kaup-lighthouse.webp"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[13].image",
+    "recordId": "kollur",
+    "recordName": "Kollur",
+    "key": "image",
+    "value": "/src/assets/nearby/kollur-temple.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[13].heroImage",
+    "recordId": "kollur",
+    "recordName": "Kollur",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/kollur-temple.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[13].spotlightImage",
+    "recordId": "kollur",
+    "recordName": "Kollur",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/kollur-temple.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[14].image",
+    "recordId": "sakleshpur",
+    "recordName": "Sakleshpur",
+    "key": "image",
+    "value": "/src/assets/verified/manjarabad-fort.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[14].heroImage",
+    "recordId": "sakleshpur",
+    "recordName": "Sakleshpur",
+    "key": "heroImage",
+    "value": "/src/assets/verified/manjarabad-fort.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[14].spotlightImage",
+    "recordId": "sakleshpur",
+    "recordName": "Sakleshpur",
+    "key": "spotlightImage",
+    "value": "/src/assets/verified/manjarabad-fort.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[15].image",
+    "recordId": "moodbidri",
+    "recordName": "Moodbidri",
+    "key": "image",
+    "value": "/src/assets/real_thousand_pillar_basadi.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[15].heroImage",
+    "recordId": "moodbidri",
+    "recordName": "Moodbidri",
+    "key": "heroImage",
+    "value": "/src/assets/real_thousand_pillar_basadi.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[15].spotlightImage",
+    "recordId": "moodbidri",
+    "recordName": "Moodbidri",
+    "key": "spotlightImage",
+    "value": "/src/assets/real_thousand_pillar_basadi.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[16].image",
+    "recordId": "karkala",
+    "recordName": "Karkala",
+    "key": "image",
+    "value": "/src/assets/nearby/karkala-bahubali.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[16].heroImage",
+    "recordId": "karkala",
+    "recordName": "Karkala",
+    "key": "heroImage",
+    "value": "/src/assets/nearby/karkala-bahubali.jpg"
+  },
+  {
+    "file": "destinationsData.js",
+    "path": "destinationsData[16].spotlightImage",
+    "recordId": "karkala",
+    "recordName": "Karkala",
+    "key": "spotlightImage",
+    "value": "/src/assets/nearby/karkala-bahubali.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.panambur-beach.image",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.panambur-beach.gallery[0]",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "gallery",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.panambur-beach.gallery[1]",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "gallery",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.panambur-beach.gallery[2]",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "gallery",
+    "value": "/src/assets/discover-beach-sunset.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.panambur-beach.nearbyPlaces[0].image",
+    "recordId": "tannirbhavi-beach",
+    "recordName": "Tannirbhavi Beach",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.panambur-beach.nearbyPlaces[1].image",
+    "recordId": "sultan-battery",
+    "recordName": "Sultan Battery",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.panambur-beach.nearbyPlaces[2].image",
+    "recordId": "surathkal-beach-and-lighthouse",
+    "recordName": "Surathkal Beach and Lighthouse",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.kudroli-gokarnanatheshwara.image",
+    "recordId": "kudroli-gokarnanatheshwara",
+    "recordName": "Kudroli Gokarnanatheshwara Temple",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.kudroli-gokarnanatheshwara.gallery[0]",
+    "recordId": "kudroli-gokarnanatheshwara",
+    "recordName": "Kudroli Gokarnanatheshwara Temple",
+    "key": "gallery",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.kudroli-gokarnanatheshwara.gallery[1]",
+    "recordId": "kudroli-gokarnanatheshwara",
+    "recordName": "Kudroli Gokarnanatheshwara Temple",
+    "key": "gallery",
+    "value": "/src/assets/real_dasara_kudroli.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.kudroli-gokarnanatheshwara.nearbyPlaces[0].image",
+    "recordId": "sultan-battery",
+    "recordName": "Sultan Battery",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.kudroli-gokarnanatheshwara.nearbyPlaces[1].image",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/coastal-sunset-landscape.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.kudroli-gokarnanatheshwara.nearbyPlaces[2].image",
+    "recordId": "st-aloysius-chapel",
+    "recordName": "St Aloysius Chapel",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.sultan-battery.image",
+    "recordId": "sultan-battery",
+    "recordName": "Sultan Battery",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.sultan-battery.gallery[0]",
+    "recordId": "sultan-battery",
+    "recordName": "Sultan Battery",
+    "key": "gallery",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.sultan-battery.gallery[1]",
+    "recordId": "sultan-battery",
+    "recordName": "Sultan Battery",
+    "key": "gallery",
+    "value": "/src/assets/intro_coastal_fort_clean.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.sultan-battery.nearbyPlaces[0].image",
+    "recordId": "kudroli-gokarnanatheshwara",
+    "recordName": "Kudroli Gokarnanatheshwara Temple",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.sultan-battery.nearbyPlaces[1].image",
+    "recordId": "tannirbhavi-beach",
+    "recordName": "Tannirbhavi Beach",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.sultan-battery.nearbyPlaces[2].image",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/coastal-sunset-landscape.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.pilikula-nisargadhama.image",
+    "recordId": "pilikula-nisargadhama",
+    "recordName": "Pilikula Nisargadhama",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.pilikula-nisargadhama.gallery[0]",
+    "recordId": "pilikula-nisargadhama",
+    "recordName": "Pilikula Nisargadhama",
+    "key": "gallery",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.pilikula-nisargadhama.gallery[1]",
+    "recordId": "pilikula-nisargadhama",
+    "recordName": "Pilikula Nisargadhama",
+    "key": "gallery",
+    "value": "/src/assets/real_pilikula_science.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.pilikula-nisargadhama.nearbyPlaces[0].image",
+    "recordId": "kudroli-gokarnanatheshwara",
+    "recordName": "Kudroli Gokarnanatheshwara Temple",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.pilikula-nisargadhama.nearbyPlaces[1].image",
+    "recordId": "st-aloysius-chapel",
+    "recordName": "St Aloysius Chapel",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "discoverLocationsData.js",
+    "path": "DISCOVER_LOCATIONS_MAP.pilikula-nisargadhama.nearbyPlaces[2].image",
+    "recordId": "sultan-battery",
+    "recordName": "Sultan Battery",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "DISCOVERY_EVENTS[0].image",
+    "recordId": "event-mangalore-dasara",
+    "recordName": "Mangalore Dasara (Navaratri Mahotsava)",
+    "key": "image",
+    "value": "/src/assets/real_dasara_kudroli.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "DISCOVERY_EVENTS[0].gallery[0]",
+    "recordId": "event-mangalore-dasara",
+    "recordName": "Mangalore Dasara (Navaratri Mahotsava)",
+    "key": "gallery",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "DISCOVERY_EVENTS[0].gallery[1]",
+    "recordId": "event-mangalore-dasara",
+    "recordName": "Mangalore Dasara (Navaratri Mahotsava)",
+    "key": "gallery",
+    "value": "/src/assets/interest_culture.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "DISCOVERY_EVENTS[1].image",
+    "recordId": "event-kambala",
+    "recordName": "Traditional Royal Kambala (Buffalo Race)",
+    "key": "image",
+    "value": "/src/assets/real_kambala.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "DISCOVERY_EVENTS[1].gallery[0]",
+    "recordId": "event-kambala",
+    "recordName": "Traditional Royal Kambala (Buffalo Race)",
+    "key": "gallery",
+    "value": "/src/assets/real_dasara_kudroli.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "DISCOVERY_EVENTS[2].image",
+    "recordId": "event-kite-festival",
+    "recordName": "International Kite Festival Panambur",
+    "key": "image",
+    "value": "/src/assets/guide-travel-journal-beach-hd.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "DISCOVERY_EVENTS[2].gallery[0]",
+    "recordId": "event-kite-festival",
+    "recordName": "International Kite Festival Panambur",
+    "key": "gallery",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "DISCOVERY_EVENTS[2].gallery[1]",
+    "recordId": "event-kite-festival",
+    "recordName": "International Kite Festival Panambur",
+    "key": "gallery",
+    "value": "/src/assets/coastal-sunset-landscape.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Sri Krishna Matha",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-krishna-matha.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Malpe Beach",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-malpe-attraction.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "St. Mary’s Islands",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-st-marys-island.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].placesToExplore[3].image",
+    "recordId": null,
+    "recordName": "Kaup Beach & Lighthouse",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-kaup-lighthouse.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].image",
+    "recordId": "nearby-udupi-malpe",
+    "recordName": "Udupi & Malpe",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-malpe.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].gallery[0]",
+    "recordId": "nearby-udupi-malpe",
+    "recordName": "Udupi & Malpe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/udupi-malpe.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].gallery[1]",
+    "recordId": "nearby-udupi-malpe",
+    "recordName": "Udupi & Malpe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/udupi-krishna-matha.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].gallery[2]",
+    "recordId": "nearby-udupi-malpe",
+    "recordName": "Udupi & Malpe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/udupi-st-marys-island.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].gallery[3]",
+    "recordId": "nearby-udupi-malpe",
+    "recordName": "Udupi & Malpe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/udupi-kaup-lighthouse.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[0].gallery[4]",
+    "recordId": "nearby-udupi-malpe",
+    "recordName": "Udupi & Malpe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/udupi-malpe-attraction.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[1].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Bekal Fort Ramparts",
+    "key": "image",
+    "value": "/src/assets/nearby/bekal-ramparts.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[1].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Bekal Beach (Pallikkara)",
+    "key": "image",
+    "value": "/src/assets/nearby/bekal-beach.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[1].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Chandragiri Fort",
+    "key": "image",
+    "value": "/src/assets/nearby/kasaragod-chandragiri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[1].placesToExplore[3].image",
+    "recordId": null,
+    "recordName": "Ananthapura Lake Temple",
+    "key": "image",
+    "value": "/src/assets/nearby/kasaragod-ananthapura.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[1].image",
+    "recordId": "nearby-bekal-fort",
+    "recordName": "Bekal Fort",
+    "key": "image",
+    "value": "/src/assets/nearby/bekal-fort.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[1].gallery[0]",
+    "recordId": "nearby-bekal-fort",
+    "recordName": "Bekal Fort",
+    "key": "gallery",
+    "value": "/src/assets/nearby/bekal-fort.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[1].gallery[1]",
+    "recordId": "nearby-bekal-fort",
+    "recordName": "Bekal Fort",
+    "key": "gallery",
+    "value": "/src/assets/nearby/bekal-ramparts.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[1].gallery[2]",
+    "recordId": "nearby-bekal-fort",
+    "recordName": "Bekal Fort",
+    "key": "gallery",
+    "value": "/src/assets/nearby/bekal-beach.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[2].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Murudeshwara Shiva Statue",
+    "key": "image",
+    "value": "/src/assets/nearby/murudeshwar-statue.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[2].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Murudeshwara Temple & Raja Gopura",
+    "key": "image",
+    "value": "/src/assets/nearby/murudeshwar-temple.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[2].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Murudeshwar Beach",
+    "key": "image",
+    "value": "/src/assets/nearby/murudeshwar-beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[2].image",
+    "recordId": "nearby-murudeshwar",
+    "recordName": "Murudeshwar",
+    "key": "image",
+    "value": "/src/assets/nearby/murudeshwar-temple.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[2].gallery[0]",
+    "recordId": "nearby-murudeshwar",
+    "recordName": "Murudeshwar",
+    "key": "gallery",
+    "value": "/src/assets/nearby/murudeshwar-temple.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[2].gallery[1]",
+    "recordId": "nearby-murudeshwar",
+    "recordName": "Murudeshwar",
+    "key": "gallery",
+    "value": "/src/assets/nearby/murudeshwar-statue.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[2].gallery[2]",
+    "recordId": "nearby-murudeshwar",
+    "recordName": "Murudeshwar",
+    "key": "gallery",
+    "value": "/src/assets/nearby/murudeshwar-beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[3].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Raja’s Seat",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-rajas-seat.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[3].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Abbey Falls",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-abbey-falls.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[3].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Madikeri Fort",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-madikeri-fort.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[3].placesToExplore[3].image",
+    "recordId": null,
+    "recordName": "Dubare Elephant Camp",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-dubare.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[3].image",
+    "recordId": "nearby-coorg-madikeri",
+    "recordName": "Coorg & Madikeri",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[3].gallery[0]",
+    "recordId": "nearby-coorg-madikeri",
+    "recordName": "Coorg & Madikeri",
+    "key": "gallery",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[3].gallery[1]",
+    "recordId": "nearby-coorg-madikeri",
+    "recordName": "Coorg & Madikeri",
+    "key": "gallery",
+    "value": "/src/assets/nearby/coorg-abbey-falls.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[3].gallery[2]",
+    "recordId": "nearby-coorg-madikeri",
+    "recordName": "Coorg & Madikeri",
+    "key": "gallery",
+    "value": "/src/assets/nearby/coorg-madikeri-fort.webp"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[3].gallery[3]",
+    "recordId": "nearby-coorg-madikeri",
+    "recordName": "Coorg & Madikeri",
+    "key": "gallery",
+    "value": "/src/assets/nearby/coorg-dubare.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[4].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Maravanthe NH 66 Beachfront",
+    "key": "image",
+    "value": "/src/assets/nearby/maravanthe-beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[4].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Maravanthe Sunset Coast",
+    "key": "image",
+    "value": "/src/assets/nearby/maravanthe-coast.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[4].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Trasi Beach Stretch",
+    "key": "image",
+    "value": "/src/assets/nearby/maravanthe-trasi.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[4].image",
+    "recordId": "nearby-maravanthe",
+    "recordName": "Maravanthe",
+    "key": "image",
+    "value": "/src/assets/nearby/maravanthe-coast.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[4].gallery[0]",
+    "recordId": "nearby-maravanthe",
+    "recordName": "Maravanthe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/maravanthe-coast.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[4].gallery[1]",
+    "recordId": "nearby-maravanthe",
+    "recordName": "Maravanthe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/maravanthe-beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[4].gallery[2]",
+    "recordId": "nearby-maravanthe",
+    "recordName": "Maravanthe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/maravanthe-trasi.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[5].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Gommateshwara Bahubali Statue",
+    "key": "image",
+    "value": "/src/assets/nearby/karkala-bahubali.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[5].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Chaturmukha Basadi",
+    "key": "image",
+    "value": "/src/assets/nearby/karkala-chaturmukha.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[5].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "St. Lawrence Basilica",
+    "key": "image",
+    "value": "/src/assets/nearby/karkala-attur.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[5].image",
+    "recordId": "nearby-karkala",
+    "recordName": "Karkala",
+    "key": "image",
+    "value": "/src/assets/nearby/karkala-chaturmukha.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[5].gallery[0]",
+    "recordId": "nearby-karkala",
+    "recordName": "Karkala",
+    "key": "gallery",
+    "value": "/src/assets/nearby/karkala-chaturmukha.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[5].gallery[1]",
+    "recordId": "nearby-karkala",
+    "recordName": "Karkala",
+    "key": "gallery",
+    "value": "/src/assets/nearby/karkala-bahubali.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[5].gallery[2]",
+    "recordId": "nearby-karkala",
+    "recordName": "Karkala",
+    "key": "gallery",
+    "value": "/src/assets/nearby/karkala-attur.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[6].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Agumbe Sunset Viewpoint",
+    "key": "image",
+    "value": "/src/assets/nearby/agumbe-sunset.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[6].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Barkana Falls Lookout",
+    "key": "image",
+    "value": "/src/assets/nearby/agumbe-barkana.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[6].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Kundadri Hill & Jain Basadi",
+    "key": "image",
+    "value": "/src/assets/nearby/agumbe-kundadri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[6].placesToExplore[3].image",
+    "recordId": null,
+    "recordName": "Agumbe Rainforest Canopy",
+    "key": "image",
+    "value": "/src/assets/nearby/agumbe-rainforest.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[6].image",
+    "recordId": "nearby-agumbe",
+    "recordName": "Agumbe",
+    "key": "image",
+    "value": "/src/assets/nearby/agumbe-sunset.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[6].gallery[0]",
+    "recordId": "nearby-agumbe",
+    "recordName": "Agumbe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/agumbe-sunset.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[6].gallery[1]",
+    "recordId": "nearby-agumbe",
+    "recordName": "Agumbe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/agumbe-kundadri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[6].gallery[2]",
+    "recordId": "nearby-agumbe",
+    "recordName": "Agumbe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/agumbe-barkana.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[6].gallery[3]",
+    "recordId": "nearby-agumbe",
+    "recordName": "Agumbe",
+    "key": "gallery",
+    "value": "/src/assets/nearby/agumbe-rainforest.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[7].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Sri Mookambika Temple",
+    "key": "image",
+    "value": "/src/assets/nearby/kollur-temple.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[7].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Kodachadri Foothills & Range",
+    "key": "image",
+    "value": "/src/assets/nearby/kollur-kodachadri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[7].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Mookambika Forest Trails",
+    "key": "image",
+    "value": "/src/assets/nearby/kollur-forest.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[7].image",
+    "recordId": "nearby-kollur",
+    "recordName": "Kollur",
+    "key": "image",
+    "value": "/src/assets/nearby/kollur-temple.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[7].gallery[0]",
+    "recordId": "nearby-kollur",
+    "recordName": "Kollur",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kollur-temple.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[7].gallery[1]",
+    "recordId": "nearby-kollur",
+    "recordName": "Kollur",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kollur-kodachadri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[7].gallery[2]",
+    "recordId": "nearby-kollur",
+    "recordName": "Kollur",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kollur-forest.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[8].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Kodi Beach & Sea Walk",
+    "key": "image",
+    "value": "/src/assets/nearby/kundapura-kodi.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[8].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Anegudde Sri Vinayaka Temple",
+    "key": "image",
+    "value": "/src/assets/nearby/kundapura-anegudde.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[8].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Trasi Coastline",
+    "key": "image",
+    "value": "/src/assets/nearby/kundapura-trasi.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[8].image",
+    "recordId": "nearby-kundapura",
+    "recordName": "Kundapura",
+    "key": "image",
+    "value": "/src/assets/nearby/kundapura-kodi.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[8].gallery[0]",
+    "recordId": "nearby-kundapura",
+    "recordName": "Kundapura",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kundapura-kodi.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[8].gallery[1]",
+    "recordId": "nearby-kundapura",
+    "recordName": "Kundapura",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kundapura-anegudde.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[8].gallery[2]",
+    "recordId": "nearby-kundapura",
+    "recordName": "Kundapura",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kundapura-trasi.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[9].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Om Beach",
+    "key": "image",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[9].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Kudle Beach",
+    "key": "image",
+    "value": "/src/assets/nearby/gokarna-kudle.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[9].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Sri Mahabaleshwar Temple",
+    "key": "image",
+    "value": "/src/assets/nearby/gokarna-mahabaleshwar.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[9].image",
+    "recordId": "nearby-gokarna",
+    "recordName": "Gokarna",
+    "key": "image",
+    "value": "/src/assets/nearby/gokarna-kudle.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[9].gallery[0]",
+    "recordId": "nearby-gokarna",
+    "recordName": "Gokarna",
+    "key": "gallery",
+    "value": "/src/assets/nearby/gokarna-kudle.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[9].gallery[1]",
+    "recordId": "nearby-gokarna",
+    "recordName": "Gokarna",
+    "key": "gallery",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[9].gallery[2]",
+    "recordId": "nearby-gokarna",
+    "recordName": "Gokarna",
+    "key": "gallery",
+    "value": "/src/assets/nearby/gokarna-mahabaleshwar.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[10].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Mullayanagiri Peak",
+    "key": "image",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[10].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Baba Budangiri Hills",
+    "key": "image",
+    "value": "/src/assets/nearby/chikmagalur-baba.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[10].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Hebbe Falls",
+    "key": "image",
+    "value": "/src/assets/nearby/chikmagalur-hebbe.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[10].image",
+    "recordId": "nearby-chikmagalur",
+    "recordName": "Chikmagalur",
+    "key": "image",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[10].gallery[0]",
+    "recordId": "nearby-chikmagalur",
+    "recordName": "Chikmagalur",
+    "key": "gallery",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[10].gallery[1]",
+    "recordId": "nearby-chikmagalur",
+    "recordName": "Chikmagalur",
+    "key": "gallery",
+    "value": "/src/assets/nearby/chikmagalur-baba.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[10].gallery[2]",
+    "recordId": "nearby-chikmagalur",
+    "recordName": "Chikmagalur",
+    "key": "gallery",
+    "value": "/src/assets/nearby/chikmagalur-hebbe.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[11].placesToExplore[0].image",
+    "recordId": null,
+    "recordName": "Ananthapura Lake Temple",
+    "key": "image",
+    "value": "/src/assets/nearby/kasaragod-ananthapura.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[11].placesToExplore[1].image",
+    "recordId": null,
+    "recordName": "Chandragiri Fort",
+    "key": "image",
+    "value": "/src/assets/nearby/kasaragod-chandragiri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[11].placesToExplore[2].image",
+    "recordId": null,
+    "recordName": "Madhur Srimad Anantheshwara Temple",
+    "key": "image",
+    "value": "/src/assets/nearby/kasaragod-madhur.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[11].placesToExplore[3].image",
+    "recordId": null,
+    "recordName": "Ranipuram Hills",
+    "key": "image",
+    "value": "/src/assets/nearby/kasaragod-ranipuram.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[11].image",
+    "recordId": "nearby-kasaragod",
+    "recordName": "Kasaragod",
+    "key": "image",
+    "value": "/src/assets/nearby/kasaragod-ananthapura.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[11].gallery[0]",
+    "recordId": "nearby-kasaragod",
+    "recordName": "Kasaragod",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kasaragod-ananthapura.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[11].gallery[1]",
+    "recordId": "nearby-kasaragod",
+    "recordName": "Kasaragod",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kasaragod-chandragiri.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[11].gallery[2]",
+    "recordId": "nearby-kasaragod",
+    "recordName": "Kasaragod",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kasaragod-madhur.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "NEARBY_DESTINATIONS[11].gallery[3]",
+    "recordId": "nearby-kasaragod",
+    "recordName": "Kasaragod",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kasaragod-ranipuram.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[0].image",
+    "recordId": "itinerary-coastal-getaway",
+    "recordName": "Coastal Mangalore Getaway",
+    "key": "image",
+    "value": "/src/assets/coastal-sunset-landscape.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[0].highlights[0].image",
+    "recordId": null,
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[0].highlights[1].image",
+    "recordId": null,
+    "recordName": "Tannirbhavi Beach",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[0].highlights[2].image",
+    "recordId": null,
+    "recordName": "Surathkal Beach",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[1].image",
+    "recordId": "itinerary-heritage-culture",
+    "recordName": "Heritage & Culture Trail",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[1].highlights[0].image",
+    "recordId": null,
+    "recordName": "St Aloysius Chapel",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[1].highlights[1].image",
+    "recordId": null,
+    "recordName": "Moodabidri",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[1].highlights[2].image",
+    "recordId": null,
+    "recordName": "Sultan Battery",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[2].image",
+    "recordId": "itinerary-nature-hills",
+    "recordName": "Nature & Hills Escape",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[2].highlights[0].image",
+    "recordId": null,
+    "recordName": "Bandaje Falls",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[2].highlights[1].image",
+    "recordId": null,
+    "recordName": "Gadaikallu",
+    "key": "image",
+    "value": "/src/assets/intro_coastal_fort_clean.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[2].highlights[2].image",
+    "recordId": null,
+    "recordName": "Charmadi Ghat",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[3].image",
+    "recordId": "itinerary-coastal-heritage",
+    "recordName": "Coastal Heritage Trail",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[3].highlights[0].image",
+    "recordId": null,
+    "recordName": "Surathkal Lighthouse & Beach",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[3].highlights[1].image",
+    "recordId": null,
+    "recordName": "Sultan Battery",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[3].highlights[2].image",
+    "recordId": null,
+    "recordName": "Panambur Coastline",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[4].image",
+    "recordId": "itinerary-western-ghats",
+    "recordName": "Western Ghats Retreat",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[4].highlights[0].image",
+    "recordId": null,
+    "recordName": "Charmadi Ghat",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[4].highlights[1].image",
+    "recordId": null,
+    "recordName": "Bisle Ghat Region",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "exploreDiscoveryData.js",
+    "path": "MANGALORE_ITINERARIES[4].highlights[2].image",
+    "recordId": null,
+    "recordName": "Gadaikallu Foothills",
+    "key": "image",
+    "value": "/src/assets/intro_coastal_fort_clean.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[0].heroImage",
+    "recordId": "culture-festivals",
+    "recordName": "Culture & Festivals",
+    "key": "heroImage",
+    "value": "/src/assets/interest_culture.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[0].image",
+    "recordId": "culture-festivals",
+    "recordName": "Culture & Festivals",
+    "key": "image",
+    "value": "/src/assets/interest_culture.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[1].heroImage",
+    "recordId": "things-to-do",
+    "recordName": "Things to Do & Activities",
+    "key": "heroImage",
+    "value": "/src/assets/interest_activities.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[1].image",
+    "recordId": "things-to-do",
+    "recordName": "Things to Do & Activities",
+    "key": "image",
+    "value": "/src/assets/interest_activities.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[2].heroImage",
+    "recordId": "nature-wildlife",
+    "recordName": "Nature & Wildlife",
+    "key": "heroImage",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[2].image",
+    "recordId": "nature-wildlife",
+    "recordName": "Nature & Wildlife",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[3].heroImage",
+    "recordId": "shopping-markets",
+    "recordName": "Shopping & Markets",
+    "key": "heroImage",
+    "value": "/src/assets/interest_shopping.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[3].image",
+    "recordId": "shopping-markets",
+    "recordName": "Shopping & Markets",
+    "key": "image",
+    "value": "/src/assets/interest_shopping.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[4].heroImage",
+    "recordId": "photography-spots",
+    "recordName": "Photography Spots",
+    "key": "heroImage",
+    "value": "/src/assets/coastal-sunset-landscape.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[4].image",
+    "recordId": "photography-spots",
+    "recordName": "Photography Spots",
+    "key": "image",
+    "value": "/src/assets/coastal-sunset-landscape.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[5].heroImage",
+    "recordId": "hidden-gems",
+    "recordName": "Hidden Gems",
+    "key": "heroImage",
+    "value": "/src/assets/intro_coastal_fort_clean.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "INTEREST_CATEGORIES[5].image",
+    "recordId": "hidden-gems",
+    "recordName": "Hidden Gems",
+    "key": "image",
+    "value": "/src/assets/intro_coastal_fort_clean.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[0].image",
+    "recordId": "cult-yakshagana",
+    "recordName": "Yakshagana",
+    "key": "image",
+    "value": "/src/assets/interest_culture.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[2].image",
+    "recordId": "cult-kambala",
+    "recordName": "Kambala",
+    "key": "image",
+    "value": "/src/assets/real_kambala.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[6].image",
+    "recordId": "fest-mangaluru-dasara",
+    "recordName": "Mangaluru Dasara",
+    "key": "image",
+    "value": "/src/assets/real_dasara_kudroli.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[7].image",
+    "recordId": "fest-kambala-events",
+    "recordName": "Kambala Events",
+    "key": "image",
+    "value": "/src/assets/real_kambala.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[12].image",
+    "recordId": "dest-st-aloysius-chapel",
+    "recordName": "St Aloysius Chapel",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[13].image",
+    "recordId": "dest-thousand-pillar-basadi",
+    "recordName": "Thousand Pillar Basadi",
+    "key": "image",
+    "value": "/src/assets/real_thousand_pillar_basadi.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[14].image",
+    "recordId": "dest-sultan-battery",
+    "recordName": "Sultan Battery",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[22].image",
+    "recordId": "dest-kudroli-gokarnanatheshwara",
+    "recordName": "Kudroli Gokarnanatheshwara Temple",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[23].image",
+    "recordId": "act-surfing-mulki",
+    "recordName": "Surfing — Mulki",
+    "key": "image",
+    "value": "/src/assets/interest_activities.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[29].image",
+    "recordId": "act-boating-pilikula",
+    "recordName": "Boating — Pilikula Lake",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[35].image",
+    "recordId": "act-attend-yakshagana",
+    "recordName": "Attend a Yakshagana Performance",
+    "key": "image",
+    "value": "/src/assets/interest_culture.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[39].image",
+    "recordId": "nat-pilikula-lake",
+    "recordName": "Pilikula Lake",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[60].image",
+    "recordId": "shop-int-spices",
+    "recordName": "Mangalorean Spices",
+    "key": "image",
+    "value": "/src/assets/interest_shopping.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[68].image",
+    "recordId": "photo-panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[69].image",
+    "recordId": "photo-tannirbhavi-beach",
+    "recordName": "Tannirbhavi Beach",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "exploreInterestsData.js",
+    "path": "EXPLORE_INTEREST_ITEMS[71].image",
+    "recordId": "photo-surathkal-lighthouse",
+    "recordName": "Surathkal Beach and Lighthouse",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "discoverMangaloreCards[0].image",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "discoverMangaloreCards[1].image",
+    "recordId": "kudroli-temple",
+    "recordName": "Kudroli Temple",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "discoverMangaloreCards[2].image",
+    "recordId": "sultan-battery",
+    "recordName": "Sultan Battery",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "discoverMangaloreCards[3].image",
+    "recordId": "pilikula-nisargadhama",
+    "recordName": "Pilikula Nisargadhama",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "tasteOfMangaloreData.heroDish.image",
+    "recordId": null,
+    "recordName": "Authentic Mangalore Neer Dosa with Seafood Curry",
+    "key": "image",
+    "value": "/src/assets/mangalore_food_hero.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "tasteOfMangaloreData.signatureDishes[0].image",
+    "recordId": "neer-dosa",
+    "recordName": "Neer Dosa",
+    "key": "image",
+    "value": "/src/assets/dish_neer_dosa.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "tasteOfMangaloreData.signatureDishes[0].modalImage",
+    "recordId": "neer-dosa",
+    "recordName": "Neer Dosa",
+    "key": "modalImage",
+    "value": "/src/assets/dish_neer_dosa.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "tasteOfMangaloreData.signatureDishes[1].image",
+    "recordId": "kori-gassi",
+    "recordName": "Kori Gassi",
+    "key": "image",
+    "value": "/src/assets/dish_kori_gassi.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "tasteOfMangaloreData.signatureDishes[1].modalImage",
+    "recordId": "kori-gassi",
+    "recordName": "Kori Gassi",
+    "key": "modalImage",
+    "value": "/src/assets/dish_kori_gassi.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "tasteOfMangaloreData.signatureDishes[2].image",
+    "recordId": "mangalore-buns",
+    "recordName": "Mangalore Buns",
+    "key": "image",
+    "value": "/src/assets/dish_mangalore_buns.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "tasteOfMangaloreData.signatureDishes[2].modalImage",
+    "recordId": "mangalore-buns",
+    "recordName": "Mangalore Buns",
+    "key": "modalImage",
+    "value": "/src/assets/dish_mangalore_buns.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "tasteOfMangaloreData.signatureDishes[3].image",
+    "recordId": "goli-baje",
+    "recordName": "Goli Baje",
+    "key": "image",
+    "value": "/src/assets/dish_goli_baje.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "tasteOfMangaloreData.signatureDishes[3].modalImage",
+    "recordId": "goli-baje",
+    "recordName": "Goli Baje",
+    "key": "modalImage",
+    "value": "/src/assets/dish_goli_baje.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "exploreByInterestCards[0].image",
+    "recordId": "culture-festivals",
+    "recordName": "Culture & Festivals",
+    "key": "image",
+    "value": "/src/assets/interest_culture.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "exploreByInterestCards[1].image",
+    "recordId": "things-to-do",
+    "recordName": "Things to Do & Activities",
+    "key": "image",
+    "value": "/src/assets/interest_activities.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "exploreByInterestCards[2].image",
+    "recordId": "nature-wildlife",
+    "recordName": "Nature & Wildlife",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "exploreByInterestCards[3].image",
+    "recordId": "shopping-markets",
+    "recordName": "Shopping & Markets",
+    "key": "image",
+    "value": "/src/assets/interest_shopping.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "exploreByInterestCards[4].image",
+    "recordId": "photography-spots",
+    "recordName": "Photography Spots",
+    "key": "image",
+    "value": "/src/assets/coastal-sunset-landscape.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "exploreByInterestCards[5].image",
+    "recordId": "hidden-gems",
+    "recordName": "Hidden Gems",
+    "key": "image",
+    "value": "/src/assets/intro_coastal_fort_clean.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "upcomingEventsData[0].image",
+    "recordId": "event-dasara",
+    "recordName": "Mangalore Dasara",
+    "key": "image",
+    "value": "/src/assets/event_dasara.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "upcomingEventsData[1].image",
+    "recordId": "event-kambala",
+    "recordName": "Kambala",
+    "key": "image",
+    "value": "/src/assets/service-customized-packages.jpg"
+  },
+  {
+    "file": "mangaloreExploreData.js",
+    "path": "upcomingEventsData[2].image",
+    "recordId": "event-karavali",
+    "recordName": "Karavali Utsav Beach Carnival",
+    "key": "image",
+    "value": "/src/assets/discover-beach-sunset.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[0].image",
+    "recordId": "beaches",
+    "recordName": "Beaches & Coastline",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[1].image",
+    "recordId": "temples",
+    "recordName": "Temples & Spiritual Places",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[2].image",
+    "recordId": "food",
+    "recordName": "Food & Local Cuisine",
+    "key": "image",
+    "value": "/src/assets/dish_neer_dosa.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[3].image",
+    "recordId": "culture",
+    "recordName": "Culture & Traditions",
+    "key": "image",
+    "value": "/src/assets/real_kambala.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[4].image",
+    "recordId": "nature-wildlife",
+    "recordName": "Nature & Wildlife",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[5].image",
+    "recordId": "history",
+    "recordName": "History & Heritage",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[6].image",
+    "recordId": "churches",
+    "recordName": "Churches & Cathedrals",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[7].image",
+    "recordId": "mosques",
+    "recordName": "Mosques & Dargahs",
+    "key": "image",
+    "value": "/src/assets/places/zeenath_baksh_masjid.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[8].image",
+    "recordId": "festivals",
+    "recordName": "Festivals & Events",
+    "key": "image",
+    "value": "/src/assets/real_dasara_kudroli.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[9].image",
+    "recordId": "sports-adventure",
+    "recordName": "Sports & Adventure",
+    "key": "image",
+    "value": "/src/assets/places/sasihithlu_beach.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[10].image",
+    "recordId": "rivers-backwaters",
+    "recordName": "Rivers & Backwaters",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[11].image",
+    "recordId": "shopping",
+    "recordName": "Shopping & Markets",
+    "key": "image",
+    "value": "/src/assets/places/city_centre_mall.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[12].image",
+    "recordId": "wellness-ayurveda",
+    "recordName": "Wellness & Ayurveda",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[13].image",
+    "recordId": "nearby-getaways",
+    "recordName": "Nearby Getaways",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-st-marys-island.webp"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[14].image",
+    "recordId": "museums-science",
+    "recordName": "Museums & Science",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_science.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[15].image",
+    "recordId": "parks-family",
+    "recordName": "Parks & Family Attractions",
+    "key": "image",
+    "value": "/src/assets/places/kadri_park.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[16].image",
+    "recordId": "arts-heritage",
+    "recordName": "Arts & Local Heritage",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[17].image",
+    "recordId": "scenic-spots",
+    "recordName": "Photography & Scenic Spots",
+    "key": "image",
+    "value": "/src/assets/coastal-sunset-landscape.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[18].image",
+    "recordId": "places-to-stay",
+    "recordName": "Places to Stay",
+    "key": "image",
+    "value": "/src/assets/places/ocean_pearl_hotel.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "tourismCategories[19].image",
+    "recordId": "travel-essentials",
+    "recordName": "Travel Essentials",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_central_station.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[0].image",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[0].gallery[0]",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "gallery",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[0].gallery[1]",
+    "recordId": "panambur-beach",
+    "recordName": "Panambur Beach",
+    "key": "gallery",
+    "value": "/src/assets/places/sasihithlu_beach.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[1].image",
+    "recordId": "tannirbhavi-beach",
+    "recordName": "Tannirbhavi Beach & Tree Park",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[1].gallery[0]",
+    "recordId": "tannirbhavi-beach",
+    "recordName": "Tannirbhavi Beach & Tree Park",
+    "key": "gallery",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[1].gallery[1]",
+    "recordId": "tannirbhavi-beach",
+    "recordName": "Tannirbhavi Beach & Tree Park",
+    "key": "gallery",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[2].image",
+    "recordId": "someshwara-beach",
+    "recordName": "Someshwara Beach & Rudra Shile",
+    "key": "image",
+    "value": "/src/assets/places/someshwara_rudra_shile.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[2].gallery[0]",
+    "recordId": "someshwara-beach",
+    "recordName": "Someshwara Beach & Rudra Shile",
+    "key": "gallery",
+    "value": "/src/assets/places/someshwara_rudra_shile.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[3].image",
+    "recordId": "kudroli-gokarnanatheshwara",
+    "recordName": "Kudroli Gokarnanatheshwara Temple",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[3].gallery[0]",
+    "recordId": "kudroli-gokarnanatheshwara",
+    "recordName": "Kudroli Gokarnanatheshwara Temple",
+    "key": "gallery",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[4].image",
+    "recordId": "mangaladevi-temple",
+    "recordName": "Mangaladevi Temple, Bolar",
+    "key": "image",
+    "value": "/src/assets/real_mangaladevi_temple.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[4].gallery[0]",
+    "recordId": "mangaladevi-temple",
+    "recordName": "Mangaladevi Temple, Bolar",
+    "key": "gallery",
+    "value": "/src/assets/real_mangaladevi_temple.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[5].image",
+    "recordId": "neer-dosa",
+    "recordName": "Neer Dosa & Coastal Curries",
+    "key": "image",
+    "value": "/src/assets/dish_neer_dosa.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[5].gallery[0]",
+    "recordId": "neer-dosa",
+    "recordName": "Neer Dosa & Coastal Curries",
+    "key": "gallery",
+    "value": "/src/assets/dish_neer_dosa.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[6].image",
+    "recordId": "mangalore-buns",
+    "recordName": "Mangalore Buns (Banana Puris)",
+    "key": "image",
+    "value": "/src/assets/dish_mangalore_buns.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[6].gallery[0]",
+    "recordId": "mangalore-buns",
+    "recordName": "Mangalore Buns (Banana Puris)",
+    "key": "gallery",
+    "value": "/src/assets/dish_mangalore_buns.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[7].image",
+    "recordId": "yakshagana",
+    "recordName": "Yakshagana Folk Theatre",
+    "key": "image",
+    "value": "/src/assets/verified/yakshagana-performance.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[7].gallery[0]",
+    "recordId": "yakshagana",
+    "recordName": "Yakshagana Folk Theatre",
+    "key": "gallery",
+    "value": "/src/assets/verified/yakshagana-performance.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[8].image",
+    "recordId": "sultan-battery",
+    "recordName": "Sultan Battery Watchtower",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "mangaloreTourismData.js",
+    "path": "mangaloreAttractions[8].gallery[0]",
+    "recordId": "sultan-battery",
+    "recordName": "Sultan Battery Watchtower",
+    "key": "gallery",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[0].image",
+    "recordId": 1,
+    "recordName": "Mangalore City Tour",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[0].gallery[0]",
+    "recordId": 1,
+    "recordName": "Mangalore City Tour",
+    "key": "gallery",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[0].gallery[1]",
+    "recordId": 1,
+    "recordName": "Mangalore City Tour",
+    "key": "gallery",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[0].gallery[2]",
+    "recordId": 1,
+    "recordName": "Mangalore City Tour",
+    "key": "gallery",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[1].image",
+    "recordId": 2,
+    "recordName": "Udupi Coastal Escape",
+    "key": "image",
+    "value": "/src/assets/nearby/udupi-malpe.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[1].gallery[0]",
+    "recordId": 2,
+    "recordName": "Udupi Coastal Escape",
+    "key": "gallery",
+    "value": "/src/assets/nearby/udupi-malpe.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[1].gallery[1]",
+    "recordId": 2,
+    "recordName": "Udupi Coastal Escape",
+    "key": "gallery",
+    "value": "/src/assets/nearby/udupi-st-marys-island.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[1].gallery[2]",
+    "recordId": 2,
+    "recordName": "Udupi Coastal Escape",
+    "key": "gallery",
+    "value": "/src/assets/nearby/udupi-kaup-lighthouse.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[2].image",
+    "recordId": 3,
+    "recordName": "Coorg Getaway",
+    "key": "image",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[2].gallery[0]",
+    "recordId": 3,
+    "recordName": "Coorg Getaway",
+    "key": "gallery",
+    "value": "/src/assets/nearby/coorg-rajas-seat-alt.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[2].gallery[1]",
+    "recordId": 3,
+    "recordName": "Coorg Getaway",
+    "key": "gallery",
+    "value": "/src/assets/nearby/coorg-abbey-falls.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[2].gallery[2]",
+    "recordId": 3,
+    "recordName": "Coorg Getaway",
+    "key": "gallery",
+    "value": "/src/assets/nearby/coorg-dubare.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[3].image",
+    "recordId": 4,
+    "recordName": "Gokarna Beach Trail",
+    "key": "image",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[3].gallery[0]",
+    "recordId": 4,
+    "recordName": "Gokarna Beach Trail",
+    "key": "gallery",
+    "value": "/src/assets/nearby/gokarna-om-beach.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[3].gallery[1]",
+    "recordId": 4,
+    "recordName": "Gokarna Beach Trail",
+    "key": "gallery",
+    "value": "/src/assets/nearby/gokarna-kudle.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[3].gallery[2]",
+    "recordId": 4,
+    "recordName": "Gokarna Beach Trail",
+    "key": "gallery",
+    "value": "/src/assets/nearby/gokarna-mahabaleshwar.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[4].image",
+    "recordId": 5,
+    "recordName": "Chikmagalur Retreat",
+    "key": "image",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[4].gallery[0]",
+    "recordId": 5,
+    "recordName": "Chikmagalur Retreat",
+    "key": "gallery",
+    "value": "/src/assets/nearby/chikmagalur-mullayanagiri.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[4].gallery[1]",
+    "recordId": 5,
+    "recordName": "Chikmagalur Retreat",
+    "key": "gallery",
+    "value": "/src/assets/nearby/chikmagalur-baba.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[4].gallery[2]",
+    "recordId": 5,
+    "recordName": "Chikmagalur Retreat",
+    "key": "gallery",
+    "value": "/src/assets/nearby/chikmagalur-hebbe.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[5].image",
+    "recordId": 6,
+    "recordName": "Murudeshwar Pilgrimage",
+    "key": "image",
+    "value": "/src/assets/nearby/murudeshwar-statue.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[5].gallery[0]",
+    "recordId": 6,
+    "recordName": "Murudeshwar Pilgrimage",
+    "key": "gallery",
+    "value": "/src/assets/nearby/murudeshwar-statue.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[5].gallery[1]",
+    "recordId": 6,
+    "recordName": "Murudeshwar Pilgrimage",
+    "key": "gallery",
+    "value": "/src/assets/nearby/murudeshwar-temple.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[5].gallery[2]",
+    "recordId": 6,
+    "recordName": "Murudeshwar Pilgrimage",
+    "key": "gallery",
+    "value": "/src/assets/nearby/murudeshwar-beach.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[6].image",
+    "recordId": 7,
+    "recordName": "Dharmasthala & Kukke Spiritual Circuit",
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[6].gallery[0]",
+    "recordId": 7,
+    "recordName": "Dharmasthala & Kukke Spiritual Circuit",
+    "key": "gallery",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[6].gallery[1]",
+    "recordId": 7,
+    "recordName": "Dharmasthala & Kukke Spiritual Circuit",
+    "key": "gallery",
+    "value": "/src/assets/real_kukke_temple.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[6].gallery[2]",
+    "recordId": 7,
+    "recordName": "Dharmasthala & Kukke Spiritual Circuit",
+    "key": "gallery",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[7].image",
+    "recordId": 8,
+    "recordName": "Agumbe Rainforest & Sunset Tour",
+    "key": "image",
+    "value": "/src/assets/nearby/agumbe-sunset.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[7].gallery[0]",
+    "recordId": 8,
+    "recordName": "Agumbe Rainforest & Sunset Tour",
+    "key": "gallery",
+    "value": "/src/assets/nearby/agumbe-sunset.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[7].gallery[1]",
+    "recordId": 8,
+    "recordName": "Agumbe Rainforest & Sunset Tour",
+    "key": "gallery",
+    "value": "/src/assets/nearby/agumbe-barkana.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[7].gallery[2]",
+    "recordId": 8,
+    "recordName": "Agumbe Rainforest & Sunset Tour",
+    "key": "gallery",
+    "value": "/src/assets/nearby/agumbe-rainforest.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[8].image",
+    "recordId": 9,
+    "recordName": "Bekal Fort & Kasaragod Coast",
+    "key": "image",
+    "value": "/src/assets/bekal-fort.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[8].gallery[0]",
+    "recordId": 9,
+    "recordName": "Bekal Fort & Kasaragod Coast",
+    "key": "gallery",
+    "value": "/src/assets/bekal-fort.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[8].gallery[1]",
+    "recordId": 9,
+    "recordName": "Bekal Fort & Kasaragod Coast",
+    "key": "gallery",
+    "value": "/src/assets/nearby/bekal-ramparts.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[8].gallery[2]",
+    "recordId": 9,
+    "recordName": "Bekal Fort & Kasaragod Coast",
+    "key": "gallery",
+    "value": "/src/assets/nearby/bekal-beach.webp"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[9].image",
+    "recordId": 10,
+    "recordName": "Karwar Island & Beach Escape",
+    "key": "image",
+    "value": "/src/assets/verified/karwar-devbagh.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[9].gallery[0]",
+    "recordId": 10,
+    "recordName": "Karwar Island & Beach Escape",
+    "key": "gallery",
+    "value": "/src/assets/verified/karwar-devbagh.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[9].gallery[1]",
+    "recordId": 10,
+    "recordName": "Karwar Island & Beach Escape",
+    "key": "gallery",
+    "value": "/src/assets/verified/karwar-tagore-beach.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[10].image",
+    "recordId": 11,
+    "recordName": "Sakleshpur Nature & Star Fort Retreat",
+    "key": "image",
+    "value": "/src/assets/verified/manjarabad-fort.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[10].gallery[0]",
+    "recordId": 11,
+    "recordName": "Sakleshpur Nature & Star Fort Retreat",
+    "key": "gallery",
+    "value": "/src/assets/verified/manjarabad-fort.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[11].image",
+    "recordId": 12,
+    "recordName": "Maravanthe & Kollur Mookambika Tour",
+    "key": "image",
+    "value": "/src/assets/nearby/maravanthe-beach.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[11].gallery[0]",
+    "recordId": 12,
+    "recordName": "Maravanthe & Kollur Mookambika Tour",
+    "key": "gallery",
+    "value": "/src/assets/nearby/maravanthe-beach.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[11].gallery[1]",
+    "recordId": 12,
+    "recordName": "Maravanthe & Kollur Mookambika Tour",
+    "key": "gallery",
+    "value": "/src/assets/nearby/maravanthe-coast.jpg"
+  },
+  {
+    "file": "packagesData.js",
+    "path": "packagesData[11].gallery[2]",
+    "recordId": 12,
+    "recordName": "Maravanthe & Kollur Mookambika Tour",
+    "key": "gallery",
+    "value": "/src/assets/nearby/kollur-temple.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[0].image",
+    "recordId": "01",
+    "recordName": "Local Sightseeing Tours",
+    "key": "image",
+    "value": "/src/assets/service-local-sightseeing.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[1].image",
+    "recordId": "02",
+    "recordName": "Customized Tour Packages",
+    "key": "image",
+    "value": "/src/assets/service-customized-packages.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[2].image",
+    "recordId": "03",
+    "recordName": "Family & Group Tours",
+    "key": "image",
+    "value": "/src/assets/service-family-group.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[3].image",
+    "recordId": "04",
+    "recordName": "Weekend Getaways",
+    "key": "image",
+    "value": "/src/assets/service-weekend-getaways.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[4].image",
+    "recordId": "05",
+    "recordName": "Pilgrimage & Spiritual Tours",
+    "key": "image",
+    "value": "/src/assets/service-pilgrimage.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[5].image",
+    "recordId": "06",
+    "recordName": "Adventure & Nature Tours",
+    "key": "image",
+    "value": "/src/assets/service-adventure-nature.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[6].image",
+    "recordId": "07",
+    "recordName": "Cab & Transportation",
+    "key": "image",
+    "value": "/src/assets/service-cab-transport.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[7].image",
+    "recordId": "08",
+    "recordName": "Hotel & Resort Booking",
+    "key": "image",
+    "value": "/src/assets/service-hotel-resort.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[8].image",
+    "recordId": "09",
+    "recordName": "Honeymoon & Couple Tours",
+    "key": "image",
+    "value": "/src/assets/service-local-sightseeing.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[9].image",
+    "recordId": "10",
+    "recordName": "Educational & Student Tours",
+    "key": "image",
+    "value": "/src/assets/service-adventure-nature.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[10].image",
+    "recordId": "11",
+    "recordName": "Corporate & Group Outings",
+    "key": "image",
+    "value": "/src/assets/service-family-group.jpg"
+  },
+  {
+    "file": "servicesData.js",
+    "path": "servicesData[11].image",
+    "recordId": "12",
+    "recordName": "Travel Planning & Assistance",
+    "key": "image",
+    "value": "/src/assets/service-customized-packages.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.moodbidri-1000-pillar-basadi-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_thousand_pillar_basadi.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.moodbidri-1000-pillar-basadi-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Thousand Pillar Basadi",
+    "key": "image",
+    "value": "/src/assets/real_thousand_pillar_basadi.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.moodbidri-1000-pillar-basadi-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Historic Town Basadis",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.moodbidri-1000-pillar-basadi-guide.attractions[2].image",
+    "recordId": null,
+    "recordName": "Carved Stone Architecture",
+    "key": "image",
+    "value": "/src/assets/discover_kudroli.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.moodbidri-1000-pillar-basadi-guide.content[1].image",
+    "recordId": null,
+    "recordName": "History & Significance",
+    "key": "image",
+    "value": "/src/assets/real_thousand_pillar_basadi.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kudremukh-trek-complete-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kudremukh-trek-complete-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Shola Grassland Ridges",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kudremukh-trek-complete-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Pilikula Nature Park",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_park.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kudremukh-trek-complete-guide.attractions[2].image",
+    "recordId": null,
+    "recordName": "Foothill Cascades",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.best-beaches-across-dakshina-kannada.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.best-beaches-across-dakshina-kannada.attractions[0].image",
+    "recordId": null,
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.best-beaches-across-dakshina-kannada.attractions[1].image",
+    "recordId": null,
+    "recordName": "Tannirbhavi Beach",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.best-beaches-across-dakshina-kannada.attractions[2].image",
+    "recordId": null,
+    "recordName": "Surathkal Lighthouse",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.waterfalls-of-dakshina-kannada.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.waterfalls-of-dakshina-kannada.attractions[0].image",
+    "recordId": null,
+    "recordName": "Ermayi Falls",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.waterfalls-of-dakshina-kannada.attractions[1].image",
+    "recordId": null,
+    "recordName": "Pilikula Arboretum",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.waterfalls-of-dakshina-kannada.attractions[2].image",
+    "recordId": null,
+    "recordName": "Kudremukh Valley",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.gadaikallu-jamalabad-fort-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.gadaikallu-jamalabad-fort-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Summit Fort Ramparts",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.gadaikallu-jamalabad-fort-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Sultan Battery Watchtower",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.temples-pilgrimage-dakshina-kannada.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/discover_kudroli.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.temples-pilgrimage-dakshina-kannada.attractions[0].image",
+    "recordId": null,
+    "recordName": "Kudroli Temple",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.temples-pilgrimage-dakshina-kannada.attractions[1].image",
+    "recordId": null,
+    "recordName": "Kadri Manjunatha",
+    "key": "image",
+    "value": "/src/assets/real_kadri_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.temples-pilgrimage-dakshina-kannada.attractions[2].image",
+    "recordId": null,
+    "recordName": "Mangaladevi Temple",
+    "key": "image",
+    "value": "/src/assets/real_mangaladevi_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.guide-to-mangalorean-cuisine.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/journal/food_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.guide-to-mangalorean-cuisine.attractions[0].image",
+    "recordId": null,
+    "recordName": "Neer Dosa & Kori Rotti",
+    "key": "image",
+    "value": "/src/assets/dish_neer_dosa.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.guide-to-mangalorean-cuisine.attractions[1].image",
+    "recordId": null,
+    "recordName": "Goli Baje & Buns",
+    "key": "image",
+    "value": "/src/assets/dish_goli_baje.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.guide-to-mangalorean-cuisine.attractions[2].image",
+    "recordId": null,
+    "recordName": "Seafood & Bunt Roasts",
+    "key": "image",
+    "value": "/src/assets/dish_kori_gassi.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.two-day-coastal-itinerary.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/discover-beach-sunset.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.two-day-coastal-itinerary.attractions[0].image",
+    "recordId": null,
+    "recordName": "St. Aloysius Chapel",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.two-day-coastal-itinerary.attractions[1].image",
+    "recordId": null,
+    "recordName": "Sultan Battery Ferry",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.two-day-coastal-itinerary.attractions[2].image",
+    "recordId": null,
+    "recordName": "Surathkal Headland",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.panambur-beach-complete-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/journal/panambur_pristine.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.panambur-beach-complete-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Tannirbhavi Blue Flag",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.panambur-beach-complete-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Surathkal Beach",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.tannirbhavi-tree-park-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.tannirbhavi-tree-park-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Sultan Battery Jetty",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.tannirbhavi-tree-park-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.surathkal-lighthouse-beach-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.surathkal-lighthouse-beach-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Panambur Beach",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.surathkal-lighthouse-beach-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Sasihithlu Spit",
+    "key": "image",
+    "value": "/src/assets/interest_activities.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.someshwara-rudra-shile-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_udupi_malpe.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.someshwara-rudra-shile-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Tannirbhavi Beach",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.someshwara-rudra-shile-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Bekal Fort Coast",
+    "key": "image",
+    "value": "/src/assets/real_bekal_fort.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.sasihithlu-surfing-estuary-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/interest_activities.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.sasihithlu-surfing-estuary-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Surathkal Headland",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.sasihithlu-surfing-estuary-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Panambur Watersports",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.ballalarayana-durga-bandaje-trek.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.ballalarayana-durga-bandaje-trek.attractions[0].image",
+    "recordId": null,
+    "recordName": "Kudremukh Shola Trails",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.ballalarayana-durga-bandaje-trek.attractions[1].image",
+    "recordId": null,
+    "recordName": "Belthangady Cascades",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.amedikallu-peak-trek-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.amedikallu-peak-trek-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Kapila Fish Sanctuary",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.amedikallu-peak-trek-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Gadaikallu Fort Climb",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.ermayi-didupe-waterfalls-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.ermayi-didupe-waterfalls-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Ermayi Upper Tiers",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.ermayi-didupe-waterfalls-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Dharmasthala Town",
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.pilikula-nisargadhama-complete-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_pilikula_park.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.pilikula-nisargadhama-complete-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Biological Park Zoo",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_park.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.pilikula-nisargadhama-complete-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Science Centre & 3D Dome",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_science.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.pilikula-nisargadhama-complete-guide.attractions[2].image",
+    "recordId": null,
+    "recordName": "Botanical Arboretum",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.sultan-battery-estuary-watchtower.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.sultan-battery-estuary-watchtower.attractions[0].image",
+    "recordId": null,
+    "recordName": "Tannirbhavi Ferry Hop",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.sultan-battery-estuary-watchtower.attractions[1].image",
+    "recordId": null,
+    "recordName": "St. Aloysius Chapel",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.st-aloysius-chapel-frescoes-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.st-aloysius-chapel-frescoes-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Churches & Chapels",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.st-aloysius-chapel-frescoes-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Sultan Battery",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.dharmasthala-manjunatha-pilgrim-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.dharmasthala-manjunatha-pilgrim-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Temples & Shrines",
+    "key": "image",
+    "value": "/src/assets/discover_kudroli.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.dharmasthala-manjunatha-pilgrim-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Jamalabad Foothills",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kukke-subrahmanya-temple-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_kukke_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kukke-subrahmanya-temple-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Dharmasthala Temple",
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kukke-subrahmanya-temple-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "District Shakti Shrines",
+    "key": "image",
+    "value": "/src/assets/real_kateel_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kateel-durgaparameshwari-temple-guide.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_kateel_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kateel-durgaparameshwari-temple-guide.attractions[0].image",
+    "recordId": null,
+    "recordName": "Temples & Shrines",
+    "key": "image",
+    "value": "/src/assets/discover_kudroli.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.kateel-durgaparameshwari-temple-guide.attractions[1].image",
+    "recordId": null,
+    "recordName": "Sasihithlu Coast",
+    "key": "image",
+    "value": "/src/assets/interest_activities.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.one-day-mangaluru-city-itinerary.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/journal/clocktower_clean.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.one-day-mangaluru-city-itinerary.attractions[0].image",
+    "recordId": null,
+    "recordName": "St. Aloysius Chapel",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.one-day-mangaluru-city-itinerary.attractions[1].image",
+    "recordId": null,
+    "recordName": "Kudroli Temple",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.one-day-mangaluru-city-itinerary.attractions[2].image",
+    "recordId": null,
+    "recordName": "Tannirbhavi Beach",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.three-day-dakshina-kannada-discovery.image",
+    "recordId": null,
+    "recordName": null,
+    "key": "image",
+    "value": "/src/assets/real_bekal_fort.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.three-day-dakshina-kannada-discovery.attractions[0].image",
+    "recordId": null,
+    "recordName": "Moodbidri Thousand Pillar",
+    "key": "image",
+    "value": "/src/assets/real_thousand_pillar_basadi.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.three-day-dakshina-kannada-discovery.attractions[1].image",
+    "recordId": null,
+    "recordName": "Pilikula Eco-Complex",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_park.jpg"
+  },
+  {
+    "file": "travelGuidesContent.js",
+    "path": "travelGuidesContentMap.three-day-dakshina-kannada-discovery.attractions[2].image",
+    "recordId": null,
+    "recordName": "Dharmasthala Sanctuary",
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalHeroData.bgImage",
+    "recordId": null,
+    "recordName": "Discover Mangalore Through Stories.",
+    "key": "bgImage",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[0].image",
+    "recordId": "mangalore-airport-winter-schedule",
+    "recordName": "Mangaluru International Airport (IXE) Connectivity Overview & Travel Guidance",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_airport.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[1].image",
+    "recordId": "ksrtc-bus-connections-junction",
+    "recordName": "KSRTC & Feeder Connectivity at Mangaluru Junction (MAJN)",
+    "key": "image",
+    "value": "/src/assets/service-cab-transport.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[2].image",
+    "recordId": "mangaluru-central-platform-expansion",
+    "recordName": "Mangaluru Central Railway Station (MAQ) Passenger Infrastructure Improvements",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_central_station.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[3].image",
+    "recordId": "nh-66-elevated-corridor-progress",
+    "recordName": "NH-66 Pumpwell to Talapady Highway Alignment Works",
+    "key": "image",
+    "value": "/src/assets/journal/clocktower_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[4].image",
+    "recordId": "tannirbhavi-blue-flag-certification",
+    "recordName": "Tannirbhavi Beach Visitor Amenities & Clean Coastline Standards",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[5].image",
+    "recordId": "shiradi-ghat-highway-four-laning",
+    "recordName": "NH-75 Shiradi Ghat Road Maintenance & All-Weather Travel Guidance",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[6].image",
+    "recordId": "pilikula-biological-park-aviary",
+    "recordName": "Pilikula Biological Park Aviary & Eco-Educational Complex Highlights",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_park.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[7].image",
+    "recordId": "cruise-tourism-resumes-nmpt",
+    "recordName": "Seasonal Cruise Vessel Calls at New Mangalore Port Terminal",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[8].image",
+    "recordId": "digital-qr-bus-ticketing",
+    "recordName": "Cashless UPI Adoption Across City Bus Corridors",
+    "key": "image",
+    "value": "/src/assets/service-cab-transport.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[9].image",
+    "recordId": "western-ghats-ecotourism-grant",
+    "recordName": "Western Ghats Community Ecotourism Initiative Review",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[10].image",
+    "recordId": "car-street-heritage-corridor",
+    "recordName": "Car Street Heritage Quarter Walking & Cultural Promenade",
+    "key": "image",
+    "value": "/src/assets/discover_kudroli.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelNewsList[11].image",
+    "recordId": "ullal-sea-erosion-promenade",
+    "recordName": "Ullal Shoreline Protection & Coastal Safety Advisories",
+    "key": "image",
+    "value": "/src/assets/real_udupi_malpe.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[0].image",
+    "recordId": "kudremukh-trek-complete-guide",
+    "recordName": "Kudremukh Trek – Complete Guide",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[1].image",
+    "recordId": "best-beaches-across-dakshina-kannada",
+    "recordName": "Best Beaches Across Dakshina Kannada",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[2].image",
+    "recordId": "waterfalls-of-dakshina-kannada",
+    "recordName": "Waterfalls of Dakshina Kannada",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[3].image",
+    "recordId": "gadaikallu-jamalabad-fort-guide",
+    "recordName": "Gadaikallu & Jamalabad Fort Trek Guide",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[4].image",
+    "recordId": "temples-pilgrimage-dakshina-kannada",
+    "recordName": "Temples & Pilgrimage Places in the District",
+    "key": "image",
+    "value": "/src/assets/discover_kudroli.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[5].image",
+    "recordId": "guide-to-mangalorean-cuisine",
+    "recordName": "A Guide to Mangalorean Cuisine",
+    "key": "image",
+    "value": "/src/assets/journal/food_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[6].image",
+    "recordId": "two-day-coastal-itinerary",
+    "recordName": "Two-Day Coastal Itinerary",
+    "key": "image",
+    "value": "/src/assets/discover-beach-sunset.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[7].image",
+    "recordId": "panambur-beach-complete-guide",
+    "recordName": "Panambur Beach Complete Travel Guide",
+    "key": "image",
+    "value": "/src/assets/journal/panambur_pristine.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[8].image",
+    "recordId": "tannirbhavi-tree-park-guide",
+    "recordName": "Tannirbhavi Beach & Tree Park Explorer Guide",
+    "key": "image",
+    "value": "/src/assets/real_tannirbhavi_beach.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[9].image",
+    "recordId": "surathkal-lighthouse-beach-guide",
+    "recordName": "Surathkal Beach & Historic Lighthouse Guide",
+    "key": "image",
+    "value": "/src/assets/discover-coastal-lighthouse.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[10].image",
+    "recordId": "someshwara-rudra-shile-guide",
+    "recordName": "Someshwara Beach & Rudra Shile Rocks",
+    "key": "image",
+    "value": "/src/assets/real_udupi_malpe.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[11].image",
+    "recordId": "sasihithlu-surfing-estuary-guide",
+    "recordName": "Sasihithlu Beach: International Surfing Swells",
+    "key": "image",
+    "value": "/src/assets/interest_activities.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[12].image",
+    "recordId": "ballalarayana-durga-bandaje-trek",
+    "recordName": "Ballalarayana Durga & Bandaje Falls Trek",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[13].image",
+    "recordId": "amedikallu-peak-trek-guide",
+    "recordName": "Amedikallu Trek: Turtle Monolith Challenge",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[14].image",
+    "recordId": "ermayi-didupe-waterfalls-guide",
+    "recordName": "Ermayi & Didupe Multi-Tier Waterfall Guide",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[15].image",
+    "recordId": "pilikula-nisargadhama-complete-guide",
+    "recordName": "Pilikula Nisargadhama: Complete Explorer Guide",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_park.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[16].image",
+    "recordId": "sultan-battery-estuary-watchtower",
+    "recordName": "Sultan Battery & Gurupura Estuary Guide",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[17].image",
+    "recordId": "st-aloysius-chapel-frescoes-guide",
+    "recordName": "St. Aloysius Chapel & Italian Frescoes",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[18].image",
+    "recordId": "moodbidri-1000-pillar-basadi-guide",
+    "recordName": "Moodbidri: Jain Kashi & 1000-Pillar Basadi",
+    "key": "image",
+    "value": "/src/assets/real_thousand_pillar_basadi.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[19].image",
+    "recordId": "dharmasthala-manjunatha-pilgrim-guide",
+    "recordName": "Dharmasthala Manjunatha Swamy Pilgrim Guide",
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[20].image",
+    "recordId": "kukke-subrahmanya-temple-guide",
+    "recordName": "Kukke Subrahmanya Temple: Rituals & Guide",
+    "key": "image",
+    "value": "/src/assets/real_kukke_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[21].image",
+    "recordId": "kateel-durgaparameshwari-temple-guide",
+    "recordName": "Kateel Durgaparameshwari: Island Shrine Guide",
+    "key": "image",
+    "value": "/src/assets/real_kateel_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[22].image",
+    "recordId": "one-day-mangaluru-city-itinerary",
+    "recordName": "One-Day Mangaluru City Sightseeing Itinerary",
+    "key": "image",
+    "value": "/src/assets/journal/clocktower_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "travelGuidesList[23].image",
+    "recordId": "three-day-dakshina-kannada-discovery",
+    "recordName": "Three-Day Dakshina Kannada Grand Discovery",
+    "key": "image",
+    "value": "/src/assets/real_bekal_fort.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[1].image",
+    "recordId": "kambala-buffalo-races",
+    "recordName": "Kambala Races in Coastal Karnataka",
+    "key": "image",
+    "value": "/events/kambala-commons.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[3].image",
+    "recordId": "dharmasthala-laksha-deepotsava",
+    "recordName": "Dharmasthala Laksha Deepotsava",
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[4].image",
+    "recordId": "bhoota-kola-daiva-aradhane",
+    "recordName": "Bhoota Kola (Daiva Aradhane)",
+    "key": "image",
+    "value": "/events/bhoota-kola-commons.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[5].image",
+    "recordId": "polali-chendu-festival",
+    "recordName": "Polali Chendu Festival",
+    "key": "image",
+    "value": "/src/assets/real_polali_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[6].image",
+    "recordId": "kateel-annual-jathre",
+    "recordName": "Kateel Durgaparameshwari Annual Jathre",
+    "key": "image",
+    "value": "/src/assets/real_kateel_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[7].image",
+    "recordId": "kukke-subrahmanya-champa-shashthi",
+    "recordName": "Kukke Subrahmanya Champa Shashthi",
+    "key": "image",
+    "value": "/src/assets/real_kukke_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[8].image",
+    "recordId": "puttur-mahalingeshwara-jathre",
+    "recordName": "Puttur Mahalingeshwara Jathre & Golden Chariot",
+    "key": "image",
+    "value": "/src/assets/real_puttur_mahalingeshwara.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[9].image",
+    "recordId": "aati-kalenja-traditions",
+    "recordName": "Aati Kalenja & Monsoon Folk Traditions",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[10].image",
+    "recordId": "st-aloysius-chapel-annual-feast",
+    "recordName": "St. Aloysius Feast & Coastal Christian Festivities",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "upcomingEventsData[11].image",
+    "recordId": "ullal-sayyid-madani-uroos",
+    "recordName": "Ullal Sayyid Madani Dargah Uroos",
+    "key": "image",
+    "value": "/src/assets/discover-beach-sunset.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[0].image",
+    "recordId": "chicken-ghee-roast",
+    "recordName": "Chicken Ghee Roast & Local Favourites",
+    "key": "image",
+    "value": "/src/assets/journal/food_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[1].image",
+    "recordId": "neer-dosa-kori-rotti-rice-dishes",
+    "recordName": "Neer Dosa, Kori Rotti & Traditional Rice Dishes",
+    "key": "image",
+    "value": "/src/assets/dish_neer_dosa.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[2].image",
+    "recordId": "anjal-tawa-rava-fry",
+    "recordName": "Anjal (Kingfish) Tawa & Rava Fry",
+    "key": "image",
+    "value": "/src/assets/journal/machali_review.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[3].image",
+    "recordId": "bangude-pulimunchi",
+    "recordName": "Bangude (Mackerel) Pulimunchi",
+    "key": "image",
+    "value": "/src/assets/mangalore_food_hero.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[4].image",
+    "recordId": "kori-gassi-bunt-chicken-curry",
+    "recordName": "Kori Gassi: Traditional Bunt Chicken Curry",
+    "key": "image",
+    "value": "/src/assets/dish_kori_gassi.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[5].image",
+    "recordId": "mangalore-buns-teatime",
+    "recordName": "Mangalore Buns: Mild Sweet Banana Puris",
+    "key": "image",
+    "value": "/src/assets/dish_mangalore_buns.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[6].image",
+    "recordId": "goli-baje-mangalore-bajji",
+    "recordName": "Goli Baje (Crispy Mangalore Bajji)",
+    "key": "image",
+    "value": "/src/assets/dish_goli_baje.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[7].image",
+    "recordId": "marwai-sukka-pundi",
+    "recordName": "Marwai (Clams) Sukka with Steamed Pundi",
+    "key": "image",
+    "value": "/src/assets/journal/machali_review.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[8].image",
+    "recordId": "daali-thoy-saraswat-heritage",
+    "recordName": "Daali Thoy: Gowd Saraswat Brahmin Comfort Stew",
+    "key": "image",
+    "value": "/src/assets/dish_neer_dosa.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[9].image",
+    "recordId": "pathrode-colocasia-rolls",
+    "recordName": "Pathrode: Spiced Colocasia Leaf Pinwheels",
+    "key": "image",
+    "value": "/src/assets/mangalore_food_hero.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[10].image",
+    "recordId": "gadbad-ice-cream-ideal",
+    "recordName": "Gadbad Ice Cream: Mangalore’s Iconic Dessert",
+    "key": "image",
+    "value": "/src/assets/mangalore_food_hero.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "foodDiningList[11].image",
+    "recordId": "pork-bafat-sannas-catholic",
+    "recordName": "Mangalorean Catholic Pork Bafat & Sannas",
+    "key": "image",
+    "value": "/src/assets/dish_kori_gassi.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[0].image",
+    "recordId": "mangaluru-airport-complete-guide",
+    "recordName": "Mangaluru International Airport (IXE) Traveler Guide",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_airport.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[1].image",
+    "recordId": "mangaluru-railway-stations-central-junction",
+    "recordName": "Mangaluru Railway Stations: Central & Junction",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_central_station.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[2].image",
+    "recordId": "how-to-reach-dakshina-kannada",
+    "recordName": "How to Reach Dakshina Kannada: Connectivity Guide",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[3].image",
+    "recordId": "subrahmanya-road-railway-station-guide",
+    "recordName": "Subrahmanya Road Railway Station (SBHR) Guide",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_central_station.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[4].image",
+    "recordId": "ksrtc-mangaluru-bejai-bus-terminal",
+    "recordName": "KSRTC Mangaluru (Bejai) Bus Terminal & Routes",
+    "key": "image",
+    "value": "/src/assets/service-cab-transport.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[5].image",
+    "recordId": "mangaluru-city-bus-service-guide",
+    "recordName": "Mangaluru City Bus Guide: State Bank & Local Corridors",
+    "key": "image",
+    "value": "/src/assets/journal/clocktower_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[6].image",
+    "recordId": "mangaluru-to-dharmasthala-travel",
+    "recordName": "Mangaluru to Dharmasthala Travel Guide",
+    "key": "image",
+    "value": "/src/assets/real_dharmasthala_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[7].image",
+    "recordId": "mangaluru-to-kukke-subrahmanya-travel",
+    "recordName": "Mangaluru to Kukke Subrahmanya Travel Guide",
+    "key": "image",
+    "value": "/src/assets/real_kukke_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[8].image",
+    "recordId": "mangaluru-to-kateel-mulki-travel",
+    "recordName": "Mangaluru to Kateel & Mulki Travel Guide",
+    "key": "image",
+    "value": "/src/assets/real_kateel_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[9].image",
+    "recordId": "local-taxi-auto-rickshaw-guide",
+    "recordName": "Local Taxi, Auto-Rickshaw & Cab Rental Guide",
+    "key": "image",
+    "value": "/src/assets/service-cab-transport.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[10].image",
+    "recordId": "nh-66-coastal-highway-drive-guide",
+    "recordName": "NH-66 Coastal Highway Driving & Sightseeing Road Trip",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "transportGuidesList[11].image",
+    "recordId": "belthangady-puttur-sullia-bus-guide",
+    "recordName": "Taluk Bus Network: Belthangady, Puttur & Sullia",
+    "key": "image",
+    "value": "/src/assets/real_puttur_mahalingeshwara.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "communityFeedData[0].image",
+    "recordId": "post-1",
+    "recordName": "Calm morning shoreline along Tannirbhavi Beach after walking through the shaded casuarina Tree Park from the Boloor ferry dock.",
+    "key": "image",
+    "value": "/src/assets/journal/community_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "communityFeedData[1].image",
+    "recordId": "post-2",
+    "recordName": "Midday coastal thali pairing lacy Neer Dosa, freshly seared Anjal tawa fry, and coconut curry in central Mangaluru.",
+    "key": "image",
+    "value": "/src/assets/journal/machali_review.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "communityFeedData[2].image",
+    "recordId": "post-3",
+    "recordName": "Early morning ascent up the granite steps of Jamalabad Fort (Gadaikallu) — bring plenty of drinking water before noon sun hits the exposed hill rock.",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[0].image",
+    "recordId": "beaches",
+    "recordName": "Beaches",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[1].image",
+    "recordId": "hill-stations",
+    "recordName": "Hill Stations",
+    "key": "image",
+    "value": "/src/assets/real_coorg_hills.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[2].image",
+    "recordId": "trekking",
+    "recordName": "Trekking",
+    "key": "image",
+    "value": "/src/assets/journal/kudremukh_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[3].image",
+    "recordId": "waterfalls",
+    "recordName": "Waterfalls",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[4].image",
+    "recordId": "wildlife",
+    "recordName": "Nature & Wildlife",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_park.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[5].image",
+    "recordId": "pilgrimage",
+    "recordName": "Pilgrimage",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[6].image",
+    "recordId": "dining",
+    "recordName": "Food & Dining",
+    "key": "image",
+    "value": "/src/assets/dish_neer_dosa.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[7].image",
+    "recordId": "events",
+    "recordName": "Events & Festivals",
+    "key": "image",
+    "value": "/src/assets/real_dasara_kudroli.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[8].image",
+    "recordId": "transport",
+    "recordName": "Transport",
+    "key": "image",
+    "value": "/src/assets/journal/airport_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[9].image",
+    "recordId": "photography",
+    "recordName": "Photography",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[10].image",
+    "recordId": "nearby",
+    "recordName": "Nearby Places",
+    "key": "image",
+    "value": "/src/assets/real_bekal_fort.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[11].image",
+    "recordId": "heritage",
+    "recordName": "Culture & Heritage",
+    "key": "image",
+    "value": "/src/assets/real_kambala.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[12].image",
+    "recordId": "family",
+    "recordName": "Family Travel",
+    "key": "image",
+    "value": "/src/assets/real_pilikula_botanical.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[13].image",
+    "recordId": "hidden-gems",
+    "recordName": "Hidden Gems",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[14].image",
+    "recordId": "monsoon",
+    "recordName": "Monsoon Travel",
+    "key": "image",
+    "value": "/src/assets/journal/waterfall_clean.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[15].image",
+    "recordId": "temples",
+    "recordName": "Temples",
+    "key": "image",
+    "value": "/src/assets/real_kudroli_temple.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[16].image",
+    "recordId": "churches",
+    "recordName": "Churches",
+    "key": "image",
+    "value": "/src/assets/real_st_aloysius_chapel.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[17].image",
+    "recordId": "surfing",
+    "recordName": "Surfing & Water Sports",
+    "key": "image",
+    "value": "/src/assets/interest_activities.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[18].image",
+    "recordId": "shopping",
+    "recordName": "Shopping & Markets",
+    "key": "image",
+    "value": "/src/assets/interest_shopping.jpg"
+  },
+  {
+    "file": "travelJournalData.js",
+    "path": "journalTopicsData[19].image",
+    "recordId": "itineraries",
+    "recordName": "Itineraries",
+    "key": "image",
+    "value": "/src/assets/real_udupi_malpe.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportHubPillars[0].image",
+    "recordId": "roadways",
+    "recordName": "Roadways",
+    "key": "image",
+    "value": "/src/assets/service-cab-transport.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportHubPillars[1].image",
+    "recordId": "railways",
+    "recordName": "Railways",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_central_station.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportHubPillars[2].image",
+    "recordId": "airways",
+    "recordName": "Airways",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_airport.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportHubPillars[3].image",
+    "recordId": "waterways",
+    "recordName": "Waterways & Ship Transport",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportRoadwaysData.image",
+    "recordId": null,
+    "recordName": "Roadways & Bus Connectivity in Mangaluru",
+    "key": "image",
+    "value": "/src/assets/service-cab-transport.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportRailwaysData.image",
+    "recordId": null,
+    "recordName": "Railways & Train Stations in Mangaluru",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_central_station.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportRailwaysData.stations[0].image",
+    "recordId": null,
+    "recordName": "Mangaluru Central Railway Station",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_central_station.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportAirwaysData.image",
+    "recordId": null,
+    "recordName": "Airways & Mangaluru International Airport (IXE)",
+    "key": "image",
+    "value": "/src/assets/real_mangalore_airport.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportWaterwaysData.image",
+    "recordId": null,
+    "recordName": "Waterways, Ports & Estuary Ferry Services",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportWaterwaysData.facilities[0].image",
+    "recordId": null,
+    "recordName": "New Mangalore Port (NMPT)",
+    "key": "image",
+    "value": "/src/assets/real_panambur_beach.jpg"
+  },
+  {
+    "file": "travelTransportData.js",
+    "path": "transportWaterwaysData.facilities[2].image",
+    "recordId": null,
+    "recordName": "Sultan Battery – Tannirbhavi Estuary Ferry",
+    "key": "image",
+    "value": "/src/assets/real_sultan_battery.jpg"
+  }
+]

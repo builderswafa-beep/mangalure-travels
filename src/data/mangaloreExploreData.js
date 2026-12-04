@@ -193,7 +193,7 @@ export const tasteOfMangaloreData = {
       ingredients: 'Soaked raw rice, water, grated coconut, salt (steamed to lacy lightness)',
       pairing: 'Spicy Kori Gassi, Meen Gassi (Coastal Fish Curry) or Jaggery Coconut Milk',
       image: dishNeerDosaImg,
-      modalImage: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=900&q=80',
+      modalImage: dishNeerDosaImg,
       famousAt: 'Woodlands Hotel, Hotel Ayodhya, Giri Manja’s',
     },
     {
@@ -204,7 +204,7 @@ export const tasteOfMangaloreData = {
       ingredients: 'Country chicken, Byadgi dried chillies, coriander seeds, fresh coconut milk, ghee tempering',
       pairing: 'Crisp Kori Rotti or piping hot Neer Dosa',
       image: dishKoriGassiImg,
-      modalImage: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=900&q=80',
+      modalImage: dishKoriGassiImg,
       famousAt: 'Gajalee, Machali, Hotel Narayana',
     },
     {
@@ -215,7 +215,7 @@ export const tasteOfMangaloreData = {
       ingredients: 'Mashed ripe bananas, wheat & maida flour, sour curd, crushed cumin, sugar',
       pairing: 'Hot filter coffee & spicy coconut chutney',
       image: dishMangaloreBunsImg,
-      modalImage: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=900&q=80',
+      modalImage: dishMangaloreBunsImg,
       famousAt: 'Taj Mahal Cafe (Car Street), Janatha Deluxe',
     },
     {
@@ -226,7 +226,7 @@ export const tasteOfMangaloreData = {
       ingredients: 'Fermented maida & curd batter, ginger, green chillies, curry leaves, coconut slivers',
       pairing: 'Fresh green mint coconut chutney & evening chai',
       image: dishGoliBajeImg,
-      modalImage: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=80',
+      modalImage: dishGoliBajeImg,
       famousAt: 'Mitra Samaj, New Chitra Restaurant, Pabba’s',
     },
   ],

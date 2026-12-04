@@ -46,10 +46,11 @@ import {
   SEASONAL_ESCAPES_PRESETS,
   SEED_DESTINATIONS
 } from '../services/destinationService'
-import coastalSunsetImg from '../assets/coastal-sunset-landscape.jpg'
-import coastalLighthouseImg from '../assets/discover-coastal-lighthouse.jpg'
-import bekalFortImg from '../assets/bekal-fort.jpg'
-import greenHillsImg from '../assets/service-customized-packages.jpg'
+import realPanamburImg from '../assets/real_panambur_beach.jpg'
+import udupiKaupImg from '../assets/nearby/udupi-kaup-lighthouse.webp'
+import coorgRajasSeatImg from '../assets/nearby/coorg-rajas-seat-alt.webp'
+import gokarnaOmBeachImg from '../assets/nearby/gokarna-om-beach.jpg'
+import chikmagalurMullayanagiriImg from '../assets/nearby/chikmagalur-mullayanagiri.jpg'
 import './DestinationsPage.css'
 
 export default function DestinationsPage() {
@@ -84,40 +85,40 @@ export default function DestinationsPage() {
         slug: 'mangalore',
         name: 'Mangalore',
         subtitle: 'Coastal Culture',
-        image: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600&q=80&auto=format&fit=crop',
-        heroBg: coastalSunsetImg,
+        image: realPanamburImg,
+        heroBg: realPanamburImg,
         locationLabel: 'Panambur & Tannirbhavi, Mangalore'
       },
       {
         slug: 'udupi',
         name: 'Udupi',
         subtitle: 'Temples & Beaches',
-        image: coastalLighthouseImg,
-        heroBg: coastalSunsetImg,
+        image: udupiKaupImg,
+        heroBg: udupiKaupImg,
         locationLabel: 'Kapu Beach, Udupi (60 km from Mangalore)'
       },
       {
         slug: 'coorg',
         name: 'Coorg',
         subtitle: 'Coffee Highlands',
-        image: greenHillsImg,
-        heroBg: greenHillsImg,
+        image: coorgRajasSeatImg,
+        heroBg: coorgRajasSeatImg,
         locationLabel: 'Madikeri & Abbey Falls, Coorg (138 km from Mangalore)'
       },
       {
         slug: 'gokarna',
         name: 'Gokarna',
         subtitle: 'Beach Escape',
-        image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80&auto=format&fit=crop',
-        heroBg: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1400&q=85&auto=format&fit=crop',
+        image: gokarnaOmBeachImg,
+        heroBg: gokarnaOmBeachImg,
         locationLabel: 'Om Beach & Cliff Coves, Gokarna (230 km from Mangalore)'
       },
       {
         slug: 'chikmagalur',
         name: 'Chikmagalur',
         subtitle: 'Misty Hills',
-        image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80&auto=format&fit=crop',
-        heroBg: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1400&q=85&auto=format&fit=crop',
+        image: chikmagalurMullayanagiriImg,
+        heroBg: chikmagalurMullayanagiriImg,
         locationLabel: 'Mullayanagiri Peak, Chikmagalur (150 km from Mangalore)'
       }
     ]

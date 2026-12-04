@@ -1,13 +1,29 @@
 // Comprehensive Centralized Data Source for MangaloreTravells Destinations
 // Authentic Coastal Karnataka, Western Ghats & South India Destinations
 import bekalFortImg from '../assets/bekal-fort.jpg'
-import mangaloreLighthouseImg from '../assets/mangalore-lighthouse-bg.jpg'
 import coastalSunsetImg from '../assets/coastal-sunset-landscape.jpg'
 import templeHeritageImg from '../assets/discover-temple-heritage.jpg'
 import beachSunsetImg from '../assets/discover-beach-sunset.jpg'
-import coastalLighthouseImg from '../assets/discover-coastal-lighthouse.jpg'
 import natureWaterfallImg from '../assets/service-adventure-nature.jpg'
 import greenHillsImg from '../assets/service-customized-packages.jpg'
+// Exact-location assets
+import mangalorePanamburImg from '../assets/real_panambur_beach.jpg'
+import udupiMalpeImg from '../assets/nearby/udupi-malpe.webp'
+import udupiKrishnaMathaImg from '../assets/nearby/udupi-krishna-matha.webp'
+import coorgRajasSeatImg from '../assets/nearby/coorg-rajas-seat-alt.webp'
+import chikmagalurMullayanagiriImg from '../assets/nearby/chikmagalur-mullayanagiri.jpg'
+import gokarnaOmBeachImg from '../assets/nearby/gokarna-om-beach.jpg'
+import kudremukhImg from '../assets/journal/kudremukh_featured.jpg'
+import maravantheCoastImg from '../assets/nearby/maravanthe-coast.jpg'
+import kukkeTempleImg from '../assets/real_kukke_temple.jpg'
+import agumbeSunsetImg from '../assets/nearby/agumbe-sunset.jpg'
+import murudeshwarTempleImg from '../assets/nearby/murudeshwar-temple.webp'
+import dharmasthalaTempleImg from '../assets/real_dharmasthala_temple.jpg'
+import kaupLighthouseImg from '../assets/nearby/udupi-kaup-lighthouse.webp'
+import kollurTempleImg from '../assets/nearby/kollur-temple.jpg'
+import thousandPillarImg from '../assets/real_thousand_pillar_basadi.jpg'
+import karkalaBahubaliImg from '../assets/nearby/karkala-bahubali.jpg'
+import manjarabadFortImg from '../assets/verified/manjarabad-fort.jpg'
 
 export const destinationCategories = [
   { id: 'all', label: 'All Destinations', icon: 'LayoutGrid' },
@@ -74,7 +90,7 @@ export const escapeDurations = [
     title: 'One-Day Trips',
     subtitle: 'Quick getaways around Mangalore, Udupi and nearby places.',
     durationLabel: '1 Day',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
+    image: maravantheCoastImg,
     icon: 'Clock',
   },
   {
@@ -82,7 +98,7 @@ export const escapeDurations = [
     title: '2 – 3 Day Trips',
     subtitle: 'Popular weekend escapes to Coorg, Gokarna and Chikmagalur.',
     durationLabel: '2 - 3 Days',
-    image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&auto=format&fit=crop',
+    image: coorgRajasSeatImg,
     icon: 'Clock',
   },
   {
@@ -90,7 +106,7 @@ export const escapeDurations = [
     title: '4+ Day Trips',
     subtitle: 'Extended getaways to Wayanad, Goa and multi-destination tours.',
     durationLabel: '4+ Days',
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80&auto=format&fit=crop',
+    image: coastalSunsetImg,
     icon: 'Clock',
   },
 ]
@@ -102,7 +118,7 @@ export const hiddenGemsData = [
     name: 'Kaup Beach',
     location: 'Udupi District',
     description: 'Scenic coastline with the historic 1901 British lighthouse atop jagged rocks.',
-    image: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=800&q=80&auto=format&fit=crop',
+    image: kaupLighthouseImg,
     tag: 'Coastal Gem',
   },
   {
@@ -111,7 +127,7 @@ export const hiddenGemsData = [
     name: 'Agumbe',
     location: 'Shimoga / Western Ghats',
     description: 'The Cherrapunji of South India with dense rainforests, waterfalls and sunset viewpoints.',
-    image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80&auto=format&fit=crop',
+    image: agumbeSunsetImg,
     tag: 'Rainforest',
   },
   {
@@ -120,7 +136,7 @@ export const hiddenGemsData = [
     name: 'Kudremukh',
     location: 'Chikkamagaluru',
     description: 'Rolling emerald green carpet mountains, shola grasslands and pristine trekking trails.',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop',
+    image: kudremukhImg,
     tag: 'Mountain Trek',
   },
   {
@@ -129,7 +145,7 @@ export const hiddenGemsData = [
     name: 'Maravanthe',
     location: 'Kundapura',
     description: 'A remarkable coastline where NH-66 runs with the Arabian Sea on one side and Souparnika River on the other.',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
+    image: maravantheCoastImg,
     tag: 'Coastal Drive',
   },
 ]
@@ -208,9 +224,9 @@ export const destinationsData = [
     secondaryCategories: ['heritage'],
     durationCategory: '1-day',
     region: 'Coastal Karnataka',
-    image: mangaloreLighthouseImg,
-    heroImage: mangaloreLighthouseImg,
-    spotlightImage: mangaloreLighthouseImg,
+    image: mangalorePanamburImg,
+    heroImage: mangalorePanamburImg,
+    spotlightImage: mangalorePanamburImg,
     experience: 'Beach & Culture',
     popularAttractions: 'Panambur Beach, Kadri Manjunatha, Sultan Battery, Tannirbhavi',
     featured: false,
@@ -261,9 +277,9 @@ export const destinationsData = [
     secondaryCategories: ['pilgrimage', 'heritage'],
     durationCategory: '1-day',
     region: 'Coastal Karnataka',
-    image: templeHeritageImg,
-    heroImage: templeHeritageImg,
-    spotlightImage: templeHeritageImg,
+    image: udupiMalpeImg,
+    heroImage: udupiMalpeImg,
+    spotlightImage: udupiKrishnaMathaImg,
     experience: 'Beach & Pilgrimage',
     popularAttractions: 'Sri Krishna Matha, Malpe, St. Mary’s Island',
     featured: true,
@@ -314,9 +330,9 @@ export const destinationsData = [
     secondaryCategories: ['nature'],
     durationCategory: 'weekend',
     region: 'Western Ghats',
-    image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200&q=85&auto=format&fit=crop',
+    image: coorgRajasSeatImg,
+    heroImage: coorgRajasSeatImg,
+    spotlightImage: coorgRajasSeatImg,
     experience: 'Coffee & Highlands',
     popularAttractions: 'Abbey Falls, Raja’s Seat, Namdroling Monastery, Dubare Elephant Camp',
     featured: false,
@@ -363,9 +379,9 @@ export const destinationsData = [
     secondaryCategories: ['nature'],
     durationCategory: 'weekend',
     region: 'Western Ghats',
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&q=85&auto=format&fit=crop',
+    image: chikmagalurMullayanagiriImg,
+    heroImage: chikmagalurMullayanagiriImg,
+    spotlightImage: chikmagalurMullayanagiriImg,
     experience: 'Mountain Peaks & Coffee',
     popularAttractions: 'Mullayanagiri Peak, Baba Budangiri, Jhari Falls, Hirekolale Lake',
     featured: false,
@@ -412,9 +428,9 @@ export const destinationsData = [
     secondaryCategories: ['pilgrimage'],
     durationCategory: 'weekend',
     region: 'Uttara Kannada Coast',
-    image: 'https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=85&auto=format&fit=crop',
+    image: gokarnaOmBeachImg,
+    heroImage: gokarnaOmBeachImg,
+    spotlightImage: gokarnaOmBeachImg,
     experience: 'Beaches & Shrines',
     popularAttractions: 'Om Beach, Mahabaleshwar Temple, Kudle Beach, Half Moon Beach',
     featured: false,
@@ -461,9 +477,9 @@ export const destinationsData = [
     secondaryCategories: ['nature'],
     durationCategory: 'weekend',
     region: 'Chikkamagaluru',
-    image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&q=85&auto=format&fit=crop',
+    image: kudremukhImg,
+    heroImage: kudremukhImg,
+    spotlightImage: kudremukhImg,
     experience: 'Trekking & Wilderness',
     popularAttractions: 'Kudremukh Peak, Hanuman Gundi Falls, Kalasa, Horanadu',
     featured: false,
@@ -509,9 +525,9 @@ export const destinationsData = [
     secondaryCategories: ['nature'],
     durationCategory: '1-day',
     region: 'Udupi District',
-    image: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200&q=85&auto=format&fit=crop',
+    image: maravantheCoastImg,
+    heroImage: maravantheCoastImg,
+    spotlightImage: maravantheCoastImg,
     experience: 'Coastal Highway Drive',
     popularAttractions: 'Maravanthe Beach, Souparnika River, Trasi Beach, Padukone',
     featured: false,
@@ -556,9 +572,9 @@ export const destinationsData = [
     secondaryCategories: ['nature'],
     durationCategory: '1-day',
     region: 'Dakshina Kannada',
-    image: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1200&q=85&auto=format&fit=crop',
+    image: kukkeTempleImg,
+    heroImage: kukkeTempleImg,
+    spotlightImage: kukkeTempleImg,
     experience: 'Temple & Foothills',
     popularAttractions: 'Kukke Temple, Kumaradhara Holy River, Kumara Parvatha, Bisle Ghat',
     featured: false,
@@ -604,9 +620,9 @@ export const destinationsData = [
     secondaryCategories: ['hills'],
     durationCategory: '1-day',
     region: 'Western Ghats',
-    image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=85&auto=format&fit=crop',
+    image: agumbeSunsetImg,
+    heroImage: agumbeSunsetImg,
+    spotlightImage: agumbeSunsetImg,
     experience: 'Rainforest Canopy',
     popularAttractions: 'Agumbe Sunset Point, Barkana Falls, Onake Abbi Falls, Doddamane',
     featured: false,
@@ -651,9 +667,9 @@ export const destinationsData = [
     secondaryCategories: ['pilgrimage', 'beaches'],
     durationCategory: '1-day',
     region: 'Uttara Kannada Coast',
-    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&q=85&auto=format&fit=crop',
+    image: murudeshwarTempleImg,
+    heroImage: murudeshwarTempleImg,
+    spotlightImage: murudeshwarTempleImg,
     experience: 'Statue & Coastal Sea',
     popularAttractions: '123-ft Shiva Statue, Raja Gopura Elevator, Netrani Scuba, Kanduka Hill',
     featured: false,
@@ -698,9 +714,9 @@ export const destinationsData = [
     secondaryCategories: ['heritage'],
     durationCategory: '1-day',
     region: 'Dakshina Kannada',
-    image: templeHeritageImg,
-    heroImage: templeHeritageImg,
-    spotlightImage: templeHeritageImg,
+    image: dharmasthalaTempleImg,
+    heroImage: dharmasthalaTempleImg,
+    spotlightImage: dharmasthalaTempleImg,
     experience: 'Temple & Heritage',
     popularAttractions: 'Manjunatha Swamy Temple, Bahubali Monolith, Manjusha Museum, Annadana',
     featured: false,
@@ -792,9 +808,9 @@ export const destinationsData = [
     secondaryCategories: ['heritage'],
     durationCategory: '1-day',
     region: 'Udupi District',
-    image: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=1200&q=85&auto=format&fit=crop',
+    image: kaupLighthouseImg,
+    heroImage: kaupLighthouseImg,
+    spotlightImage: kaupLighthouseImg,
     experience: 'Lighthouse & Sunset',
     popularAttractions: 'Kaup Lighthouse, Rocky Beach, Mariamman Temple, Sea Walk',
     featured: false,
@@ -822,9 +838,9 @@ export const destinationsData = [
     secondaryCategories: ['nature'],
     durationCategory: '1-day',
     region: 'Udupi District',
-    image: templeHeritageImg,
-    heroImage: templeHeritageImg,
-    spotlightImage: templeHeritageImg,
+    image: kollurTempleImg,
+    heroImage: kollurTempleImg,
+    spotlightImage: kollurTempleImg,
     experience: 'Temple & Foothills',
     popularAttractions: 'Sri Mookambika Temple, Souparnika River, Kodachadri Peak, Arasinagundi Falls',
     featured: false,
@@ -852,9 +868,9 @@ export const destinationsData = [
     secondaryCategories: ['nature', 'heritage'],
     durationCategory: 'weekend',
     region: 'Hassan / Western Ghats',
-    image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200&q=85&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1920&q=85&auto=format&fit=crop',
-    spotlightImage: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200&q=85&auto=format&fit=crop',
+    image: manjarabadFortImg,
+    heroImage: manjarabadFortImg,
+    spotlightImage: manjarabadFortImg,
     experience: 'Coffee & Fort Trails',
     popularAttractions: 'Manjarabad Star Fort, Bisle Viewpoint, Jenukal Gudda, Magajahalli Falls',
     featured: false,
@@ -882,9 +898,9 @@ export const destinationsData = [
     secondaryCategories: ['pilgrimage'],
     durationCategory: '1-day',
     region: 'Dakshina Kannada',
-    image: templeHeritageImg,
-    heroImage: templeHeritageImg,
-    spotlightImage: templeHeritageImg,
+    image: thousandPillarImg,
+    heroImage: thousandPillarImg,
+    spotlightImage: thousandPillarImg,
     experience: 'Jain Heritage & Architecture',
     popularAttractions: 'Saavira Kambada Basadi (1000 Pillar Temple), Guru Basadi, Tribhuvana Tilaka Chudamani',
     featured: false,
@@ -912,9 +928,9 @@ export const destinationsData = [
     secondaryCategories: ['pilgrimage'],
     durationCategory: '1-day',
     region: 'Udupi District',
-    image: templeHeritageImg,
-    heroImage: templeHeritageImg,
-    spotlightImage: templeHeritageImg,
+    image: karkalaBahubaliImg,
+    heroImage: karkalaBahubaliImg,
+    spotlightImage: karkalaBahubaliImg,
     experience: 'Monolithic Heritage',
     popularAttractions: '42-ft Gommateshwara Statue, Chaturmukha Basadi, Anekere Lake, St. Lawrence Shrine',
     featured: false,

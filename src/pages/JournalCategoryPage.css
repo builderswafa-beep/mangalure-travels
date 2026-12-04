@@ -36,6 +36,10 @@
   border-bottom: 1px solid rgba(221, 181, 74, 0.2);
 }
 
+.portfolio-hero-section--text-first {
+  background: linear-gradient(135deg, #052C26 0%, #073B35 100%);
+}
+
 .portfolio-hero-overlay {
   position: absolute;
   inset: 0;
@@ -298,6 +302,26 @@
   gap: 22px;
 }
 
+.portfolio-event-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.portfolio-event-group {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.portfolio-event-group-title {
+  margin: 0;
+  color: #073B35;
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  line-height: 1.2;
+}
+
 /* Common Horizontal Card Shell */
 .portfolio-news-card,
 .portfolio-event-card,
@@ -321,6 +345,20 @@
 .portfolio-review-card:hover {
   transform: translateY(-3px);
   box-shadow: 0 10px 24px rgba(7, 59, 50, 0.08);
+}
+
+.portfolio-event-card {
+  color: inherit;
+  text-decoration: none;
+}
+
+.portfolio-event-card:focus-visible {
+  outline: 3px solid #D4AF55;
+  outline-offset: 3px;
+}
+
+.portfolio-event-card.no-event-image {
+  min-height: 0;
 }
 
 /* Left Image Links & Thumbnail */
@@ -477,6 +515,47 @@
   border-radius: 9999px;
   margin-bottom: 8px;
   width: fit-content;
+}
+
+.event-card-meta-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.event-card-category,
+.event-card-status {
+  color: #52625B;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.event-card-category {
+  color: #073B35;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.event-card-status {
+  font-weight: 500;
+}
+
+.event-card-date-badge {
+  margin: 0;
+}
+
+.portfolio-event-card .event-card-title {
+  margin-bottom: 8px;
+}
+
+.portfolio-event-card .event-card-footer {
+  justify-content: flex-start;
+  gap: 6px;
+  color: #073B35;
+  font-size: 0.88rem;
+  font-weight: 700;
 }
 
 .event-card-location {
@@ -869,5 +948,48 @@
 
   .alert-card-action {
     display: none;
+  }
+}
+
+.portfolio-event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 18px;
+}
+
+.portfolio-event-grid .portfolio-event-card {
+  min-width: 0;
+  min-height: 100%;
+  flex-direction: column;
+}
+
+.portfolio-event-grid .event-card-thumb-link {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 16 / 10;
+  height: auto;
+  flex: 0 0 auto;
+}
+
+.portfolio-event-grid .event-card-body {
+  padding: 18px;
+}
+
+.portfolio-event-grid .event-card-title {
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
+}
+
+.portfolio-event-grid .event-card-description {
+  -webkit-line-clamp: 3;
+}
+
+.portfolio-event-grid .event-card-location span {
+  min-width: 0;
+}
+
+@media (max-width: 420px) {
+  .portfolio-event-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

@@ -9,7 +9,6 @@ import discoverBeachSunsetImg from '../assets/discover-beach-sunset.jpg'
 import discoverKudroliImg from '../assets/discover_kudroli.jpg'
 import kudremukhCleanImg from '../assets/journal/kudremukh_clean.jpg'
 import panamburStoryImg from '../assets/journal/panambur_pristine.jpg'
-import dasaraStoryImg from '../assets/journal/dasara_pristine.jpg'
 import clocktowerStoryImg from '../assets/journal/clocktower_clean.jpg'
 import airportStoryImg from '../assets/real_mangalore_airport.jpg'
 import centralStationImg from '../assets/real_mangalore_central_station.jpg'
@@ -22,8 +21,6 @@ import realKambalaImg from '../assets/real_kambala.jpg'
 import realSultanBatteryImg from '../assets/real_sultan_battery.jpg'
 import realUdupiMalpeImg from '../assets/real_udupi_malpe.jpg'
 import realKudroliTempleImg from '../assets/real_kudroli_temple.jpg'
-import realKadriTempleImg from '../assets/real_kadri_temple.jpg'
-import interestCultureImg from '../assets/interest_culture.jpg'
 import interestActivitiesImg from '../assets/interest_activities.jpg'
 import interestShoppingImg from '../assets/interest_shopping.jpg'
 import foodStoryImg from '../assets/journal/food_clean.jpg'
@@ -966,7 +963,7 @@ export const upcomingEventsData = [
     category: 'Temple Festivals',
     subCategory: 'Temple Festivals',
     description: 'A major cultural and religious festival with illuminated temple processions, Tiger Dance (Pili Vesha), and citywide street celebrations.',
-    image: dasaraStoryImg,
+    image: '',
     traditions: 'Celebrated under the spiritual heritage of social reformer Narayana Guru, Mangaluru Dasara features Navadurga tableaux, traditional Huli Vesha folk troupes, and the culminating Shobhayatre immersion procession.',
     etiquette: 'Modest traditional attire is recommended inside temple premises. Evening processions draw dense city crowds; walking or city transit is advised near Car Street and Kudroli.',
     source: 'Kudroli Gokarnanatheshwara Temple Trust',
@@ -975,6 +972,7 @@ export const upcomingEventsData = [
   {
     id: 'kambala-buffalo-races',
     slug: 'kambala-buffalo-races',
+    title: 'Kambala Races in Coastal Karnataka',
     eventStatus: 'seasonal',
     statusLabel: 'Seasonal Calendar',
     season: 'November – March (Seasonal)',
@@ -983,25 +981,36 @@ export const upcomingEventsData = [
     venue: 'Moodbidri, Venoor, Aladangadi, Puttur, Bajagoli & Kadri',
     category: 'Kambala',
     subCategory: 'Kambala',
-    description: 'Traditional twin-track mud sprint buffalo races showcasing rural agrarian heritage, jockey agility, and coastal folklore pride.',
-    image: realKambalaImg,
-    traditions: 'Pairs of specially trained racing buffaloes sprint down a waterlogged 140-metre slush track (Kare) at weekend village venues organized by the District Kambala Samiti.',
-    etiquette: 'Spectators must remain behind protective track barricades. Late afternoon heats and floodlit night finals offer clearest viewing.',
+    description: "Kambala is a traditional buffalo race held on waterlogged tracks in coastal Karnataka. The event connects local communities with the region's agrarian heritage.",
+    shortIntro: 'Kambala is a traditional buffalo race held on waterlogged tracks during the coastal Karnataka season. Individual race dates and venues are announced by local organizers.',
+    image: '/events/kambala-commons.jpg',
+    imageMeta: {
+      alt: 'Buffaloes and jockey racing on a Kambala track in coastal Karnataka',
+      source: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kambala,_he-buffalo_race_at_Vandar_village,_Udupi_Dist.,_Kar._India.jpg',
+      attribution: 'Rayabhari',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+    },
+    traditions: 'Buffalo pairs are guided by their handlers and jockeys along waterlogged tracks. Race formats and venue arrangements vary between events.',
+    etiquette: 'Follow the organizer’s instructions and remain in public spectator areas. Ask before photographing participants or animals.',
     source: 'District Kambala Samiti Dakshina Kannada',
   },
   {
     id: 'yakshagana-theatre-season',
     slug: 'yakshagana-theatre-season',
+    title: 'Yakshagana Theatre Season',
     eventStatus: 'seasonal',
     statusLabel: 'Annual Season',
     season: 'November – May (Post-Monsoon Season)',
     dateRange: 'Post-Monsoon Troupe Season (Temples & Coastal Auditoriums)',
     location: 'Kateel, Dharmasthala, Mangaluru',
-    venue: 'Open-air temple courtyards and Town Hall auditoriums',
+    venue: 'Venue varies by troupe and performance',
     category: 'Cultural Events',
     subCategory: 'Cultural Events',
     description: 'Classical coastal dance-drama combining elaborate headgear (Mundaasu), improvised Tulu/Kannada dialogues, and rhythmic Chande & Maddale percussion.',
-    image: interestCultureImg,
+    shortIntro: 'Yakshagana is a coastal Karnataka dance-drama tradition combining music, dialogue, elaborate costume and storytelling. Performances are scheduled by individual troupes and venues.',
+    image: '',
     traditions: 'Traditional Tenkutittu (Southern School) melas attached to temples such as Kateel and Dharmasthala stage episodes (Prasangas) from Indian epics in open-air performances.',
     etiquette: 'Open to visitors; remove footwear where required inside temple precincts and maintain quiet respect during invocation prayers.',
     source: 'Karnataka Yakshagana Academy',
@@ -1009,6 +1018,7 @@ export const upcomingEventsData = [
   {
     id: 'dharmasthala-laksha-deepotsava',
     slug: 'dharmasthala-laksha-deepotsava',
+    title: 'Dharmasthala Laksha Deepotsava',
     eventStatus: 'seasonal',
     statusLabel: 'Annual Festival',
     season: 'November – December (Karthika Month)',
@@ -1026,6 +1036,7 @@ export const upcomingEventsData = [
   {
     id: 'bhoota-kola-daiva-aradhane',
     slug: 'bhoota-kola-daiva-aradhane',
+    title: 'Bhoota Kola (Daiva Aradhane)',
     eventStatus: 'seasonal',
     statusLabel: 'Seasonal Tradition',
     season: 'December – May (Traditional Season)',
@@ -1035,7 +1046,16 @@ export const upcomingEventsData = [
     category: 'Cultural Events',
     subCategory: 'Cultural Events',
     description: 'Sacred spirit-worship folk rituals invoking guardian daivas (such as Panjurli, Guliga, and Koragajja) through traditional attire, music, and oral blessings.',
-    image: realKadriTempleImg,
+    shortIntro: 'Bhoota Kola, also called Daiva Aradhane, is a sacred ritual tradition of Tulu Nadu. Each observance is community-specific and is not a staged tourist performance.',
+    image: '/events/bhoota-kola-commons.jpg',
+    imageMeta: {
+      alt: 'Guliga Kola ritual at Badikana, Sullia, in Dakshina Kannada',
+      source: 'Wikimedia Commons',
+      sourceUrl: 'https://commons.wikimedia.org/wiki/File:Bhoota_Kola_Guliga_Kola_at_Badikana_Sullia_Karnataka_India_1.jpg',
+      attribution: 'Vishwanatha Badikana',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
     traditions: 'Held overnight at ancestral guttu houses and village daivasthanas with coconut palm leaf skirts (Siri) and hand-held torches.',
     etiquette: 'Deeply sacred religious observance, not a commercial tourist show. Always seek explicit permission from host elders before photographing, and never use flash.',
     source: 'Karnataka Tulu Sahitya Academy',
@@ -1043,6 +1063,7 @@ export const upcomingEventsData = [
   {
     id: 'polali-chendu-festival',
     slug: 'polali-chendu-festival',
+    title: 'Polali Chendu Festival',
     eventStatus: 'seasonal',
     statusLabel: 'Annual Festival',
     season: 'March – April (Mesha Masa)',

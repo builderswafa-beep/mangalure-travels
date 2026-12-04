@@ -1,7 +1,37 @@
 // Centralized Data Source for Tour Packages — MangaloreTravells.com
 // Full coverage of Mangalore, Udupi, Coorg, Chikmagalur, Gokarna, Murudeshwar, Dharmasthala, Kukke, Agumbe, Bekal & beyond.
 import bekalFortImg from '../assets/bekal-fort.jpg'
-import mangaloreLighthouseImg from '../assets/mangalore-lighthouse-bg.jpg'
+import realPanamburImg from '../assets/real_panambur_beach.jpg'
+import realKudroliImg from '../assets/real_kudroli_temple.jpg'
+import realSultanBatteryImg from '../assets/real_sultan_battery.jpg'
+import udupiMalpeImg from '../assets/nearby/udupi-malpe.webp'
+import udupiStMarysImg from '../assets/nearby/udupi-st-marys-island.webp'
+import udupiKaupImg from '../assets/nearby/udupi-kaup-lighthouse.webp'
+import coorgRajasSeatImg from '../assets/nearby/coorg-rajas-seat-alt.webp'
+import coorgAbbeyFallsImg from '../assets/nearby/coorg-abbey-falls.webp'
+import coorgDubareImg from '../assets/nearby/coorg-dubare.jpg'
+import gokarnaOmBeachImg from '../assets/nearby/gokarna-om-beach.jpg'
+import gokarnaKudleImg from '../assets/nearby/gokarna-kudle.jpg'
+import gokarnaMahabaleshwarImg from '../assets/nearby/gokarna-mahabaleshwar.jpg'
+import chikmagalurMullayanagiriImg from '../assets/nearby/chikmagalur-mullayanagiri.jpg'
+import chikmagalurBabaImg from '../assets/nearby/chikmagalur-baba.jpg'
+import chikmagalurHebbeImg from '../assets/nearby/chikmagalur-hebbe.jpg'
+import murudeshwarStatueImg from '../assets/nearby/murudeshwar-statue.webp'
+import murudeshwarTempleImg from '../assets/nearby/murudeshwar-temple.webp'
+import murudeshwarBeachImg from '../assets/nearby/murudeshwar-beach.jpg'
+import dharmasthalaTempleImg from '../assets/real_dharmasthala_temple.jpg'
+import kukkeTempleImg from '../assets/real_kukke_temple.jpg'
+import agumbeSunsetImg from '../assets/nearby/agumbe-sunset.jpg'
+import agumbeBarkanaImg from '../assets/nearby/agumbe-barkana.jpg'
+import agumbeRainforestImg from '../assets/nearby/agumbe-rainforest.jpg'
+import bekalRampartsImg from '../assets/nearby/bekal-ramparts.webp'
+import bekalBeachImg from '../assets/nearby/bekal-beach.webp'
+import karwarDevbaghImg from '../assets/verified/karwar-devbagh.jpg'
+import karwarTagoreBeachImg from '../assets/verified/karwar-tagore-beach.jpg'
+import manjarabadFortImg from '../assets/verified/manjarabad-fort.jpg'
+import maravantheBeachImg from '../assets/nearby/maravanthe-beach.jpg'
+import maravantheCoastImg from '../assets/nearby/maravanthe-coast.jpg'
+import kollurTempleImg from '../assets/nearby/kollur-temple.jpg'
 
 // ── 01. HORIZONTAL CATEGORY NAVIGATION ──────────────────────────
 export const packageCategories = [
@@ -34,11 +64,11 @@ export const packagesData = [
     originalPrice: 1299,
     pricingUnit: '/ person',
     slug: 'mangalore-city-tour',
-    image: mangaloreLighthouseImg,
+    image: realPanamburImg,
     gallery: [
-      mangaloreLighthouseImg,
-      'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80&auto=format&fit=crop',
+      realPanamburImg,
+      realKudroliImg,
+      realSultanBatteryImg,
     ],
     description: 'Discover Mangalore’s scenic beaches, ancient heritage temples, historic landmarks and legendary local seafood in a day.',
     highlights: [
@@ -99,11 +129,11 @@ export const packagesData = [
     originalPrice: 2499,
     pricingUnit: '/ person',
     slug: 'udupi-coastal-escape',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
+    image: udupiMalpeImg,
     gallery: [
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=800&q=80&auto=format&fit=crop'
+      udupiMalpeImg,
+      udupiStMarysImg,
+      udupiKaupImg
     ],
     description: 'Experience pristine golden beaches, sacred temple visits, volcanic columnar rock islands and coastal flavours at Udupi.',
     highlights: [
@@ -174,11 +204,11 @@ export const packagesData = [
     originalPrice: 3499,
     pricingUnit: '/ person',
     slug: 'coorg-getaway',
-    image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&auto=format&fit=crop',
+    image: coorgRajasSeatImg,
     gallery: [
-      'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop'
+      coorgRajasSeatImg,
+      coorgAbbeyFallsImg,
+      coorgDubareImg
     ],
     description: 'A refreshing escape to Coorg with lush coffee plantations, cascading waterfalls, mist-covered peaks and Tibetan monasteries.',
     highlights: [
@@ -254,11 +284,11 @@ export const packagesData = [
     originalPrice: 2199,
     pricingUnit: '/ person',
     slug: 'gokarna-beach-trail',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
+    image: gokarnaOmBeachImg,
     gallery: [
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800&q=80&auto=format&fit=crop'
+      gokarnaOmBeachImg,
+      gokarnaKudleImg,
+      gokarnaMahabaleshwarImg
     ],
     description: 'A relaxed beach getaway to Gokarna’s scenic coastline, cliffside viewpoints, spiritual sanctuaries and hidden coves.',
     highlights: [
@@ -326,11 +356,11 @@ export const packagesData = [
     originalPrice: 3899,
     pricingUnit: '/ person',
     slug: 'chikmagalur-retreat',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop',
+    image: chikmagalurMullayanagiriImg,
     gallery: [
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800&q=80&auto=format&fit=crop'
+      chikmagalurMullayanagiriImg,
+      chikmagalurBabaImg,
+      chikmagalurHebbeImg
     ],
     description: 'Unwind amidst coffee estates, misty hills, dramatic mountain peaks and beautiful viewpoints across Baba Budangiri.',
     highlights: [
@@ -406,11 +436,11 @@ export const packagesData = [
     originalPrice: 2599,
     pricingUnit: '/ person',
     slug: 'murudeshwar-pilgrimage',
-    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80&auto=format&fit=crop',
+    image: murudeshwarStatueImg,
     gallery: [
-      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop'
+      murudeshwarStatueImg,
+      murudeshwarTempleImg,
+      murudeshwarBeachImg
     ],
     description: 'A spiritual journey to the towering 123-ft coastal Shiva statue, 20-storey Raja Gopura and scenic Kanduka Hill.',
     highlights: [
@@ -480,11 +510,11 @@ export const packagesData = [
     originalPrice: 2299,
     pricingUnit: '/ person',
     slug: 'dharmasthala-kukke-spiritual-circuit',
-    image: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=800&q=80&auto=format&fit=crop',
+    image: dharmasthalaTempleImg,
     gallery: [
-      'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80&auto=format&fit=crop'
+      dharmasthalaTempleImg,
+      kukkeTempleImg,
+      dharmasthalaTempleImg
     ],
     description: 'An authentic spiritual pilgrimage to the revered temples of Lord Manjunatha at Dharmasthala and Lord Subramanya at Kukke.',
     highlights: [
@@ -552,11 +582,11 @@ export const packagesData = [
     originalPrice: 2499,
     pricingUnit: '/ person',
     slug: 'agumbe-rainforest-sunset-tour',
-    image: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800&q=80&auto=format&fit=crop',
+    image: agumbeSunsetImg,
     gallery: [
-      'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop'
+      agumbeSunsetImg,
+      agumbeBarkanaImg,
+      agumbeRainforestImg
     ],
     description: 'Cherrapunji of the South — dense tropical canopy, Onake Abbi and Barkana waterfalls, and legendary sunset viewpoints.',
     highlights: [
@@ -626,8 +656,8 @@ export const packagesData = [
     image: bekalFortImg,
     gallery: [
       bekalFortImg,
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop'
+      bekalRampartsImg,
+      bekalBeachImg
     ],
     description: 'Explore Kerala’s largest historic fortress rising out of the sea, with observation towers, water tanks, and beach walkways.',
     highlights: [
@@ -685,10 +715,10 @@ export const packagesData = [
     originalPrice: 3199,
     pricingUnit: '/ person',
     slug: 'karwar-island-beach-escape',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop',
+    image: karwarDevbaghImg,
     gallery: [
-      'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop'
+      karwarDevbaghImg,
+      karwarTagoreBeachImg
     ],
     description: 'Secluded golden beaches praised by Rabindranath Tagore, island boat cruises, Kurumgad marine life, and fresh sea catch.',
     highlights: [
@@ -755,10 +785,9 @@ export const packagesData = [
     originalPrice: 2999,
     pricingUnit: '/ person',
     slug: 'sakleshpur-nature-star-fort-retreat',
-    image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80&auto=format&fit=crop',
+    image: manjarabadFortImg,
     gallery: [
-      'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&auto=format&fit=crop'
+      manjarabadFortImg
     ],
     description: 'Traverse the star-shaped Manjarabad Fort, explore Bisle Ghat biodiversity, and wander scenic stream-side coffee trails.',
     highlights: [
@@ -825,10 +854,11 @@ export const packagesData = [
     originalPrice: 2399,
     pricingUnit: '/ person',
     slug: 'maravanthe-kollur-mookambika-tour',
-    image: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80&auto=format&fit=crop',
+    image: maravantheBeachImg,
     gallery: [
-      'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80&auto=format&fit=crop'
+      maravantheBeachImg,
+      maravantheCoastImg,
+      kollurTempleImg
     ],
     description: 'Travel along India’s most scenic coastal road at Maravanthe and receive divine blessings at Kollur Mookambika Temple.',
     highlights: [

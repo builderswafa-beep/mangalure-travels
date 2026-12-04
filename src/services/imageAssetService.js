@@ -9,6 +9,16 @@ import discoverTempleHeritage from '../assets/discover-temple-heritage.jpg'
 import bekalFortImg from '../assets/bekal-fort.jpg'
 import whyChooseCoastal from '../assets/why-choose-coastal.jpg'
 import clocktowerAerial from '../assets/mangalore-clock-tower-aerial.jpg'
+// Exact-location verified assets
+import realPanamburImg from '../assets/real_panambur_beach.jpg'
+import realKudroliImg from '../assets/real_kudroli_temple.jpg'
+import kaupLighthouseImg from '../assets/nearby/udupi-kaup-lighthouse.webp'
+import kudremukhImg from '../assets/journal/kudremukh_featured.jpg'
+import agumbeBarkanaImg from '../assets/nearby/agumbe-barkana.jpg'
+import coorgRajasSeatImg from '../assets/nearby/coorg-rajas-seat-alt.webp'
+import gokarnaOmBeachImg from '../assets/nearby/gokarna-om-beach.jpg'
+import chickenGheeRoastImg from '../assets/places/chicken_ghee_roast.jpg'
+import chikmagalurMullayanagiriImg from '../assets/nearby/chikmagalur-mullayanagiri.jpg'
 
 const ASSETS_STORAGE_KEY = 'mt_site_visual_assets_v2'
 
@@ -18,73 +28,73 @@ export const curatedPresets = [
     id: 'preset-panambur-sunset',
     name: 'Panambur Beach Golden Sunset',
     category: 'beaches',
-    url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=85',
-    thumbnail: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=75',
-    resolution: '1600x900 (16:9)',
-    description: 'Golden hour waves on Mangalore Arabian Sea coastline'
+    url: realPanamburImg,
+    thumbnail: realPanamburImg,
+    resolution: '1280x960 (4:3)',
+    description: 'Golden hour waves on the Panambur Beach coastline, Mangaluru'
   },
   {
     id: 'preset-kaup-lighthouse',
     name: 'Kaup Lighthouse Rocky Headland',
     category: 'landmarks',
-    url: 'https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1600&q=85',
-    thumbnail: 'https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=400&q=75',
-    resolution: '1600x900 (16:9)',
-    description: 'Iconic 1901 coastal beacon overlooking Arabian sea'
+    url: kaupLighthouseImg,
+    thumbnail: kaupLighthouseImg,
+    resolution: '1600x1067 (3:2)',
+    description: 'Kaup (Kapu) lighthouse on the rocky headland, Udupi district'
   },
   {
     id: 'preset-kudroli-temple',
     name: 'Kudroli Gokarnanatheshwara Temple',
     category: 'heritage',
-    url: 'https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=1600&q=85',
-    thumbnail: 'https://images.unsplash.com/photo-1596178065887-1198b6148b2b?auto=format&fit=crop&w=400&q=75',
-    resolution: '1200x800 (3:2)',
-    description: 'Gilded Rajagopuram illuminated for Dasara festival'
+    url: realKudroliImg,
+    thumbnail: realKudroliImg,
+    resolution: '1280x2275 (portrait)',
+    description: 'Kudroli Gokarnanatheshwara Temple gopuram, Mangaluru'
   },
   {
     id: 'preset-kudremukh-shola',
     name: 'Kudremukh Misty Shola Mountains',
     category: 'nature',
-    url: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=85',
-    thumbnail: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=400&q=75',
+    url: kudremukhImg,
+    thumbnail: kudremukhImg,
     resolution: '1600x900 (16:9)',
-    description: 'Rolling green grasslands of Western Ghats biodiversity ridge'
+    description: 'Shola grassland ridge of Kudremukh, Chikkamagaluru'
   },
   {
     id: 'preset-western-ghats-waterfall',
     name: 'Cascading Rainforest Waterfall',
     category: 'nature',
-    url: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1600&q=85',
-    thumbnail: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=400&q=75',
-    resolution: '1600x900 (16:9)',
-    description: 'Thunderous Western Ghats waterfall plunging into lush green pool'
+    url: agumbeBarkanaImg,
+    thumbnail: agumbeBarkanaImg,
+    resolution: '1600x1200 (4:3)',
+    description: 'Barkana Falls in the Agumbe rainforest, Western Ghats'
   },
   {
     id: 'preset-coorg-coffee-hills',
     name: 'Coorg Mist & Coffee Estates',
     category: 'hills',
-    url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=85',
-    thumbnail: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=75',
-    resolution: '1600x900 (16:9)',
-    description: 'Lush evergreen hills of Madikeri and Western Ghats slopes'
+    url: coorgRajasSeatImg,
+    thumbnail: coorgRajasSeatImg,
+    resolution: '1600x1067 (3:2)',
+    description: 'Raja Seat viewpoint overlooking the Coorg (Kodagu) hills'
   },
   {
     id: 'preset-gokarna-om-beach',
     name: 'Gokarna Coastal Cliffs & Om Beach',
     category: 'beaches',
-    url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=85',
-    thumbnail: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=75',
-    resolution: '1600x900 (16:9)',
-    description: 'Serene cliff-hugging shores and coastal hiking trails'
+    url: gokarnaOmBeachImg,
+    thumbnail: gokarnaOmBeachImg,
+    resolution: '1600x1067 (3:2)',
+    description: 'Om Beach and coastal cliffs at Gokarna, Uttara Kannada'
   },
   {
     id: 'preset-mangalorean-cuisine',
     name: 'Authentic Mangalorean Cuisine Feast',
     category: 'food',
-    url: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=85',
-    thumbnail: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=400&q=75',
+    url: chickenGheeRoastImg,
+    thumbnail: chickenGheeRoastImg,
     resolution: '1200x800 (3:2)',
-    description: 'Traditional coastal thali, ghee roast & seafood culinary spread'
+    description: 'Mangalorean Chicken Ghee Roast with Bydagi chilli and ghee'
   }
 ]
 
@@ -177,8 +187,8 @@ const defaultAssetRegistry = [
     entityId: 'coorg',
     aspectRatio: '3:2 Landscape',
     recommendedRes: '1200x800 px',
-    currentUrl: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
-    defaultUrl: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80',
+    currentUrl: coorgRajasSeatImg,
+    defaultUrl: coorgRajasSeatImg,
     altText: 'Misty hills and coffee plantations of Madikeri Coorg',
     status: 'Certified High Quality',
     usage: 'Destinations Directory & Custom Planner'
@@ -192,8 +202,8 @@ const defaultAssetRegistry = [
     entityId: 'gokarna',
     aspectRatio: '3:2 Landscape',
     recommendedRes: '1200x800 px',
-    currentUrl: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
-    defaultUrl: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80',
+    currentUrl: gokarnaOmBeachImg,
+    defaultUrl: gokarnaOmBeachImg,
     altText: 'Om beach shoreline and dramatic seaside cliffs in Gokarna',
     status: 'Certified High Quality',
     usage: 'Destinations page & Package cards'
@@ -207,8 +217,8 @@ const defaultAssetRegistry = [
     entityId: 'chikmagalur',
     aspectRatio: '3:2 Landscape',
     recommendedRes: '1200x800 px',
-    currentUrl: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80',
-    defaultUrl: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80',
+    currentUrl: chikmagalurMullayanagiriImg,
+    defaultUrl: chikmagalurMullayanagiriImg,
     altText: 'Rolling green peaks and cloudscapes of Mullayanagiri',
     status: 'Certified High Quality',
     usage: 'Destinations page & Trek packages'
@@ -254,8 +264,8 @@ const defaultAssetRegistry = [
     entityId: 'chikmagalur-retreat',
     aspectRatio: '3:2 Landscape',
     recommendedRes: '1200x800 px',
-    currentUrl: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80',
-    defaultUrl: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80',
+    currentUrl: kudremukhImg,
+    defaultUrl: kudremukhImg,
     altText: 'Trekker ascending scenic ridge in Kudremukh National Park',
     status: 'Certified High Quality',
     usage: 'Tour Packages page & Adventure section'
@@ -301,8 +311,8 @@ const defaultAssetRegistry = [
     entityId: 'top-waterfalls-near-mangalore',
     aspectRatio: '3:2 Landscape',
     recommendedRes: '1200x800 px',
-    currentUrl: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1200&q=80',
-    defaultUrl: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1200&q=80',
+    currentUrl: agumbeBarkanaImg,
+    defaultUrl: agumbeBarkanaImg,
     altText: 'Cascading tropical waterfall through Western Ghats forest',
     status: 'Certified High Quality',
     usage: 'Featured Travel Guides carousel & Guide detail'

@@ -16,6 +16,7 @@ import Step3Preferences from './Step3Preferences'
 import TripSummary from './TripSummary'
 import EnquiryConfirmation from './EnquiryConfirmation'
 import { plannerDestinations, durationOptions } from '../data/customPackageData'
+import coastalFortImg from '../assets/intro_coastal_fort_clean.jpg'
 import './CustomizePackageSection.css'
 
 export default function CustomizePackageSection() {
@@ -296,7 +297,7 @@ export default function CustomizePackageSection() {
             {/* Decorative Genuine Coastal Fort Photograph */}
             <div className="customize-intro__photo-wrap" aria-hidden="true">
               <img
-                src="/src/assets/intro_coastal_fort_clean.jpg"
+                src={coastalFortImg}
                 alt="Scenic coastal fort ramparts overlooking Arabian Sea"
                 className="customize-intro__photo"
                 loading="lazy"

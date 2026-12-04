@@ -1,0 +1,1346 @@
+﻿[
+    {
+        "file":  "airport_clean.jpg",
+        "rel":  "src/assets/journal/airport_clean.jpg",
+        "w":  1080,
+        "h":  1080,
+        "kb":  60.9
+    },
+    {
+        "file":  "airport_story.jpg",
+        "rel":  "src/assets/journal/airport_story.jpg",
+        "w":  1080,
+        "h":  1080,
+        "kb":  60.9
+    },
+    {
+        "file":  "clocktower_clean.jpg",
+        "rel":  "src/assets/journal/clocktower_clean.jpg",
+        "w":  1920,
+        "h":  1010,
+        "kb":  358
+    },
+    {
+        "file":  "clocktower_story.jpg",
+        "rel":  "src/assets/journal/clocktower_story.jpg",
+        "w":  1920,
+        "h":  1010,
+        "kb":  358
+    },
+    {
+        "file":  "community_beach.jpg",
+        "rel":  "src/assets/journal/community_beach.jpg",
+        "w":  1280,
+        "h":  724,
+        "kb":  429.6
+    },
+    {
+        "file":  "community_clean.jpg",
+        "rel":  "src/assets/journal/community_clean.jpg",
+        "w":  1280,
+        "h":  724,
+        "kb":  429.6
+    },
+    {
+        "file":  "dasara_clean.jpg",
+        "rel":  "src/assets/journal/dasara_clean.jpg",
+        "w":  800,
+        "h":  553,
+        "kb":  178.1
+    },
+    {
+        "file":  "dasara_pristine.jpg",
+        "rel":  "src/assets/journal/dasara_pristine.jpg",
+        "w":  800,
+        "h":  553,
+        "kb":  178.1
+    },
+    {
+        "file":  "dasara_pure.jpg",
+        "rel":  "src/assets/journal/dasara_pure.jpg",
+        "w":  800,
+        "h":  553,
+        "kb":  178.1
+    },
+    {
+        "file":  "dasara_story.jpg",
+        "rel":  "src/assets/journal/dasara_story.jpg",
+        "w":  800,
+        "h":  553,
+        "kb":  178.1
+    },
+    {
+        "file":  "debug_right.jpg",
+        "rel":  "src/assets/journal/debug_right.jpg",
+        "w":  332,
+        "h":  155,
+        "kb":  14.6
+    },
+    {
+        "file":  "food_clean.jpg",
+        "rel":  "src/assets/journal/food_clean.jpg",
+        "w":  1280,
+        "h":  719,
+        "kb":  134.3
+    },
+    {
+        "file":  "food_story.jpg",
+        "rel":  "src/assets/journal/food_story.jpg",
+        "w":  1280,
+        "h":  719,
+        "kb":  134.3
+    },
+    {
+        "file":  "hero_lighthouse.jpg",
+        "rel":  "src/assets/journal/hero_lighthouse.jpg",
+        "w":  402,
+        "h":  145,
+        "kb":  33.3
+    },
+    {
+        "file":  "hotel_review.jpg",
+        "rel":  "src/assets/journal/hotel_review.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  279.4
+    },
+    {
+        "file":  "kudremukh_clean.jpg",
+        "rel":  "src/assets/journal/kudremukh_clean.jpg",
+        "w":  1200,
+        "h":  800,
+        "kb":  242.1
+    },
+    {
+        "file":  "kudremukh_featured.jpg",
+        "rel":  "src/assets/journal/kudremukh_featured.jpg",
+        "w":  1200,
+        "h":  800,
+        "kb":  242.1
+    },
+    {
+        "file":  "machali_review.jpg",
+        "rel":  "src/assets/journal/machali_review.jpg",
+        "w":  1280,
+        "h":  719,
+        "kb":  134.3
+    },
+    {
+        "file":  "panambur_clean.jpg",
+        "rel":  "src/assets/journal/panambur_clean.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  267.8
+    },
+    {
+        "file":  "panambur_pristine.jpg",
+        "rel":  "src/assets/journal/panambur_pristine.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  267.8
+    },
+    {
+        "file":  "panambur_pure.jpg",
+        "rel":  "src/assets/journal/panambur_pure.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  267.8
+    },
+    {
+        "file":  "panambur_story.jpg",
+        "rel":  "src/assets/journal/panambur_story.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  267.8
+    },
+    {
+        "file":  "topic_beaches.jpg",
+        "rel":  "src/assets/journal/topic_beaches.jpg",
+        "w":  59,
+        "h":  46,
+        "kb":  2.6
+    },
+    {
+        "file":  "topic_dining.jpg",
+        "rel":  "src/assets/journal/topic_dining.jpg",
+        "w":  59,
+        "h":  46,
+        "kb":  2.7
+    },
+    {
+        "file":  "topic_events.jpg",
+        "rel":  "src/assets/journal/topic_events.jpg",
+        "w":  59,
+        "h":  46,
+        "kb":  3
+    },
+    {
+        "file":  "topic_hills.jpg",
+        "rel":  "src/assets/journal/topic_hills.jpg",
+        "w":  59,
+        "h":  46,
+        "kb":  2.4
+    },
+    {
+        "file":  "topic_nearby.jpg",
+        "rel":  "src/assets/journal/topic_nearby.jpg",
+        "w":  61,
+        "h":  46,
+        "kb":  2.7
+    },
+    {
+        "file":  "topic_photography.jpg",
+        "rel":  "src/assets/journal/topic_photography.jpg",
+        "w":  59,
+        "h":  46,
+        "kb":  2.2
+    },
+    {
+        "file":  "topic_pilgrimage.jpg",
+        "rel":  "src/assets/journal/topic_pilgrimage.jpg",
+        "w":  552,
+        "h":  420,
+        "kb":  73.3
+    },
+    {
+        "file":  "topic_transport.jpg",
+        "rel":  "src/assets/journal/topic_transport.jpg",
+        "w":  59,
+        "h":  46,
+        "kb":  2.5
+    },
+    {
+        "file":  "topic_trekking.jpg",
+        "rel":  "src/assets/journal/topic_trekking.jpg",
+        "w":  59,
+        "h":  46,
+        "kb":  2.3
+    },
+    {
+        "file":  "topic_wildlife.jpg",
+        "rel":  "src/assets/journal/topic_wildlife.jpg",
+        "w":  1200,
+        "h":  811,
+        "kb":  238.1
+    },
+    {
+        "file":  "travel-journal-hero-bg.jpg",
+        "rel":  "src/assets/journal/travel-journal-hero-bg.jpg",
+        "w":  1920,
+        "h":  960,
+        "kb":  131.1
+    },
+    {
+        "file":  "travel-journal-hero-clean.jpg",
+        "rel":  "src/assets/journal/travel-journal-hero-clean.jpg",
+        "w":  1920,
+        "h":  420,
+        "kb":  185.6
+    },
+    {
+        "file":  "travel-journal-hero-pristine.jpg",
+        "rel":  "src/assets/journal/travel-journal-hero-pristine.jpg",
+        "w":  1920,
+        "h":  420,
+        "kb":  228.2
+    },
+    {
+        "file":  "waterfall_clean.jpg",
+        "rel":  "src/assets/journal/waterfall_clean.jpg",
+        "w":  1200,
+        "h":  800,
+        "kb":  328.7
+    },
+    {
+        "file":  "agumbe-barkana.jpg",
+        "rel":  "src/assets/nearby/agumbe-barkana.jpg",
+        "w":  1280,
+        "h":  721,
+        "kb":  162
+    },
+    {
+        "file":  "agumbe-kundadri.jpg",
+        "rel":  "src/assets/nearby/agumbe-kundadri.jpg",
+        "w":  1280,
+        "h":  850,
+        "kb":  207.1
+    },
+    {
+        "file":  "agumbe-rainforest.jpg",
+        "rel":  "src/assets/nearby/agumbe-rainforest.jpg",
+        "w":  1280,
+        "h":  721,
+        "kb":  405.8
+    },
+    {
+        "file":  "agumbe-sunset.jpg",
+        "rel":  "src/assets/nearby/agumbe-sunset.jpg",
+        "w":  1280,
+        "h":  721,
+        "kb":  308.5
+    },
+    {
+        "file":  "chikmagalur-baba.jpg",
+        "rel":  "src/assets/nearby/chikmagalur-baba.jpg",
+        "w":  1280,
+        "h":  964,
+        "kb":  375.1
+    },
+    {
+        "file":  "chikmagalur-hebbe.jpg",
+        "rel":  "src/assets/nearby/chikmagalur-hebbe.jpg",
+        "w":  1280,
+        "h":  848,
+        "kb":  486.1
+    },
+    {
+        "file":  "chikmagalur-mullayanagiri.jpg",
+        "rel":  "src/assets/nearby/chikmagalur-mullayanagiri.jpg",
+        "w":  1280,
+        "h":  853,
+        "kb":  403.8
+    },
+    {
+        "file":  "coorg-dubare.jpg",
+        "rel":  "src/assets/nearby/coorg-dubare.jpg",
+        "w":  1280,
+        "h":  853,
+        "kb":  358.3
+    },
+    {
+        "file":  "gokarna-kudle.jpg",
+        "rel":  "src/assets/nearby/gokarna-kudle.jpg",
+        "w":  1152,
+        "h":  864,
+        "kb":  108.4
+    },
+    {
+        "file":  "gokarna-mahabaleshwar.jpg",
+        "rel":  "src/assets/nearby/gokarna-mahabaleshwar.jpg",
+        "w":  1024,
+        "h":  768,
+        "kb":  301
+    },
+    {
+        "file":  "gokarna-om-beach.jpg",
+        "rel":  "src/assets/nearby/gokarna-om-beach.jpg",
+        "w":  1280,
+        "h":  720,
+        "kb":  145.4
+    },
+    {
+        "file":  "karkala-attur.jpg",
+        "rel":  "src/assets/nearby/karkala-attur.jpg",
+        "w":  1280,
+        "h":  587,
+        "kb":  148.6
+    },
+    {
+        "file":  "karkala-bahubali.jpg",
+        "rel":  "src/assets/nearby/karkala-bahubali.jpg",
+        "w":  1280,
+        "h":  956,
+        "kb":  260.3
+    },
+    {
+        "file":  "karkala-chaturmukha.jpg",
+        "rel":  "src/assets/nearby/karkala-chaturmukha.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  312.4
+    },
+    {
+        "file":  "kasaragod-ananthapura.jpg",
+        "rel":  "src/assets/nearby/kasaragod-ananthapura.jpg",
+        "w":  1280,
+        "h":  850,
+        "kb":  362.2
+    },
+    {
+        "file":  "kasaragod-chandragiri.jpg",
+        "rel":  "src/assets/nearby/kasaragod-chandragiri.jpg",
+        "w":  1280,
+        "h":  331,
+        "kb":  54
+    },
+    {
+        "file":  "kasaragod-madhur.jpg",
+        "rel":  "src/assets/nearby/kasaragod-madhur.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  295.9
+    },
+    {
+        "file":  "kasaragod-ranipuram.jpg",
+        "rel":  "src/assets/nearby/kasaragod-ranipuram.jpg",
+        "w":  1280,
+        "h":  590,
+        "kb":  151.3
+    },
+    {
+        "file":  "kollur-forest.jpg",
+        "rel":  "src/assets/nearby/kollur-forest.jpg",
+        "w":  1280,
+        "h":  853,
+        "kb":  367.7
+    },
+    {
+        "file":  "kollur-kodachadri.jpg",
+        "rel":  "src/assets/nearby/kollur-kodachadri.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  205.5
+    },
+    {
+        "file":  "kollur-temple.jpg",
+        "rel":  "src/assets/nearby/kollur-temple.jpg",
+        "w":  1280,
+        "h":  591,
+        "kb":  117.1
+    },
+    {
+        "file":  "kundapura-anegudde.jpg",
+        "rel":  "src/assets/nearby/kundapura-anegudde.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  430.9
+    },
+    {
+        "file":  "kundapura-kodi.jpg",
+        "rel":  "src/assets/nearby/kundapura-kodi.jpg",
+        "w":  1280,
+        "h":  944,
+        "kb":  238.3
+    },
+    {
+        "file":  "kundapura-trasi.jpg",
+        "rel":  "src/assets/nearby/kundapura-trasi.jpg",
+        "w":  1280,
+        "h":  964,
+        "kb":  283.6
+    },
+    {
+        "file":  "maravanthe-beach.jpg",
+        "rel":  "src/assets/nearby/maravanthe-beach.jpg",
+        "w":  1280,
+        "h":  812,
+        "kb":  385.9
+    },
+    {
+        "file":  "maravanthe-coast.jpg",
+        "rel":  "src/assets/nearby/maravanthe-coast.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  150
+    },
+    {
+        "file":  "maravanthe-trasi.jpg",
+        "rel":  "src/assets/nearby/maravanthe-trasi.jpg",
+        "w":  1280,
+        "h":  964,
+        "kb":  614.4
+    },
+    {
+        "file":  "murudeshwar-beach.jpg",
+        "rel":  "src/assets/nearby/murudeshwar-beach.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  152.4
+    },
+    {
+        "file":  "aloysius_museum.jpg",
+        "rel":  "src/assets/places/aloysius_museum.jpg",
+        "w":  1280,
+        "h":  591,
+        "kb":  269.4
+    },
+    {
+        "file":  "chicken_ghee_roast.jpg",
+        "rel":  "src/assets/places/chicken_ghee_roast.jpg",
+        "w":  1280,
+        "h":  719,
+        "kb":  134.3
+    },
+    {
+        "file":  "city_centre_mall.jpg",
+        "rel":  "src/assets/places/city_centre_mall.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  190.3
+    },
+    {
+        "file":  "father_muller_hospital.jpg",
+        "rel":  "src/assets/places/father_muller_hospital.jpg",
+        "w":  1280,
+        "h":  720,
+        "kb":  275.5
+    },
+    {
+        "file":  "forum_fiza_mall.jpg",
+        "rel":  "src/assets/places/forum_fiza_mall.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  428
+    },
+    {
+        "file":  "gadbad_ice_cream.jpg",
+        "rel":  "src/assets/places/gadbad_ice_cream.jpg",
+        "w":  960,
+        "h":  1280,
+        "kb":  78.6
+    },
+    {
+        "file":  "goldfinch_hotel.jpg",
+        "rel":  "src/assets/places/goldfinch_hotel.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  343.7
+    },
+    {
+        "file":  "jamalabad_fort.jpg",
+        "rel":  "src/assets/places/jamalabad_fort.jpg",
+        "w":  1280,
+        "h":  374,
+        "kb":  103.9
+    },
+    {
+        "file":  "kadri_park.jpg",
+        "rel":  "src/assets/places/kadri_park.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  455.2
+    },
+    {
+        "file":  "kmc_hospital.jpg",
+        "rel":  "src/assets/places/kmc_hospital.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  191
+    },
+    {
+        "file":  "ksrtc_bejai_stand.jpg",
+        "rel":  "src/assets/places/ksrtc_bejai_stand.jpg",
+        "w":  1280,
+        "h":  576,
+        "kb":  189.6
+    },
+    {
+        "file":  "mangaluru_junction_station.jpg",
+        "rel":  "src/assets/places/mangaluru_junction_station.jpg",
+        "w":  1280,
+        "h":  589,
+        "kb":  182.2
+    },
+    {
+        "file":  "mulki_coast.jpg",
+        "rel":  "src/assets/places/mulki_coast.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  164.2
+    },
+    {
+        "file":  "nmpt_port.jpg",
+        "rel":  "src/assets/places/nmpt_port.jpg",
+        "w":  1280,
+        "h":  722,
+        "kb":  206.3
+    },
+    {
+        "file":  "ocean_pearl_hotel.jpg",
+        "rel":  "src/assets/places/ocean_pearl_hotel.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  279.4
+    },
+    {
+        "file":  "pathrode_dish.jpg",
+        "rel":  "src/assets/places/pathrode_dish.jpg",
+        "w":  1280,
+        "h":  1707,
+        "kb":  411.9
+    },
+    {
+        "file":  "sasihithlu_beach.jpg",
+        "rel":  "src/assets/places/sasihithlu_beach.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  459.7
+    },
+    {
+        "file":  "someshwara_beach.jpg",
+        "rel":  "src/assets/places/someshwara_beach.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  359.4
+    },
+    {
+        "file":  "someshwara_rudra_shile.jpg",
+        "rel":  "src/assets/places/someshwara_rudra_shile.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  281.3
+    },
+    {
+        "file":  "ullal_beach.jpg",
+        "rel":  "src/assets/places/ullal_beach.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  247.2
+    },
+    {
+        "file":  "wenlock_hospital.jpg",
+        "rel":  "src/assets/places/wenlock_hospital.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  461
+    },
+    {
+        "file":  "zeenath_baksh_masjid.jpg",
+        "rel":  "src/assets/places/zeenath_baksh_masjid.jpg",
+        "w":  1280,
+        "h":  1108,
+        "kb":  665.7
+    },
+    {
+        "file":  "goa-palolem-beach.jpg",
+        "rel":  "src/assets/verified/goa-palolem-beach.jpg",
+        "w":  1920,
+        "h":  1080,
+        "kb":  375.8
+    },
+    {
+        "file":  "goli-baje.jpg",
+        "rel":  "src/assets/verified/goli-baje.jpg",
+        "w":  1920,
+        "h":  1440,
+        "kb":  602
+    },
+    {
+        "file":  "karwar-devbagh.jpg",
+        "rel":  "src/assets/verified/karwar-devbagh.jpg",
+        "w":  1600,
+        "h":  1200,
+        "kb":  238.7
+    },
+    {
+        "file":  "karwar-tagore-beach.jpg",
+        "rel":  "src/assets/verified/karwar-tagore-beach.jpg",
+        "w":  1280,
+        "h":  720,
+        "kb":  306.5
+    },
+    {
+        "file":  "kaup-lighthouse.jpg",
+        "rel":  "src/assets/verified/kaup-lighthouse.jpg",
+        "w":  1920,
+        "h":  1195,
+        "kb":  176.1
+    },
+    {
+        "file":  "kori-gassi.jpg",
+        "rel":  "src/assets/verified/kori-gassi.jpg",
+        "w":  1920,
+        "h":  2560,
+        "kb":  952.3
+    },
+    {
+        "file":  "mangalore-buns.jpg",
+        "rel":  "src/assets/verified/mangalore-buns.jpg",
+        "w":  1920,
+        "h":  1442,
+        "kb":  670.1
+    },
+    {
+        "file":  "manjarabad-fort.jpg",
+        "rel":  "src/assets/verified/manjarabad-fort.jpg",
+        "w":  1600,
+        "h":  1200,
+        "kb":  345.5
+    },
+    {
+        "file":  "mysore-palace.jpg",
+        "rel":  "src/assets/verified/mysore-palace.jpg",
+        "w":  1920,
+        "h":  833,
+        "kb":  492.5
+    },
+    {
+        "file":  "neer-dosa.jpg",
+        "rel":  "src/assets/verified/neer-dosa.jpg",
+        "w":  1832,
+        "h":  4080,
+        "kb":  1688.2
+    },
+    {
+        "file":  "yakshagana-performance.jpg",
+        "rel":  "src/assets/verified/yakshagana-performance.jpg",
+        "w":  1213,
+        "h":  1183,
+        "kb":  411.1
+    },
+    {
+        "file":  "aerial_check.jpg",
+        "rel":  "src/assets/aerial_check.jpg",
+        "w":  500,
+        "h":  500,
+        "kb":  23.5
+    },
+    {
+        "file":  "bekal-fort.jpg",
+        "rel":  "src/assets/bekal-fort.jpg",
+        "w":  1280,
+        "h":  912,
+        "kb":  431.5
+    },
+    {
+        "file":  "coastal-sunset-landscape.jpg",
+        "rel":  "src/assets/coastal-sunset-landscape.jpg",
+        "w":  1600,
+        "h":  1200,
+        "kb":  446.5
+    },
+    {
+        "file":  "crop_h1.png",
+        "rel":  "src/assets/crop_h1.png",
+        "w":  280,
+        "h":  150,
+        "kb":  49.2
+    },
+    {
+        "file":  "crop_left.png",
+        "rel":  "src/assets/crop_left.png",
+        "w":  300,
+        "h":  150,
+        "kb":  22.5
+    },
+    {
+        "file":  "debug_hero_bot.png",
+        "rel":  "src/assets/debug_hero_bot.png",
+        "w":  1024,
+        "h":  250,
+        "kb":  220.9
+    },
+    {
+        "file":  "debug_hero_top.png",
+        "rel":  "src/assets/debug_hero_top.png",
+        "w":  1024,
+        "h":  220,
+        "kb":  264.1
+    },
+    {
+        "file":  "discover-beach-sunset.jpg",
+        "rel":  "src/assets/discover-beach-sunset.jpg",
+        "w":  1920,
+        "h":  960,
+        "kb":  131.1
+    },
+    {
+        "file":  "discover-coastal-lighthouse.jpg",
+        "rel":  "src/assets/discover-coastal-lighthouse.jpg",
+        "w":  1920,
+        "h":  1195,
+        "kb":  176.1
+    },
+    {
+        "file":  "discover-temple-heritage.jpg",
+        "rel":  "src/assets/discover-temple-heritage.jpg",
+        "w":  1280,
+        "h":  2275,
+        "kb":  811.2
+    },
+    {
+        "file":  "discover_kudroli.jpg",
+        "rel":  "src/assets/discover_kudroli.jpg",
+        "w":  1280,
+        "h":  2275,
+        "kb":  811.2
+    },
+    {
+        "file":  "discover_panambur.jpg",
+        "rel":  "src/assets/discover_panambur.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  267.8
+    },
+    {
+        "file":  "discover_photos_slice.jpg",
+        "rel":  "src/assets/discover_photos_slice.jpg",
+        "w":  600,
+        "h":  160,
+        "kb":  21.8
+    },
+    {
+        "file":  "discover_pilikula.jpg",
+        "rel":  "src/assets/discover_pilikula.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  466.6
+    },
+    {
+        "file":  "discover_section_ref.jpg",
+        "rel":  "src/assets/discover_section_ref.jpg",
+        "w":  682,
+        "h":  130,
+        "kb":  23.6
+    },
+    {
+        "file":  "discover_sultan_battery.jpg",
+        "rel":  "src/assets/discover_sultan_battery.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  272.7
+    },
+    {
+        "file":  "dish_goli_baje.jpg",
+        "rel":  "src/assets/dish_goli_baje.jpg",
+        "w":  1920,
+        "h":  1440,
+        "kb":  602
+    },
+    {
+        "file":  "dish_kori_gassi.jpg",
+        "rel":  "src/assets/dish_kori_gassi.jpg",
+        "w":  1920,
+        "h":  2560,
+        "kb":  952.3
+    },
+    {
+        "file":  "dish_mangalore_buns.jpg",
+        "rel":  "src/assets/dish_mangalore_buns.jpg",
+        "w":  1920,
+        "h":  1442,
+        "kb":  670.1
+    },
+    {
+        "file":  "dish_neer_dosa.jpg",
+        "rel":  "src/assets/dish_neer_dosa.jpg",
+        "w":  1832,
+        "h":  4080,
+        "kb":  1688.2
+    },
+    {
+        "file":  "event_dasara.jpg",
+        "rel":  "src/assets/event_dasara.jpg",
+        "w":  800,
+        "h":  553,
+        "kb":  178.1
+    },
+    {
+        "file":  "food_section_ref.jpg",
+        "rel":  "src/assets/food_section_ref.jpg",
+        "w":  682,
+        "h":  135,
+        "kb":  21.9
+    },
+    {
+        "file":  "guide-beach-shore.jpg",
+        "rel":  "src/assets/guide-beach-shore.jpg",
+        "w":  460,
+        "h":  325,
+        "kb":  80.4
+    },
+    {
+        "file":  "guide-coastal-beach.jpg",
+        "rel":  "src/assets/guide-coastal-beach.jpg",
+        "w":  460,
+        "h":  325,
+        "kb":  80.4
+    },
+    {
+        "file":  "guide-lighthouse-polaroid.png",
+        "rel":  "src/assets/guide-lighthouse-polaroid.png",
+        "w":  236,
+        "h":  186,
+        "kb":  74.9
+    },
+    {
+        "file":  "guide-lighthouse-straight.jpg",
+        "rel":  "src/assets/guide-lighthouse-straight.jpg",
+        "w":  182,
+        "h":  142,
+        "kb":  15.3
+    },
+    {
+        "file":  "guide-lighthouse.jpg",
+        "rel":  "src/assets/guide-lighthouse.jpg",
+        "w":  184,
+        "h":  144,
+        "kb":  15.4
+    },
+    {
+        "file":  "guide-travel-journal-beach-hd.jpg",
+        "rel":  "src/assets/guide-travel-journal-beach-hd.jpg",
+        "w":  1600,
+        "h":  920,
+        "kb":  349.5
+    },
+    {
+        "file":  "guide-travel-journal-beach.jpg",
+        "rel":  "src/assets/guide-travel-journal-beach.jpg",
+        "w":  614,
+        "h":  341,
+        "kb":  92
+    },
+    {
+        "file":  "help_section_ref.jpg",
+        "rel":  "src/assets/help_section_ref.jpg",
+        "w":  682,
+        "h":  135,
+        "kb":  18.8
+    },
+    {
+        "file":  "hero.png",
+        "rel":  "src/assets/hero.png",
+        "w":  343,
+        "h":  361,
+        "kb":  12.8
+    },
+    {
+        "file":  "hero_clock_tower_ref.jpg",
+        "rel":  "src/assets/hero_clock_tower_ref.jpg",
+        "w":  452,
+        "h":  220,
+        "kb":  68.8
+    },
+    {
+        "file":  "hero_debug.png",
+        "rel":  "src/assets/hero_debug.png",
+        "w":  650,
+        "h":  450,
+        "kb":  230.9
+    },
+    {
+        "file":  "im1_hero_left.jpg",
+        "rel":  "src/assets/im1_hero_left.jpg",
+        "w":  250,
+        "h":  222,
+        "kb":  15.6
+    },
+    {
+        "file":  "im1_hero_mid.jpg",
+        "rel":  "src/assets/im1_hero_mid.jpg",
+        "w":  150,
+        "h":  222,
+        "kb":  10.7
+    },
+    {
+        "file":  "im1_hero_right.jpg",
+        "rel":  "src/assets/im1_hero_right.jpg",
+        "w":  282,
+        "h":  222,
+        "kb":  20.8
+    },
+    {
+        "file":  "interest_activities.jpg",
+        "rel":  "src/assets/interest_activities.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  459.7
+    },
+    {
+        "file":  "interest_culture.jpg",
+        "rel":  "src/assets/interest_culture.jpg",
+        "w":  1280,
+        "h":  852,
+        "kb":  330.7
+    },
+    {
+        "file":  "interest_hidden_gems.jpg",
+        "rel":  "src/assets/interest_hidden_gems.jpg",
+        "w":  1280,
+        "h":  721,
+        "kb":  308.5
+    },
+    {
+        "file":  "interest_nature.jpg",
+        "rel":  "src/assets/interest_nature.jpg",
+        "w":  800,
+        "h":  451,
+        "kb":  184.2
+    },
+    {
+        "file":  "interest_photography.jpg",
+        "rel":  "src/assets/interest_photography.jpg",
+        "w":  1600,
+        "h":  1200,
+        "kb":  446.5
+    },
+    {
+        "file":  "interest_section_ref.jpg",
+        "rel":  "src/assets/interest_section_ref.jpg",
+        "w":  682,
+        "h":  105,
+        "kb":  18.5
+    },
+    {
+        "file":  "interest_shopping.jpg",
+        "rel":  "src/assets/interest_shopping.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  190.3
+    },
+    {
+        "file":  "intro_coastal_fort_clean.jpg",
+        "rel":  "src/assets/intro_coastal_fort_clean.jpg",
+        "w":  1280,
+        "h":  912,
+        "kb":  431.5
+    },
+    {
+        "file":  "journal_ref_community_reviews.jpg",
+        "rel":  "src/assets/journal_ref_community_reviews.jpg",
+        "w":  682,
+        "h":  140,
+        "kb":  19.8
+    },
+    {
+        "file":  "journal_ref_cta_footer.jpg",
+        "rel":  "src/assets/journal_ref_cta_footer.jpg",
+        "w":  682,
+        "h":  194,
+        "kb":  33.4
+    },
+    {
+        "file":  "journal_ref_editorial_grid.jpg",
+        "rel":  "src/assets/journal_ref_editorial_grid.jpg",
+        "w":  682,
+        "h":  175,
+        "kb":  31.6
+    },
+    {
+        "file":  "journal_ref_hero.jpg",
+        "rel":  "src/assets/journal_ref_hero.jpg",
+        "w":  682,
+        "h":  185,
+        "kb":  33.7
+    },
+    {
+        "file":  "journal_ref_strip_cats.jpg",
+        "rel":  "src/assets/journal_ref_strip_cats.jpg",
+        "w":  682,
+        "h":  105,
+        "kb":  12.8
+    },
+    {
+        "file":  "journal_ref_topics.jpg",
+        "rel":  "src/assets/journal_ref_topics.jpg",
+        "w":  682,
+        "h":  90,
+        "kb":  14.6
+    },
+    {
+        "file":  "journal_ref_trending_latest.jpg",
+        "rel":  "src/assets/journal_ref_trending_latest.jpg",
+        "w":  682,
+        "h":  135,
+        "kb":  24.3
+    },
+    {
+        "file":  "mangalore-clock-tower-aerial.jpg",
+        "rel":  "src/assets/mangalore-clock-tower-aerial.jpg",
+        "w":  1920,
+        "h":  1010,
+        "kb":  358
+    },
+    {
+        "file":  "mangalore-clock-tower-hero-clean.jpg",
+        "rel":  "src/assets/mangalore-clock-tower-hero-clean.jpg",
+        "w":  402,
+        "h":  215,
+        "kb":  61.7
+    },
+    {
+        "file":  "mangalore-lighthouse-bg.jpg",
+        "rel":  "src/assets/mangalore-lighthouse-bg.jpg",
+        "w":  1920,
+        "h":  1195,
+        "kb":  176.1
+    },
+    {
+        "file":  "mangalore_food_hero.jpg",
+        "rel":  "src/assets/mangalore_food_hero.jpg",
+        "w":  1280,
+        "h":  719,
+        "kb":  134.3
+    },
+    {
+        "file":  "nearby_dest_beach.jpg",
+        "rel":  "src/assets/nearby_dest_beach.jpg",
+        "w":  1280,
+        "h":  724,
+        "kb":  429.6
+    },
+    {
+        "file":  "real_bappanadu_temple.jpg",
+        "rel":  "src/assets/real_bappanadu_temple.jpg",
+        "w":  867,
+        "h":  1156,
+        "kb":  133
+    },
+    {
+        "file":  "real_bekal_fort.jpg",
+        "rel":  "src/assets/real_bekal_fort.jpg",
+        "w":  1280,
+        "h":  912,
+        "kb":  431.5
+    },
+    {
+        "file":  "real_coorg_hills.jpg",
+        "rel":  "src/assets/real_coorg_hills.jpg",
+        "w":  800,
+        "h":  451,
+        "kb":  184.2
+    },
+    {
+        "file":  "real_dasara_kudroli.jpg",
+        "rel":  "src/assets/real_dasara_kudroli.jpg",
+        "w":  800,
+        "h":  553,
+        "kb":  178.1
+    },
+    {
+        "file":  "real_dharmasthala_temple.jpg",
+        "rel":  "src/assets/real_dharmasthala_temple.jpg",
+        "w":  1280,
+        "h":  964,
+        "kb":  319.9
+    },
+    {
+        "file":  "real_kadri_temple.jpg",
+        "rel":  "src/assets/real_kadri_temple.jpg",
+        "w":  1280,
+        "h":  720,
+        "kb":  250.8
+    },
+    {
+        "file":  "real_kambala.jpg",
+        "rel":  "src/assets/real_kambala.jpg",
+        "w":  1280,
+        "h":  852,
+        "kb":  330.7
+    },
+    {
+        "file":  "real_kateel_temple.jpg",
+        "rel":  "src/assets/real_kateel_temple.jpg",
+        "w":  1280,
+        "h":  1707,
+        "kb":  652.2
+    },
+    {
+        "file":  "real_kudroli_temple.jpg",
+        "rel":  "src/assets/real_kudroli_temple.jpg",
+        "w":  1280,
+        "h":  2275,
+        "kb":  811.2
+    },
+    {
+        "file":  "real_kukke_temple.jpg",
+        "rel":  "src/assets/real_kukke_temple.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  208.9
+    },
+    {
+        "file":  "real_mangaladevi_temple.jpg",
+        "rel":  "src/assets/real_mangaladevi_temple.jpg",
+        "w":  1280,
+        "h":  853,
+        "kb":  293.4
+    },
+    {
+        "file":  "real_mangalore_airport.jpg",
+        "rel":  "src/assets/real_mangalore_airport.jpg",
+        "w":  1080,
+        "h":  1080,
+        "kb":  60.9
+    },
+    {
+        "file":  "real_mangalore_central_station.jpg",
+        "rel":  "src/assets/real_mangalore_central_station.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  393.7
+    },
+    {
+        "file":  "real_milagres_church.jpg",
+        "rel":  "src/assets/real_milagres_church.jpg",
+        "w":  1280,
+        "h":  853,
+        "kb":  229.3
+    },
+    {
+        "file":  "real_murudeshwar.jpg",
+        "rel":  "src/assets/real_murudeshwar.jpg",
+        "w":  1280,
+        "h":  884,
+        "kb":  393.5
+    },
+    {
+        "file":  "real_panambur_beach.jpg",
+        "rel":  "src/assets/real_panambur_beach.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  267.8
+    },
+    {
+        "file":  "real_pilikula_botanical.jpg",
+        "rel":  "src/assets/real_pilikula_botanical.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  765.1
+    },
+    {
+        "file":  "real_pilikula_park.jpg",
+        "rel":  "src/assets/real_pilikula_park.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  466.6
+    },
+    {
+        "file":  "real_pilikula_science.jpg",
+        "rel":  "src/assets/real_pilikula_science.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  233.1
+    },
+    {
+        "file":  "real_polali_temple.jpg",
+        "rel":  "src/assets/real_polali_temple.jpg",
+        "w":  1280,
+        "h":  577,
+        "kb":  156.6
+    },
+    {
+        "file":  "real_puttur_mahalingeshwara.jpg",
+        "rel":  "src/assets/real_puttur_mahalingeshwara.jpg",
+        "w":  654,
+        "h":  1280,
+        "kb":  121.6
+    },
+    {
+        "file":  "real_rosario_cathedral.jpg",
+        "rel":  "src/assets/real_rosario_cathedral.jpg",
+        "w":  1280,
+        "h":  781,
+        "kb":  285.2
+    },
+    {
+        "file":  "real_st_aloysius_chapel.jpg",
+        "rel":  "src/assets/real_st_aloysius_chapel.jpg",
+        "w":  1280,
+        "h":  853,
+        "kb":  236.2
+    },
+    {
+        "file":  "real_sultan_battery.jpg",
+        "rel":  "src/assets/real_sultan_battery.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  272.7
+    },
+    {
+        "file":  "real_tannirbhavi_beach.jpg",
+        "rel":  "src/assets/real_tannirbhavi_beach.jpg",
+        "w":  1280,
+        "h":  724,
+        "kb":  429.6
+    },
+    {
+        "file":  "real_thousand_pillar_basadi.jpg",
+        "rel":  "src/assets/real_thousand_pillar_basadi.jpg",
+        "w":  1280,
+        "h":  2257,
+        "kb":  520.9
+    },
+    {
+        "file":  "real_udupi_malpe.jpg",
+        "rel":  "src/assets/real_udupi_malpe.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  386.8
+    },
+    {
+        "file":  "service-adventure-nature.jpg",
+        "rel":  "src/assets/service-adventure-nature.jpg",
+        "w":  1200,
+        "h":  800,
+        "kb":  328.7
+    },
+    {
+        "file":  "service-cab-transport.jpg",
+        "rel":  "src/assets/service-cab-transport.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  393.7
+    },
+    {
+        "file":  "service-customized-packages.jpg",
+        "rel":  "src/assets/service-customized-packages.jpg",
+        "w":  1600,
+        "h":  1200,
+        "kb":  446.5
+    },
+    {
+        "file":  "service-family-group.jpg",
+        "rel":  "src/assets/service-family-group.jpg",
+        "w":  1280,
+        "h":  724,
+        "kb":  429.6
+    },
+    {
+        "file":  "service-hotel-resort.jpg",
+        "rel":  "src/assets/service-hotel-resort.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  279.4
+    },
+    {
+        "file":  "service-local-sightseeing.jpg",
+        "rel":  "src/assets/service-local-sightseeing.jpg",
+        "w":  1280,
+        "h":  960,
+        "kb":  272.7
+    },
+    {
+        "file":  "service-pilgrimage.jpg",
+        "rel":  "src/assets/service-pilgrimage.jpg",
+        "w":  1280,
+        "h":  2275,
+        "kb":  811.2
+    },
+    {
+        "file":  "service-weekend-getaways.jpg",
+        "rel":  "src/assets/service-weekend-getaways.jpg",
+        "w":  1280,
+        "h":  721,
+        "kb":  162
+    },
+    {
+        "file":  "services-cinematic-coastal-bg.jpg",
+        "rel":  "src/assets/services-cinematic-coastal-bg.jpg",
+        "w":  1920,
+        "h":  900,
+        "kb":  516.3
+    },
+    {
+        "file":  "taste_mangalore_ref.jpg",
+        "rel":  "src/assets/taste_mangalore_ref.jpg",
+        "w":  650,
+        "h":  124,
+        "kb":  20.7
+    },
+    {
+        "file":  "util_section_ref.jpg",
+        "rel":  "src/assets/util_section_ref.jpg",
+        "w":  682,
+        "h":  100,
+        "kb":  17.5
+    },
+    {
+        "file":  "why-choose-coastal.jpg",
+        "rel":  "src/assets/why-choose-coastal.jpg",
+        "w":  1280,
+        "h":  724,
+        "kb":  429.6
+    }
+]

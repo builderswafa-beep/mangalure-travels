@@ -1940,7 +1940,7 @@ body:has(.pkg-mobile-booking-bar) .sticky-floating-actions {
   position: relative;
   border-radius: 22px;
   overflow: hidden;
-  background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600&q=80&auto=format&fit=crop');
+  background-image: url('../assets/coastal-sunset-landscape.jpg');
   background-size: cover;
   background-position: center;
   padding: clamp(48px, 6vw, 68px) 24px;

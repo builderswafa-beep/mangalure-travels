@@ -1,6 +1,29 @@
 // Centralized Data Architecture for Mangalore Tourism Portal & Homepage Section
 // Supporting 20 Categories, Detailed Attractions, FAQs, Travel Info & SEO Metadata
 
+import realPanamburImg from '../assets/real_panambur_beach.jpg'
+import realTannirbhaviImg from '../assets/real_tannirbhavi_beach.jpg'
+import realSultanBatteryImg from '../assets/real_sultan_battery.jpg'
+import realKudroliImg from '../assets/real_kudroli_temple.jpg'
+import realMangaladeviImg from '../assets/real_mangaladevi_temple.jpg'
+import realStAloysiusImg from '../assets/real_st_aloysius_chapel.jpg'
+import realDasaraImg from '../assets/real_dasara_kudroli.jpg'
+import realKambalaImg from '../assets/real_kambala.jpg'
+import realPilikulaBotanicalImg from '../assets/real_pilikula_botanical.jpg'
+import realPilikulaScienceImg from '../assets/real_pilikula_science.jpg'
+import realCentralStationImg from '../assets/real_mangalore_central_station.jpg'
+import coastalSunsetImg from '../assets/coastal-sunset-landscape.jpg'
+import dishNeerDosaImg from '../assets/dish_neer_dosa.jpg'
+import dishMangaloreBunsImg from '../assets/dish_mangalore_buns.jpg'
+import zeenathBakshImg from '../assets/places/zeenath_baksh_masjid.jpg'
+import cityCentreMallImg from '../assets/places/city_centre_mall.jpg'
+import kadriParkImg from '../assets/places/kadri_park.jpg'
+import oceanPearlHotelImg from '../assets/places/ocean_pearl_hotel.jpg'
+import sasihithluBeachImg from '../assets/places/sasihithlu_beach.jpg'
+import someshwaraRudraShileImg from '../assets/places/someshwara_rudra_shile.jpg'
+import stMarysIslandImg from '../assets/nearby/udupi-st-marys-island.webp'
+import yakshaganaImg from '../assets/verified/yakshagana-performance.jpg'
+
 export const tourismCategories = [
   {
     id: 'beaches',
@@ -9,7 +32,7 @@ export const tourismCategories = [
     description: 'Tannirbhavi, Panambur, Ullal & more.',
     fullDescription: 'Discover Mangalore’s golden sun-drenched coastline, where pristine Arabian Sea shores meet tranquil river estuaries, ancient sea-cliffs, and premier water sports hubs.',
     icon: 'Waves',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
+    image: realPanamburImg,
     imageAlt: 'Pristine golden beach shoreline with turquoise waves and coconut palms in coastal Karnataka',
     displayOrder: 1,
     isFeaturedInitially: true,
@@ -25,7 +48,7 @@ export const tourismCategories = [
     description: 'Kudroli, Mangaladevi, Kadri & more.',
     fullDescription: 'Experience centuries-old spiritual sanctuaries, exquisite Dravidian and Malabar temple architecture, historic bronze iconography, and vibrant sacred temple rituals.',
     icon: 'Landmark',
-    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80&auto=format&fit=crop',
+    image: realKudroliImg,
     imageAlt: 'Golden illuminated gopuram and towers of Kudroli Gokarnanatheshwara Temple',
     displayOrder: 2,
     isFeaturedInitially: true,
@@ -41,7 +64,7 @@ export const tourismCategories = [
     description: 'Neer dosa, Mangalore buns, seafood & more.',
     fullDescription: 'Embark on a world-renowned gastronomic journey: delicate neer dosas, spicy Kundapur chicken ghee roast, freshly landed Arabian fish curries, and iconic Pabba’s ice creams.',
     icon: 'Utensils',
-    image: 'https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=800&q=80&auto=format&fit=crop',
+    image: dishNeerDosaImg,
     imageAlt: 'Authentic South Indian coastal breakfast with fresh dosas, chutneys, and curry',
     displayOrder: 3,
     isFeaturedInitially: true,
@@ -57,7 +80,7 @@ export const tourismCategories = [
     description: 'Yakshagana, Pili Vesha, Tulu heritage & more.',
     fullDescription: 'Immerse yourself in Tulunadu’s living folklore: thunderous Yakshagana dance-dramas, the fierce acrobatic rhythms of Pili Vesha tiger dance, and traditional village crafts.',
     icon: 'Drama',
-    image: 'https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=800&q=80&auto=format&fit=crop',
+    image: realKambalaImg,
     imageAlt: 'Vibrant cultural heritage and traditional festival celebrations in coastal Karnataka',
     displayOrder: 4,
     isFeaturedInitially: true,
@@ -73,8 +96,8 @@ export const tourismCategories = [
     description: 'Pilikula, waterfalls, parks & more.',
     fullDescription: 'Explore lush biodiversity nestled between coastal estuaries and the Western Ghats: wildlife sanctuaries, botanical gardens, tranquil river valleys, and cascading jungle waterfalls.',
     icon: 'Leaf',
-    image: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800&q=80&auto=format&fit=crop',
-    imageAlt: 'Lush tropical waterfall cascading through green Western Ghats rainforest',
+    image: realPilikulaBotanicalImg,
+    imageAlt: 'Lush tropical greenery and water features at Pilikula Biological Park, Mangaluru',
     displayOrder: 5,
     isFeaturedInitially: true,
     sidebarFeatured: false,
@@ -89,7 +112,7 @@ export const tourismCategories = [
     description: 'Sultan Battery, old port, landmarks & more.',
     fullDescription: 'Trace millennia of coastal maritime history: Tipu Sultan’s 18th-century watchtower, ancient tile factories, historic British port jetties, and evocative Portuguese fortresses.',
     icon: 'Shield',
-    image: '/src/assets/intro_coastal_fort_clean.jpg',
+    image: realSultanBatteryImg,
     imageAlt: 'Historic coastal stone fortress ramparts and watchtower overlooking the sea',
     displayOrder: 6,
     isFeaturedInitially: true,
@@ -105,7 +128,7 @@ export const tourismCategories = [
     description: 'St. Aloysius Chapel, Milagres, Rosario.',
     fullDescription: 'Admire extraordinary ecclesiastical art including Italian master Antonio Moscheni’s Sistine-like frescoes at St. Aloysius, Portuguese-era cathedral domes, and centuries-old Catholic parishes.',
     icon: 'Church',
-    image: 'https://images.unsplash.com/photo-1543783207-ec64e4d95325?w=800&q=80&auto=format&fit=crop',
+    image: realStAloysiusImg,
     imageAlt: 'Historic cathedral interior with vaulted ceilings and stained glass',
     displayOrder: 7,
     isFeaturedInitially: false,
@@ -121,7 +144,7 @@ export const tourismCategories = [
     description: 'Zeenath Baksh, Ullal Dargah & shrines.',
     fullDescription: 'Discover the rich coastal Islamic heritage dating back over 1,300 years, characterized by unique indigenous wooden Malabar-style timber craftsmanship and revered pilgrimage shrines.',
     icon: 'Moon',
-    image: 'https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=800&q=80&auto=format&fit=crop',
+    image: zeenathBakshImg,
     imageAlt: 'Traditional coastal mosque with serene minarets and courtyard',
     displayOrder: 8,
     isFeaturedInitially: false,
@@ -137,7 +160,7 @@ export const tourismCategories = [
     description: 'Mangalore Dasara, Karavali Utsav & Fairs.',
     fullDescription: 'Witness Mangalore at its most dazzling: the illuminated 10-day spectacle of Kudroli Mangalore Dasara, coastal cultural pageantry of Karavali Utsav, and international kite festivals.',
     icon: 'Sparkles',
-    image: 'https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800&q=80&auto=format&fit=crop',
+    image: realDasaraImg,
     imageAlt: 'Vibrant festival lights and celebrations in coastal Karnataka',
     displayOrder: 9,
     isFeaturedInitially: false,
@@ -153,7 +176,7 @@ export const tourismCategories = [
     description: 'Surfing, kayaking, jet ski & speedboats.',
     fullDescription: 'Ride world-class reef and beach breaks at Sasihithlu, paddle through calm mangrove backwaters in Mulki, or enjoy thrilling jet ski and banana boat rides on Panambur Beach.',
     icon: 'Compass',
-    image: 'https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=800&q=80&auto=format&fit=crop',
+    image: sasihithluBeachImg,
     imageAlt: 'Surfer catching a wave along coastal Karnataka surf break',
     displayOrder: 10,
     isFeaturedInitially: false,
@@ -169,8 +192,8 @@ export const tourismCategories = [
     description: 'Netravati & Gurupura river journeys.',
     fullDescription: 'Sail through the serene estuarine lifelines of Mangalore where the twin Netravati and Gurupura rivers meet the Arabian Sea, flanked by coconut groves and peaceful fishing villages.',
     icon: 'Sailboat',
-    image: 'https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=800&q=80&auto=format&fit=crop',
-    imageAlt: 'Tranquil river backwaters lined with coconut palms and fishing boats',
+    image: realTannirbhaviImg,
+    imageAlt: 'Gurupura river estuary and Tannirbhavi shoreline near Mangaluru',
     displayOrder: 11,
     isFeaturedInitially: false,
     sidebarFeatured: true,
@@ -185,8 +208,8 @@ export const tourismCategories = [
     description: 'Cashew outlets, silk, spices & markets.',
     fullDescription: 'Take home authentic flavours of the coast: freshly roasted export-grade cashews, aromatic coastal spices, traditional Mangalore red tiles, and handcrafted silk saris.',
     icon: 'ShoppingBag',
-    image: 'https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&q=80&auto=format&fit=crop',
-    imageAlt: 'Colourful spice market with fresh local produce and cashews',
+    image: cityCentreMallImg,
+    imageAlt: 'Shopping mall and retail centre in Mangaluru city',
     displayOrder: 12,
     isFeaturedInitially: false,
     sidebarFeatured: true,
@@ -201,8 +224,8 @@ export const tourismCategories = [
     description: 'Coastal ayurvedic retreats & spas.',
     fullDescription: 'Rejuvenate mind and body with authentic coastal Ayurvedic therapies, classical herbal oil massage (Abhyanga), coastal yoga retreats, and naturopathy healing.',
     icon: 'HeartPulse',
-    image: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80&auto=format&fit=crop',
-    imageAlt: 'Traditional herbal Ayurvedic treatment and holistic wellness setting',
+    image: realPilikulaBotanicalImg,
+    imageAlt: 'Herbal and botanical garden setting at Pilikula, Mangaluru',
     displayOrder: 13,
     isFeaturedInitially: false,
     sidebarFeatured: true,
@@ -217,7 +240,7 @@ export const tourismCategories = [
     description: 'Udupi, St. Mary’s, Moodabidri, Bekal.',
     fullDescription: 'Mangalore is your gateway to coastal Karnataka’s greatest treasures: the basalt columns of St. Mary’s Island, Jain monoliths of Karkala, and the stone fortress of Bekal.',
     icon: 'MapPin',
-    image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&auto=format&fit=crop',
+    image: stMarysIslandImg,
     imageAlt: 'St. Mary’s Island volcanic basalt rocks and turquoise sea',
     displayOrder: 14,
     isFeaturedInitially: false,
@@ -233,7 +256,7 @@ export const tourismCategories = [
     description: 'Pilikula Regional Science Centre & Museum.',
     fullDescription: 'Explore regional archaeology, maritime artifacts, coins from Vijayanagara and British eras, and modern 3D full-dome astronomical shows at the Swami Vivekananda Planetarium.',
     icon: 'Atom',
-    image: 'https://images.unsplash.com/photo-1566127444979-b3d2b654e3d7?w=800&q=80&auto=format&fit=crop',
+    image: realPilikulaScienceImg,
     imageAlt: 'Museum gallery with historical artifacts and scientific exhibits',
     displayOrder: 15,
     isFeaturedInitially: false,
@@ -249,7 +272,7 @@ export const tourismCategories = [
     description: 'Kadri Park, Pilikula lake & fun zones.',
     fullDescription: 'Spend delightful family afternoons at musical fountain parks, scenic boating lakes, shaded seaside promenades, and child-friendly amusement zones.',
     icon: 'Smile',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
+    image: kadriParkImg,
     imageAlt: 'Family enjoying peaceful park promenade and lake views',
     displayOrder: 16,
     isFeaturedInitially: false,
@@ -265,8 +288,8 @@ export const tourismCategories = [
     description: 'Artisan village, pottery & brass crafts.',
     fullDescription: 'Witness Master artisans preserving indigenous crafts: traditional bell metal casting, hand-thrown pottery, cane weaving, and wood carvings inside traditional Guthu houses.',
     icon: 'Palette',
-    image: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&q=80&auto=format&fit=crop',
-    imageAlt: 'Artisan handcrafting traditional pottery and decorative ceramics',
+    image: realPilikulaBotanicalImg,
+    imageAlt: 'Heritage crafts and greenery at the Pilikula artisan village, Mangaluru',
     displayOrder: 17,
     isFeaturedInitially: false,
     sidebarFeatured: false,
@@ -281,7 +304,7 @@ export const tourismCategories = [
     description: 'Bengre rivermouth, Kaup & cliff sunsets.',
     fullDescription: 'Capture awe-inspiring coastal landscapes: dramatic rock formations crashing with sea spray, glowing orange horizon sunsets, and lighthouse panoramic viewpoints.',
     icon: 'Camera',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop',
+    image: coastalSunsetImg,
     imageAlt: 'Dramatic coastal cliffs and ocean viewpoint at golden hour',
     displayOrder: 18,
     isFeaturedInitially: false,
@@ -297,7 +320,7 @@ export const tourismCategories = [
     description: 'Beachfront resorts, heritage hotels & stays.',
     fullDescription: 'Handpicked accommodation options across Mangalore and surrounding coasts: boutique beachfront cottages, heritage townhotels, and plantation homestays.',
     icon: 'BedDouble',
-    image: 'https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800&q=80&auto=format&fit=crop',
+    image: oceanPearlHotelImg,
     imageAlt: 'Comfortable coastal resort room with natural light and view',
     displayOrder: 19,
     isFeaturedInitially: false,
@@ -313,8 +336,8 @@ export const tourismCategories = [
     description: 'Transit guide, climate, permits & tips.',
     fullDescription: 'Everything you need to navigate Mangalore smoothly: local bus routes, airport taxi pre-paid services, weather advisories, seasonal clothing tips, and emergency contacts.',
     icon: 'FileText',
-    image: 'https://images.unsplash.com/photo-1524850011238-e3d235c7d4c9?w=800&q=80&auto=format&fit=crop',
-    imageAlt: 'Travel route map, tourist guide notes, and transportation passes',
+    image: realCentralStationImg,
+    imageAlt: 'Mangaluru Central railway station, a key travel gateway',
     displayOrder: 20,
     isFeaturedInitially: false,
     sidebarFeatured: false,
@@ -333,10 +356,10 @@ export const mangaloreAttractions = [
     category: 'beaches',
     slug: 'panambur-beach',
     tagline: 'The Epicentre of Coastal Water Sports, Kite Festivals & Ocean Sunsets',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80&auto=format&fit=crop',
+    image: realPanamburImg,
     gallery: [
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=900&q=80&auto=format&fit=crop'
+      realPanamburImg,
+      sasihithluBeachImg
     ],
     overview: 'Panambur Beach is Mangalore’s premier recreational beach, globally recognized for its spotless shoreline, certified professional lifeguards, and vibrant beach festivals. Located right next to the New Mangalore Port breakwaters, the beach offers wide golden sands and gentle waves ideal for families and adventure seekers alike.',
     history: 'Historically linked to Mangalore’s transformation into a major shipping harbor in the 1970s, Panambur was systematically developed as a model public beach with strict safety standards and certified lifeguard squads.',
@@ -374,10 +397,10 @@ export const mangaloreAttractions = [
     category: 'beaches',
     slug: 'tannirbhavi-beach',
     tagline: 'Secluded Coastal Pine Groves & Scenic River Ferry Crossing',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80&auto=format&fit=crop',
+    image: realTannirbhaviImg,
     gallery: [
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80&auto=format&fit=crop',
-      '/src/assets/cat-beaches.jpg'
+      realTannirbhaviImg,
+      realSultanBatteryImg
     ],
     overview: 'Tannirbhavi Beach is a more tranquil, uncrowded alternative to Panambur, famous for its lush coastal casuarina and pine Tree Park, wooden gazebos, and the picturesque traditional ferry ride from Sultan Battery across the Gurupura River.',
     history: 'Originally an isolated fishing spit between the Gurupura River and the Arabian Sea, Tannirbhavi gained modern road connectivity via the Kulur Bridge, while retaining its beloved vintage ferryboat passage.',
@@ -404,9 +427,9 @@ export const mangaloreAttractions = [
     category: 'beaches',
     slug: 'someshwara-beach',
     tagline: 'Ancient Cliffside Temple & Majestic Giant Sea Rocks',
-    image: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=900&q=80&auto=format&fit=crop',
+    image: someshwaraRudraShileImg,
     gallery: [
-      'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=900&q=80&auto=format&fit=crop'
+      someshwaraRudraShileImg
     ],
     overview: 'Famous for its massive monolithic black granite boulders called "Rudra Shile" rising out of the Arabian Sea, and the ancient Someshwara Shiva Temple perched atop the cliff overlooking the waves.',
     history: 'The hilltop Someshwara Temple dates back to the reign of Queen Abbakka of Ullal in the 16th century, representing one of coastal Karnataka’s oldest sea shrines.',
@@ -435,9 +458,9 @@ export const mangaloreAttractions = [
     category: 'temples',
     slug: 'kudroli-gokarnanatheshwara',
     tagline: 'Grand Consecration of Sri Narayana Guru & Epic Dasara Celebrations',
-    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=900&q=80&auto=format&fit=crop',
+    image: realKudroliImg,
     gallery: [
-      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=900&q=80&auto=format&fit=crop'
+      realKudroliImg
     ],
     overview: 'Conceived and consecrated in 1912 by the great social reformer Sri Narayana Guru, Kudroli Temple is an architectural masterpiece of Chola-style golden gopurams, sprawling marble courtyards, and the epic host of the world-famous Mangalore Dasara festival.',
     history: 'Built to ensure equal worship rights for all sections of society regardless of caste, the temple was completely renovated in 1991 into its current magnificent golden Rajasthani and Chola architectural glory.',
@@ -464,9 +487,9 @@ export const mangaloreAttractions = [
     category: 'temples',
     slug: 'mangaladevi-temple',
     tagline: 'The 9th-Century Sacred Shrine That Gave Mangalore Its Name',
-    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=900&q=80&auto=format&fit=crop',
+    image: realMangaladeviImg,
     gallery: [
-      'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=900&q=80&auto=format&fit=crop'
+      realMangaladeviImg
     ],
     overview: 'Dating back to the 9th century during the reign of King Kundavarma of the Alupa dynasty, this historic wooden Kerala-style temple is dedicated to Goddess Mangaladevi, from whom the city of Mangaluru derives its name.',
     history: 'Legend recounts that Princess Parimala of Malabar renounced her royal life to become a disciple of Matsyendranath and was revered as Mangaladevi.',
@@ -495,8 +518,8 @@ export const mangaloreAttractions = [
     category: 'food',
     slug: 'neer-dosa',
     tagline: 'Feather-Light Rice Crepes That Melt on Your Tongue',
-    image: 'https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=900&q=80&auto=format&fit=crop',
-    gallery: ['https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?w=900&q=80&auto=format&fit=crop'],
+    image: dishNeerDosaImg,
+    gallery: [dishNeerDosaImg],
     overview: 'Neer Dosa (literally "Water Dosa" in Tulu) is coastal Karnataka’s signature culinary wonder: ultra-thin, delicate rice crepes prepared without fermentation, served hot on banana leaves alongside fiery Kundapur chicken curry, fresh coconut chutney, or jaggery coconut milk.',
     history: 'Originating from the Bunt and Goud Saraswat Brahmin communities of coastal Kanara, Neer Dosa is treasured for its minimalist pure ingredients and instant preparation.',
     location: 'Available across all iconic Mangalore dining establishments.',
@@ -522,8 +545,8 @@ export const mangaloreAttractions = [
     category: 'food',
     slug: 'mangalore-buns',
     tagline: 'Sweet, Fluffy Golden Banana Delicacies of Coastal Karnataka',
-    image: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=900&q=80&auto=format&fit=crop',
-    gallery: ['/src/assets/cat-food.jpg'],
+    image: dishMangaloreBunsImg,
+    gallery: [dishMangaloreBunsImg],
     overview: 'Mangalore Buns are mildly sweet, fluffy, deep-fried round flatbreads made from ripe local Cavendish or Elakki bananas, wheat flour, and a dash of ground cumin, fermented overnight to create a pillowy texture.',
     history: 'A culinary invention of the Udupi Brahmin cooking heritage, created to deliciously utilize abundant local banana harvests.',
     location: 'All traditional Mangalore and Udupi tiffin rooms and breakfast cafes.',
@@ -550,8 +573,8 @@ export const mangaloreAttractions = [
     category: 'culture',
     slug: 'yakshagana',
     tagline: 'Epic Classical Dance-Drama of Coastal Karnataka',
-    image: 'https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=900&q=80&auto=format&fit=crop',
-    gallery: ['https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=900&q=80&auto=format&fit=crop'],
+    image: yakshaganaImg,
+    gallery: [yakshaganaImg],
     overview: 'Yakshagana is a vibrant 500-year-old performing art combining dance, music, improvised dialogues, high-energy stage acrobatics, and elaborate regal costumes with towering headdresses (Muguta) and intricate facial makeup.',
     history: 'Rooted in the Bhakti movement of medieval Tulunadu, Yakshagana troupes (Mela) perform all-night theatrical epics from the Mahabharata and Ramayana in temple courtyards.',
     location: 'Kudroli, Kadri, Kateel, and town halls across South Kanara.',
@@ -579,8 +602,8 @@ export const mangaloreAttractions = [
     category: 'history',
     slug: 'sultan-battery',
     tagline: 'Tipu Sultan’s 1784 Black-Stone Naval Watchtower',
-    image: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=900&q=80&auto=format&fit=crop',
-    gallery: ['https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=900&q=80&auto=format&fit=crop'],
+    image: realSultanBatteryImg,
+    gallery: [realSultanBatteryImg],
     overview: 'Perched strategically on the banks of the Gurupura River, Sultan Battery is a mini-fortress constructed from black laterite stone by Tipu Sultan in 1784 to prevent British warships from entering the river channel.',
     history: 'Built during the Anglo-Mysore wars, the watchtower featured underground storage vaults for gunpowder and cannon embrasures providing 360-degree firing coverage over the river estuary.',
     location: 'Boloor, 4 km from Mangalore City Center.',

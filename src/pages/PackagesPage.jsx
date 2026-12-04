@@ -53,6 +53,15 @@ import {
 } from '../data/packagesData'
 import bekalFortImg from '../assets/bekal-fort.jpg'
 import mangaloreLighthouseImg from '../assets/mangalore-lighthouse-bg.jpg'
+import realPanamburImg from '../assets/real_panambur_beach.jpg'
+import realKudroliImg from '../assets/real_kudroli_temple.jpg'
+import realSultanBatteryImg from '../assets/real_sultan_battery.jpg'
+import clockTowerImg from '../assets/mangalore-clock-tower-aerial.jpg'
+import udupiMalpeImg from '../assets/nearby/udupi-malpe.webp'
+import gokarnaOmBeachImg from '../assets/nearby/gokarna-om-beach.jpg'
+import coorgRajasSeatImg from '../assets/nearby/coorg-rajas-seat-alt.webp'
+import chikmagalurMullayanagiriImg from '../assets/nearby/chikmagalur-mullayanagiri.jpg'
+import murudeshwarStatueImg from '../assets/nearby/murudeshwar-statue.webp'
 import './PackagesPage.css'
 
 // Icon map for dynamic category rendering
@@ -472,7 +481,7 @@ export default function PackagesPage() {
             {/* Top Right: Kudroli Temple Gopuram */}
             <div className="pkg-hero__collage-item pkg-hero__collage-item--temple">
               <img
-                src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=600&q=80&auto=format&fit=crop"
+                src={realKudroliImg}
                 alt="Kudroli Gokarnanatheshwara Temple grand Dravidian gopuram"
                 className="pkg-hero__img"
               />
@@ -485,7 +494,7 @@ export default function PackagesPage() {
             {/* Mid Right: Sultan Battery Fort */}
             <div className="pkg-hero__collage-item pkg-hero__collage-item--fort">
               <img
-                src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&q=80&auto=format&fit=crop"
+                src={realSultanBatteryImg}
                 alt="Historic coastal stone fortress overlooking Arabian Sea"
                 className="pkg-hero__img"
               />
@@ -498,7 +507,7 @@ export default function PackagesPage() {
             {/* Far Right: Mangalore Clock Tower */}
             <div className="pkg-hero__collage-item pkg-hero__collage-item--tower">
               <img
-                src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=600&q=80&auto=format&fit=crop"
+                src={clockTowerImg}
                 alt="Mangalore City Clock Tower aerial view"
                 className="pkg-hero__img"
               />
@@ -1343,12 +1352,12 @@ export default function PackagesPage() {
                 <p className="pkg-step-subtitle">Select one or more destinations to include in your trip:</p>
                 <div className="pkg-dest-select-grid">
                   {[
-                    { name: 'Mangalore', img: mangaloreLighthouseImg },
-                    { name: 'Udupi', img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=80&auto=format&fit=crop' },
-                    { name: 'Gokarna', img: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?w=400&q=80&auto=format&fit=crop' },
-                    { name: 'Coorg', img: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=400&q=80&auto=format&fit=crop' },
-                    { name: 'Chikmagalur', img: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=400&q=80&auto=format&fit=crop' },
-                    { name: 'Murudeshwar', img: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=400&q=80&auto=format&fit=crop' },
+                    { name: 'Mangalore', img: realPanamburImg },
+                    { name: 'Udupi', img: udupiMalpeImg },
+                    { name: 'Gokarna', img: gokarnaOmBeachImg },
+                    { name: 'Coorg', img: coorgRajasSeatImg },
+                    { name: 'Chikmagalur', img: chikmagalurMullayanagiriImg },
+                    { name: 'Murudeshwar', img: murudeshwarStatueImg },
                   ].map((dest) => {
                     const isSelected = plannerSelectedDests.includes(dest.name)
                     return (

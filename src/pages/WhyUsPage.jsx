@@ -23,12 +23,11 @@ import SiteFooter from '../components/SiteFooter'
 import coastalSunsetImg from '../assets/coastal-sunset-landscape.jpg'
 import coastalLighthouseImg from '../assets/mangalore-lighthouse-bg.jpg'
 import templeHeritageImg from '../assets/discover-temple-heritage.jpg'
-import ghatsLandscapeImg from '../assets/service-customized-packages.jpg'
 import cityCoastlineImg from '../assets/why-choose-coastal.jpg'
+import agumbeBarkanaImg from '../assets/nearby/agumbe-barkana.jpg'
 import './WhyUsPage.css'
 
-const westernGhatsLandscape =
-  'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1600&q=85&auto=format&fit=crop'
+const westernGhatsLandscape = agumbeBarkanaImg
 
 export default function WhyUsPage() {
   const navigate = useNavigate()
@@ -349,7 +348,7 @@ export default function WhyUsPage() {
               <Link to="/explore" className="why-exp-photo-card" aria-label="Explore Natural Escapes">
                 <div className="why-exp-card__media">
                   <img
-                    src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800&q=80&auto=format&fit=crop"
+                    src={agumbeBarkanaImg}
                     alt="Natural Escapes - Western Ghats Waterfall"
                     className="why-exp-card__img"
                     loading="lazy"

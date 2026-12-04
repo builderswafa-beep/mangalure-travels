@@ -1,13 +1,26 @@
 // Centralized Data Schema for Customize Your Package Wizard
 // Supporting authentic photography, flexible options, durations, budgets, and vehicles
 
+import mangalorePanamburImg from '../assets/real_panambur_beach.jpg'
+import udupiMalpeImg from '../assets/nearby/udupi-malpe.webp'
+import coorgRajasSeatImg from '../assets/nearby/coorg-rajas-seat-alt.webp'
+import gokarnaOmBeachImg from '../assets/nearby/gokarna-om-beach.jpg'
+import chikmagalurMullayanagiriImg from '../assets/nearby/chikmagalur-mullayanagiri.jpg'
+import murudeshwarStatueImg from '../assets/nearby/murudeshwar-statue.webp'
+import bekalFortImg from '../assets/bekal-fort.jpg'
+import agumbeBarkanaImg from '../assets/nearby/agumbe-barkana.jpg'
+import dharmasthalaTempleImg from '../assets/real_dharmasthala_temple.jpg'
+import kukkeTempleImg from '../assets/real_kukke_temple.jpg'
+import manjarabadFortImg from '../assets/verified/manjarabad-fort.jpg'
+import mysorePalaceImg from '../assets/verified/mysore-palace.jpg'
+
 export const plannerDestinations = [
   // Primary 6 Featured Destinations
   {
     id: 'mangalore',
     name: 'Mangalore',
     tagline: 'Coastal Beaches, Historic Port & Cuisine',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80&auto=format&fit=crop',
+    image: mangalorePanamburImg,
     imageAlt: 'Pristine coastal beach in Mangalore with coconut palms',
     isPrimary: true
   },
@@ -15,7 +28,7 @@ export const plannerDestinations = [
     id: 'udupi',
     name: 'Udupi',
     tagline: 'Sri Krishna Matha & St. Mary’s Islands',
-    image: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=600&q=80&auto=format&fit=crop',
+    image: udupiMalpeImg,
     imageAlt: 'Malpe beach and coastal waters in Udupi',
     isPrimary: true
   },
@@ -23,7 +36,7 @@ export const plannerDestinations = [
     id: 'coorg',
     name: 'Coorg',
     tagline: 'Misty Mountains & Coffee Plantations',
-    image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80&auto=format&fit=crop',
+    image: coorgRajasSeatImg,
     imageAlt: 'Rolling green mist-covered hills in Coorg',
     isPrimary: true
   },
@@ -31,7 +44,7 @@ export const plannerDestinations = [
     id: 'gokarna',
     name: 'Gokarna',
     tagline: 'Om Beach, Cliff Treks & Ancient Shrines',
-    image: 'https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600&q=80&auto=format&fit=crop',
+    image: gokarnaOmBeachImg,
     imageAlt: 'Curving coastline and cliffs of Gokarna',
     isPrimary: true
   },
@@ -39,7 +52,7 @@ export const plannerDestinations = [
     id: 'chikmagalur',
     name: 'Chikmagalur',
     tagline: 'Mullayanagiri Peak & Tea Valleys',
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80&auto=format&fit=crop',
+    image: chikmagalurMullayanagiriImg,
     imageAlt: 'Lush green tea and coffee slopes in Chikmagalur',
     isPrimary: true
   },
@@ -47,7 +60,7 @@ export const plannerDestinations = [
     id: 'murudeshwar',
     name: 'Murudeshwar',
     tagline: 'Epic Shiva Statue & Coastal Gopuram',
-    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=600&q=80&auto=format&fit=crop',
+    image: murudeshwarStatueImg,
     imageAlt: 'Majestic Lord Shiva statue overlooking the Arabian Sea in Murudeshwar',
     isPrimary: true
   },
@@ -57,7 +70,7 @@ export const plannerDestinations = [
     id: 'bekal',
     name: 'Bekal',
     tagline: 'Seaside Fortress Ramparts & Golden Beach',
-    image: '/src/assets/bekal-fort.jpg',
+    image: bekalFortImg,
     imageAlt: 'Historic Bekal Fort ramparts and watchtower',
     isPrimary: false
   },
@@ -65,7 +78,7 @@ export const plannerDestinations = [
     id: 'agumbe',
     name: 'Agumbe',
     tagline: 'Rainforest Canopy & Cascading Waterfalls',
-    image: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=600&q=80&auto=format&fit=crop',
+    image: agumbeBarkanaImg,
     imageAlt: 'Western Ghats waterfall cascade in Agumbe',
     isPrimary: false
   },
@@ -73,7 +86,7 @@ export const plannerDestinations = [
     id: 'dharmasthala',
     name: 'Dharmasthala',
     tagline: 'Sacred Manjunatha Temple & Netravati River',
-    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=600&q=80&auto=format&fit=crop',
+    image: dharmasthalaTempleImg,
     imageAlt: 'Traditional South Indian pilgrimage shrine',
     isPrimary: false
   },
@@ -81,7 +94,7 @@ export const plannerDestinations = [
     id: 'kukke-subrahmanya',
     name: 'Kukke Subrahmanya',
     tagline: 'Kumara Parvatha & Sacred Serpentine Shrine',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600&q=80&auto=format&fit=crop',
+    image: kukkeTempleImg,
     imageAlt: 'Misty mountain foothills of Kumara Parvatha',
     isPrimary: false
   },
@@ -89,7 +102,7 @@ export const plannerDestinations = [
     id: 'sakleshpur',
     name: 'Sakleshpur',
     tagline: 'Railway Bridge Treks & Cardamom Estates',
-    image: 'https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=600&q=80&auto=format&fit=crop',
+    image: manjarabadFortImg,
     imageAlt: 'Sunrise over misty mountain valleys in Sakleshpur',
     isPrimary: false
   },
@@ -97,7 +110,7 @@ export const plannerDestinations = [
     id: 'mysore',
     name: 'Mysore',
     tagline: 'Royal Amba Vilas Palace & Heritage Silk',
-    image: 'https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=600&q=80&auto=format&fit=crop',
+    image: mysorePalaceImg,
     imageAlt: 'Heritage palace architecture and gardens',
     isPrimary: false
   }

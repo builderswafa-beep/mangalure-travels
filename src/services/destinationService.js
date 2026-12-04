@@ -15,6 +15,11 @@ import discoverPanamburImg from '../assets/discover_panambur.jpg'
 import discoverKudroliImg from '../assets/discover_kudroli.jpg'
 import discoverSultanBatteryImg from '../assets/discover_sultan_battery.jpg'
 import discoverPilikulaImg from '../assets/discover_pilikula.jpg'
+import gokarnaOmBeachImg from '../assets/nearby/gokarna-om-beach.jpg'
+import chikmagalurMullayanagiriImg from '../assets/nearby/chikmagalur-mullayanagiri.jpg'
+import murudeshwarStatueImg from '../assets/nearby/murudeshwar-statue.webp'
+import agumbeSunsetImg from '../assets/nearby/agumbe-sunset.jpg'
+import kadriParkImg from '../assets/places/kadri_park.jpg'
 
 const STORAGE_KEYS = {
   DESTINATIONS: 'mt_destinations_inventory',
@@ -311,8 +316,8 @@ export const SEED_DESTINATIONS = [
     travellingWith: ['Couple', 'Solo', 'Friends'],
     budget: 'Mid-range',
     budgetOptions: ['Budget Friendly', 'Mid-range', 'Premium'],
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85&auto=format&fit=crop',
+    image: gokarnaOmBeachImg,
+    heroImage: gokarnaOmBeachImg,
     featured: true,
     published: true,
     rating: 4.9,
@@ -330,7 +335,7 @@ export const SEED_DESTINATIONS = [
       {
         name: 'Om Beach',
         category: 'Beach & Water Sports',
-        image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80',
+        image: gokarnaOmBeachImg,
         timings: 'Open 24 hours',
         entryFee: 'Free'
       },
@@ -567,8 +572,8 @@ export const SEED_DESTINATIONS = [
     travellingWith: ['Friends', 'Couple', 'Family', 'Solo'],
     budget: 'Mid-range',
     budgetOptions: ['Budget Friendly', 'Mid-range', 'Premium'],
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&q=85&auto=format&fit=crop',
+    image: chikmagalurMullayanagiriImg,
+    heroImage: chikmagalurMullayanagiriImg,
     featured: true,
     published: true,
     rating: 4.9,
@@ -586,7 +591,7 @@ export const SEED_DESTINATIONS = [
       {
         name: 'Mullayanagiri Peak',
         category: 'Mountain Peak',
-        image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80',
+        image: chikmagalurMullayanagiriImg,
         timings: '06:00 AM – 06:00 PM',
         entryFee: 'Free'
       },
@@ -643,8 +648,8 @@ export const SEED_DESTINATIONS = [
     travellingWith: ['Family', 'Senior Citizens', 'Couple', 'Friends'],
     budget: 'Budget Friendly',
     budgetOptions: ['Budget Friendly', 'Mid-range'],
-    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&q=85&auto=format&fit=crop',
+    image: murudeshwarStatueImg,
+    heroImage: murudeshwarStatueImg,
     featured: true,
     published: true,
     rating: 4.8,
@@ -662,7 +667,7 @@ export const SEED_DESTINATIONS = [
       {
         name: 'Lord Shiva Statue & Kanduka Hill',
         category: 'Spiritual Monument',
-        image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80',
+        image: murudeshwarStatueImg,
         timings: '06:00 AM – 08:30 PM',
         entryFee: 'Free'
       },
@@ -795,8 +800,8 @@ export const SEED_DESTINATIONS = [
     travellingWith: ['Friends', 'Solo', 'Couple'],
     budget: 'Budget Friendly',
     budgetOptions: ['Budget Friendly', 'Mid-range'],
-    image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80&auto=format&fit=crop',
-    heroImage: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=1200&q=85&auto=format&fit=crop',
+    image: agumbeSunsetImg,
+    heroImage: agumbeSunsetImg,
     featured: false,
     published: true,
     rating: 4.8,
@@ -814,7 +819,7 @@ export const SEED_DESTINATIONS = [
       {
         name: 'Agumbe Sunset Viewpoint',
         category: 'Scenic Viewpoint',
-        image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80',
+        image: agumbeSunsetImg,
         timings: '04:30 PM – 06:45 PM',
         entryFee: 'Free'
       },
@@ -1050,7 +1055,7 @@ export const EXPERIENCE_CATEGORIES = [
     slug: 'family',
     title: 'Family Getaways',
     icon: 'Users',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80',
+    image: kadriParkImg,
     count: 7
   }
 ]
@@ -1101,7 +1106,7 @@ export const SEASONAL_ESCAPES_PRESETS = [
     title: 'Summer Retreats',
     subtitle: 'Cool hills & nature stays (Mar – May)',
     season: 'summer',
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=800&q=80'
+    image: chikmagalurMullayanagiriImg
   }
 ]
 

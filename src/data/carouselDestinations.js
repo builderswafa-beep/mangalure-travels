@@ -1,6 +1,13 @@
 // Authentic South India Destinations data for the Explore section carousel
 // Specifically featuring: Mangalore, Udupi, Coorg, Chikmagalur, Gokarna, Murudeshwar
 
+import mangalorePanamburImg from '../assets/real_panambur_beach.jpg'
+import udupiMalpeImg from '../assets/nearby/udupi-malpe.webp'
+import coorgRajasSeatImg from '../assets/nearby/coorg-rajas-seat-alt.webp'
+import chikmagalurMullayanagiriImg from '../assets/nearby/chikmagalur-mullayanagiri.jpg'
+import gokarnaOmBeachImg from '../assets/nearby/gokarna-om-beach.jpg'
+import murudeshwarStatueImg from '../assets/nearby/murudeshwar-statue.webp'
+
 export const carouselDestinations = [
   {
     id: 'mangalore',
@@ -8,7 +15,7 @@ export const carouselDestinations = [
     location: 'KARNATAKA, INDIA',
     tag: '#CoastalHeritage',
     description: 'Vibrant coastal culture, golden sands, historic tile heritage, and world-renowned seafood.',
-    image: 'https://images.unsplash.com/photo-1587474260584-136574528ed5?w=1200&q=85&auto=format&fit=crop',
+    image: mangalorePanamburImg,
     accentColor: '#c9a84c',
     duration: '2 - 3 Days',
     bestTime: 'October to March',
@@ -20,7 +27,7 @@ export const carouselDestinations = [
     location: 'KARNATAKA, INDIA',
     tag: '#SacredShore',
     description: 'Sacred Krishna Matha, the volcanic basalt towers of St. Mary\'s Island, and peaceful coastal shrines.',
-    image: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?w=1200&q=85&auto=format&fit=crop',
+    image: udupiMalpeImg,
     accentColor: '#e09f58',
     duration: '2 - 3 Days',
     bestTime: 'October to March',
@@ -32,7 +39,7 @@ export const carouselDestinations = [
     location: 'KARNATAKA, INDIA',
     tag: '#CoffeeHighlands',
     description: 'Escape into misty mountains, lush coffee plantations, cascading waterfalls, and peaceful nature.',
-    image: 'https://images.unsplash.com/photo-1501854140801-50d01698950b?w=1200&q=85&auto=format&fit=crop',
+    image: coorgRajasSeatImg,
     accentColor: '#4e937a',
     duration: '3 - 4 Days',
     bestTime: 'Throughout the Year',
@@ -44,7 +51,7 @@ export const carouselDestinations = [
     location: 'KARNATAKA, INDIA',
     tag: '#MistyPeaks',
     description: 'Scale the soaring heights of Mullayanagiri, wander aromatic coffee estates, and breathe mountain air above the clouds.',
-    image: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&q=85&auto=format&fit=crop',
+    image: chikmagalurMullayanagiriImg,
     accentColor: '#6da06f',
     duration: '3 - 4 Days',
     bestTime: 'September to March',
@@ -56,7 +63,7 @@ export const carouselDestinations = [
     location: 'KARNATAKA, INDIA',
     tag: '#UntouchedShores',
     description: 'Where temple tranquility meets pristine Om Beach, secluded cliffside coves, and glowing Arabian sunsets.',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=85&auto=format&fit=crop',
+    image: gokarnaOmBeachImg,
     accentColor: '#e28447',
     duration: '2 - 3 Days',
     bestTime: 'October to April',
@@ -68,7 +75,7 @@ export const carouselDestinations = [
     location: 'KARNATAKA, INDIA',
     tag: '#EpicShoreline',
     description: 'The world\'s second-tallest Shiva statue rising dramatically over the Arabian Sea and historic Kanduka Hill.',
-    image: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&q=85&auto=format&fit=crop',
+    image: murudeshwarStatueImg,
     accentColor: '#5c8db9',
     duration: '1 - 2 Days',
     bestTime: 'October to May',

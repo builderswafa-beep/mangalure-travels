@@ -20,6 +20,7 @@ import {
   upcomingEventsData,
   journalTopicsData
 } from '../data/travelJournalData'
+import { getEventDateGroup } from '../utils/eventUtils'
 import {
   transportHubPillars,
   transportRoadwaysData,
@@ -40,6 +41,12 @@ const RECENT_SEARCHES_KEY = 'mt_journal_recent_searches_v3'
 
 const HERO_CONFIG_KEY = 'mt_journal_hero_config_v4'
 const EVENTS_STORAGE_KEY = 'mt_journal_events_v7'
+const LEGACY_EVENT_IMAGE_ASSETS = {
+  'mangaluru-dasara': 'dasara_pristine',
+  'kambala-buffalo-races': 'real_kambala',
+  'yakshagana-theatre-season': 'interest_culture',
+  'bhoota-kola-daiva-aradhane': 'real_kadri_temple',
+}
 const TRENDING_STORAGE_KEY = 'mt_journal_trending_v4'
 const TOPICS_STORAGE_KEY = 'mt_journal_topics_v3'
 const TRANSPORT_STORAGE_KEY = 'mt_journal_transport_v1'
@@ -794,7 +801,38 @@ export const travelJournalService = {
 
   // ── Upcoming Events & Festivals ──────────────────────────────
   getEvents: (filters = {}) => {
-    let list = getStored(EVENTS_STORAGE_KEY, upcomingEventsData)
+    const storedEvents = getStored(EVENTS_STORAGE_KEY, null)
+    let list = Array.isArray(storedEvents)
+      ? storedEvents.map((storedEvent) => {
+          const defaults = upcomingEventsData.find((event) =>
+            event.id === storedEvent.id || event.slug === storedEvent.slug
+          )
+          const merged = { ...(defaults || {}), ...storedEvent }
+          if (!merged.title?.trim()) {
+            merged.title = defaults?.title || merged.name ||
+              (merged.slug || merged.id || '').replace(/[-_]+/g, ' ')
+          }
+          const legacyImageAsset = LEGACY_EVENT_IMAGE_ASSETS[storedEvent.id]
+          const isLegacyDefaultImage = legacyImageAsset &&
+            (storedEvent.image || '').toLowerCase().includes(legacyImageAsset)
+          if (isLegacyDefaultImage) {
+            merged.image = defaults?.image || ''
+            merged.imageMeta = defaults?.imageMeta || null
+          } else if (!storedEvent.imageMeta) {
+            merged.imageMeta = storedEvent.image && storedEvent.image === defaults?.image
+              ? defaults.imageMeta || null
+              : null
+          }
+          if (!storedEvent.dateStatus) {
+            merged.dateStatus = storedEvent.startDate ? 'confirmed' : 'awaiting'
+          }
+          return merged
+        })
+      : [...upcomingEventsData]
+
+    if (!filters.includeDrafts) {
+      list = list.filter((event) => event.status !== 'draft')
+    }
 
     if (filters.chip && filters.chip !== 'all') {
       const c = filters.chip.toLowerCase()
@@ -805,7 +843,10 @@ export const travelJournalService = {
         if (c === 'kambala') return cat.includes('kambala') || title.includes('kambala') || tags.includes('kambala')
         if (c === 'temples') return cat.includes('temple') || title.includes('temple') || tags.includes('temple')
         if (c === 'culture') return cat.includes('cultural') || cat.includes('tradition') || tags.includes('culture')
-        if (c === 'upcoming') return true // all listed are upcoming/annual
+        if (c === 'upcoming') return getEventDateGroup(e) === 'upcoming'
+        if (c === 'ongoing') return getEventDateGroup(e) === 'ongoing'
+        if (c === 'past') return getEventDateGroup(e) === 'past'
+        if (c === 'seasonal') return getEventDateGroup(e) === 'seasonal'
         return cat.includes(c) || tags.includes(c)
       })
     }
@@ -825,25 +866,25 @@ export const travelJournalService = {
 
   getEventBySlug: (slug) => {
     const list = travelJournalService.getEvents()
-    return list.find(e => e.slug === slug || e.id === slug) || list[0]
+    return list.find(e => e.slug === slug || e.id === slug)
   },
 
   adminSaveEvent: (eventObj) => {
-    const events = travelJournalService.getEvents()
+    const events = travelJournalService.getEvents({ includeDrafts: true })
     const idx = events.findIndex(e => e.id === eventObj.id || e.slug === eventObj.slug)
     let updated
     if (idx >= 0) {
       updated = [...events]
-      updated[idx] = eventObj
+      updated[idx] = { ...events[idx], ...eventObj }
     } else {
-      updated = [eventObj, ...events]
+      updated = [{ status: 'published', ...eventObj }, ...events]
     }
     setStored(EVENTS_STORAGE_KEY, updated)
     return updated
   },
 
   adminDeleteEvent: (id) => {
-    const events = travelJournalService.getEvents()
+    const events = travelJournalService.getEvents({ includeDrafts: true })
     const updated = events.filter(e => e.id !== id && e.slug !== id)
     setStored(EVENTS_STORAGE_KEY, updated)
     return updated

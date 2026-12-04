@@ -23,6 +23,7 @@ export default function FeaturedPackagesSection() {
   const [canScrollNext, setCanScrollNext] = useState(true)
   const [scrollSnaps, setScrollSnaps] = useState([])
   const [selectedPackage, setSelectedPackage] = useState(null)
+  const [isCarouselPaused, setIsCarouselPaused] = useState(false)
 
   // Wishlist state with local storage persistence
   const [wishlist, setWishlist] = useState(() => {
@@ -64,6 +65,21 @@ export default function FeaturedPackagesSection() {
     setCanScrollPrev(carouselApi.canScrollPrev())
     setCanScrollNext(carouselApi.canScrollNext())
   }, [carouselApi])
+
+  useEffect(() => {
+    if (!carouselApi || isCarouselPaused) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+
+    const intervalId = window.setInterval(() => {
+      if (carouselApi.canScrollNext()) {
+        carouselApi.scrollNext()
+      } else {
+        carouselApi.scrollTo(0)
+      }
+    }, 5000)
+
+    return () => window.clearInterval(intervalId)
+  }, [carouselApi, isCarouselPaused])
 
   // Navigation callbacks
   const scrollPrev = useCallback(() => {
@@ -191,7 +207,19 @@ export default function FeaturedPackagesSection() {
         </div>
 
         {/* ── Horizontal Carousel Wrapper with Floating Side Arrows ── */}
-        <div className="packages-carousel-wrapper">
+        <div
+          className="packages-carousel-wrapper"
+          onMouseEnter={() => setIsCarouselPaused(true)}
+          onMouseLeave={(event) => {
+            setIsCarouselPaused(event.currentTarget.contains(document.activeElement))
+          }}
+          onFocusCapture={() => setIsCarouselPaused(true)}
+          onBlurCapture={(event) => {
+            if (!event.currentTarget.contains(event.relatedTarget)) {
+              setIsCarouselPaused(event.currentTarget.matches(':hover'))
+            }
+          }}
+        >
           {/* Previous Arrow Button */}
           <button
             type="button"
