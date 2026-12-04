@@ -43,6 +43,21 @@ const INTEREST_SLUGS = [
   'hidden-gems',
 ]
 
+const VISITOR_HELP_CATEGORIES = new Set([
+  'bus-stands',
+  'city-bus-routes',
+  'railway',
+  'airport',
+  'ports-and-ferry',
+  'hospitals',
+  'colleges-and-universities',
+  'shopping',
+  'banks-and-atms',
+  'parking',
+  'police-and-safety',
+  'essential-services',
+])
+
 export default function ExploreListingDetailPage() {
   const { listingSlug, categorySlug, attractionSlug, slug: paramSlug } = useParams()
   const slug = listingSlug || attractionSlug || paramSlug || categorySlug
@@ -54,6 +69,7 @@ export default function ExploreListingDetailPage() {
   const [showInteractiveMap, setShowInteractiveMap] = useState(false)
   const [lightboxOpen, setLightboxOpen] = useState(false)
   const [lightboxIndex, setLightboxIndex] = useState(0)
+  const [failedImageSrc, setFailedImageSrc] = useState(null)
 
   const listing = useMemo(() => {
     return exploreMangaloreService.getListingBySlug(slug)
@@ -70,6 +86,7 @@ export default function ExploreListingDetailPage() {
     }
     return listing.image ? [listing.image] : []
   }, [listing])
+  const primaryImageFailed = gallery.length > 0 && failedImageSrc === gallery[0]
 
   // Genuine geographic proximity (Haversine km when coordinates differ and are valid)
   const nearbyPlaces = useMemo(() => {
@@ -85,24 +102,56 @@ export default function ExploreListingDetailPage() {
       return Math.round(R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)))
     }
 
-    const baseCoords = listing.coordinates
+    const getCoords = (item) => {
+      const source = item.coordinates || item
+      if (source.lat == null || source.lng == null) return null
+      const lat = Number(source.lat)
+      const lng = Number(source.lng)
+      return Number.isFinite(lat) && Number.isFinite(lng) ? { lat, lng } : null
+    }
+    const baseCoords = getCoords(listing)
+    const isHelpPlace = VISITOR_HELP_CATEGORIES.has(listing.primaryCategory || listing.category)
     const allPublished = exploreMangaloreService
       .getListings()
       .filter((item) => item.isPublished !== false && item.published !== false && item.slug !== listing.slug)
 
-    if (baseCoords?.lat && baseCoords?.lng) {
+    if (baseCoords) {
       const candidates = allPublished
-        .filter((item) => item.coordinates?.lat && item.coordinates?.lng)
-        .map((item) => ({
-          ...item,
-          _km: calcKm(baseCoords.lat, baseCoords.lng, item.coordinates.lat, item.coordinates.lng),
-        }))
+        .map((item) => {
+          const coords = getCoords(item)
+          return coords
+            ? { ...item, _km: calcKm(baseCoords.lat, baseCoords.lng, coords.lat, coords.lng) }
+            : null
+        })
+        .filter(Boolean)
         .sort((a, b) => a._km - b._km)
+
+      const sourceCategory = listing.primaryCategory || listing.category
+      const nearbyCategoryPriority = {
+        'colleges-and-universities': ['bus-stands', 'city-bus-routes', 'railway', 'essential-services'],
+        hospitals: ['essential-services', 'bus-stands', 'city-bus-routes', 'railway'],
+        railway: ['bus-stands', 'city-bus-routes', 'parking'],
+        'bus-stands': ['city-bus-routes', 'railway', 'parking'],
+        'city-bus-routes': ['bus-stands', 'railway'],
+        airport: ['bus-stands', 'city-bus-routes', 'parking'],
+        'ports-and-ferry': ['bus-stands', 'city-bus-routes', 'parking'],
+        shopping: ['shopping', 'parking', 'bus-stands'],
+        'banks-and-atms': ['banks-and-atms', 'essential-services', 'bus-stands'],
+        parking: ['shopping', 'bus-stands', 'essential-services'],
+        'police-and-safety': ['essential-services', 'bus-stands'],
+        'essential-services': ['hospitals', 'banks-and-atms', 'bus-stands'],
+      }[sourceCategory]
+      const relevantCandidates = nearbyCategoryPriority
+        ? candidates.filter((item) => nearbyCategoryPriority.includes(item.primaryCategory || item.category))
+        : candidates
+      const nearbyCandidates = nearbyCategoryPriority
+        ? relevantCandidates
+        : candidates
 
       // Pick diverse nearby attractions (avoid clustering identical coordinate clones)
       const picked = []
       const seenNames = new Set([String(listing.name || '').toLowerCase()])
-      for (const item of candidates) {
+      for (const item of nearbyCandidates) {
         const key = String(item.name || '').toLowerCase()
         if (seenNames.has(key)) continue
         seenNames.add(key)
@@ -119,6 +168,8 @@ export default function ExploreListingDetailPage() {
     if (Array.isArray(listing.nearbyPlaces) && listing.nearbyPlaces.length > 0) {
       return listing.nearbyPlaces.slice(0, 3)
     }
+
+    if (isHelpPlace) return []
 
     const sameTaluk = allPublished.filter(
       (item) => listing.taluk && item.taluk && item.taluk.toLowerCase() === listing.taluk.toLowerCase()
@@ -188,6 +239,8 @@ export default function ExploreListingDetailPage() {
     ? `/explore-mangalore/interest/${fromInterest}`
     : listing.serviceCategoryId
     ? `/explore-mangalore/services/${listing.serviceCategoryId}`
+    : VISITOR_HELP_CATEGORIES.has(listing.primaryCategory || listing.category)
+    ? `/explore-mangalore/services/${listing.primaryCategory || listing.category}`
     : INTEREST_SLUGS.includes(listing.primaryCategory)
     ? `/explore-mangalore/interest/${listing.primaryCategory}`
     : `/explore-mangalore/category/${listing.primaryCategory || listing.category || 'places-to-visit'}`
@@ -200,11 +253,15 @@ export default function ExploreListingDetailPage() {
     listing.district || 'Dakshina Kannada'
   ].filter(Boolean).join(', ')
 
-  const googleMapsUrl = listing.coordinates?.lat && listing.coordinates?.lng
-    ? `https://www.google.com/maps/search/?api=1&query=${listing.coordinates.lat},${listing.coordinates.lng}`
-    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${listing.name}, ${locationDisplay}`)}`
+  const mapCoordinates = listing.coordinates || (
+    listing.lat != null && listing.lng != null ? { lat: listing.lat, lng: listing.lng } : null
+  )
+  const googleMapsUrl = listing.directions || (mapCoordinates
+    ? `https://www.google.com/maps/search/?api=1&query=${mapCoordinates.lat},${mapCoordinates.lng}`
+    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${listing.name}, ${locationDisplay}`)}`)
 
   const catLower = (listing.primaryCategory || listing.category || listing.categoryTitle || '').toLowerCase()
+  const isVisitorHelpListing = VISITOR_HELP_CATEGORIES.has(catLower)
   const isServiceOrUtility =
     catLower.includes('health') ||
     catLower.includes('hospital') ||
@@ -224,15 +281,24 @@ export default function ExploreListingDetailPage() {
   const verifiedEntryFee = !isServiceOrUtility && listing.entryFee && !listing.entryFee.toLowerCase().includes('not confirmed')
     ? listing.entryFee
     : null
-  const bestTimeVal = listing.bestTimeToVisit || listing.bestTime || null
+  const bestTimeVal = !isVisitorHelpListing && !isServiceOrUtility
+    ? listing.bestTimeToVisit || listing.bestTime || null
+    : null
 
   const quickFacts = [
-    { icon: MapPin, label: 'Location', value: locationDisplay },
+    { icon: MapPin, label: isVisitorHelpListing && listing.address ? 'Address' : 'Location', value: isVisitorHelpListing && listing.address ? listing.address : locationDisplay },
     { icon: Layers, label: 'Category', value: listing.subcategory || listing.categoryTitle || categoryBackLabel },
     verifiedTimings && { icon: Clock, label: 'Opening Hours', value: verifiedTimings },
     verifiedEntryFee && { icon: Ticket, label: 'Entry Fee', value: verifiedEntryFee },
     bestTimeVal && { icon: Calendar, label: 'Best Time to Visit', value: bestTimeVal },
-    (listing.phone || listing.contact) && { icon: Info, label: 'Contact', value: listing.phone || listing.contact }
+    (listing.phone || listing.contact) && {
+      icon: Info,
+      label: 'Contact',
+      value: listing.phone || listing.contact,
+      href: `tel:${String(listing.phone || listing.contact).replace(/[^\d+]/g, '')}`,
+    },
+    listing.website && { icon: ExternalLink, label: 'Official Website', value: listing.website.replace(/^https?:\/\//, '').replace(/\/$/, ''), href: listing.website },
+    listing.lastVerified && { icon: CheckCircle2, label: 'Last Verified', value: listing.lastVerified },
   ].filter(Boolean)
 
   // Check if How to Reach or Facilities actually have meaningful data
@@ -244,17 +310,61 @@ export default function ExploreListingDetailPage() {
   )
   const hasFacilities = Array.isArray(listing.facilities) && listing.facilities.length > 0
 
+  const highlights = Array.isArray(listing.highlights)
+    ? listing.highlights.filter(Boolean)
+    : []
+  const hasConnectivity = hasHowToReach || Boolean(mapCoordinates?.lat != null && mapCoordinates?.lng != null) || nearbyPlaces.length > 0
+  const specificTab = {
+    'colleges-and-universities': { id: 'academics', label: 'Academics' },
+    hospitals: { id: 'specialities', label: 'Specialities' },
+    'city-bus-routes': { id: 'route-information', label: 'Route Information' },
+    'bus-stands': { id: 'transport-services', label: 'Transport Services' },
+    railway: { id: 'connectivity', label: 'Connectivity' },
+    airport: { id: 'connectivity', label: 'Connectivity' },
+    'ports-and-ferry': { id: 'connectivity', label: 'Connectivity' },
+    shopping: { id: 'services', label: 'Shopping & Services' },
+    'banks-and-atms': { id: 'services', label: 'Banking Services' },
+    parking: { id: 'services', label: 'Parking Information' },
+    'police-and-safety': { id: 'services', label: 'Safety Services' },
+    'essential-services': { id: 'services', label: 'Services' },
+  }[catLower]
   const navTabs = [
     { id: 'overview', label: 'Overview', show: true },
-    { id: 'how-to-reach', label: 'How to Reach', show: hasHowToReach },
+    specificTab && { ...specificTab, show: highlights.length > 0 },
     { id: 'facilities', label: 'Facilities', show: hasFacilities },
-  ].filter((t) => t.show)
+    { id: 'connectivity', label: 'Connectivity', show: isVisitorHelpListing && hasConnectivity && specificTab?.id !== 'connectivity' },
+    { id: 'contact', label: 'Contact', show: isVisitorHelpListing && Boolean(listing.phone || listing.contact || listing.website || listing.officialUrl) },
+  ].filter((tab) => tab && tab.show)
 
   // Contextual tips specific to destination category (never generic filler)
-  const tipsSource = Array.isArray(listing.visitorTips) && listing.visitorTips.length > 0
+  const storedTips = Array.isArray(listing.visitorTips) && listing.visitorTips.length > 0
     ? listing.visitorTips
+    : Array.isArray(listing.tips) && listing.tips.length > 0
+    ? listing.tips
     : Array.isArray(listing.thingsToKnow) && listing.thingsToKnow.length > 0
     ? listing.thingsToKnow
+    : []
+  const helpTipFallbacks = {
+    'bus-stands': ['Confirm the current departure point and operator before boarding.', 'Check the terminal or operator for holiday service changes.'],
+    'city-bus-routes': ['Confirm current route and stop information with the operator before travel.', 'Check for service changes on weekends and public holidays.'],
+    railway: ['Confirm train times, platform information and service updates through Indian Railways.', 'Allow time for station access and ticket checks.'],
+    airport: ['Check live flight status and terminal updates on the airport website.', 'Confirm ground transport availability before your arrival.'],
+    'ports-and-ferry': ['Confirm whether the location serves passengers or commercial vessels before planning a trip.', 'Check local operating notices and weather-related service changes.'],
+    hospitals: ['Contact the hospital to confirm department access and current outpatient hours.', 'For emergencies, use the listed hospital contact or official emergency services.'],
+    'colleges-and-universities': ['Check the institution website for current admissions, academic notices and visitor access rules.', 'Confirm campus entry requirements before travelling.'],
+    shopping: ['Check the centre or market’s current opening hours before visiting.', 'Confirm parking and accessibility arrangements with the venue.'],
+    'banks-and-atms': ['Confirm branch hours and available services with the bank before visiting.', 'Use official bank channels for account or card assistance.'],
+    parking: ['Check posted signs for current access rules and charges.', 'Do not leave valuables visible in parked vehicles.'],
+    'police-and-safety': ['Use official emergency channels for urgent assistance.', 'Confirm the station jurisdiction before making a non-emergency visit.'],
+    'essential-services': ['Confirm current operating hours and availability directly with the service provider.', 'Use the listed official contact for service-specific assistance.'],
+  }
+  const filteredStoredTips = isVisitorHelpListing
+    ? storedTips.filter((tip) => !/^(Located in |Confirm current working hours|Public transport connections are available nearby)/i.test(tip))
+    : storedTips
+  const tipsSource = filteredStoredTips.length
+    ? filteredStoredTips
+    : isVisitorHelpListing
+    ? helpTipFallbacks[catLower] || []
     : catLower.includes('beach')
     ? [
         'Observe shoreline warning flags and avoid swimming beyond marked shallow zones.',
@@ -298,6 +408,12 @@ export default function ExploreListingDetailPage() {
             <span className="sep">/</span>
             <Link to="/explore">Explore Mangalore</Link>
             <span className="sep">/</span>
+            {isVisitorHelpListing && (
+              <>
+                <Link to="/explore#visitor-help-centre">Visitor Help Centre</Link>
+                <span className="sep">/</span>
+              </>
+            )}
             <Link to={categoryBackLink}>{categoryBackLabel}</Link>
             <span className="sep">/</span>
             <span className="current" aria-current="page">{listing.name}</span>
@@ -308,7 +424,7 @@ export default function ExploreListingDetailPage() {
       {/* ── Section B: Destination Introduction (45% Content / 55% Photo) ─ */}
       <header className="detail-header-sec detail-header-sec--split">
         <div className="detail-container">
-          <div className={`detail-hero-split-grid ${gallery.length === 0 ? 'detail-hero-split-grid--compact-text' : ''}`}>
+          <div className="detail-hero-split-grid">
             <div className="detail-hero-left">
               <span className="detail-eyebrow">
                 {listing.subcategory || listing.categoryTitle || categoryBackLabel}
@@ -364,7 +480,7 @@ export default function ExploreListingDetailPage() {
             {gallery.length > 0 && (
               <div className="detail-hero-right">
                 <figure className="detail-hero-figure">
-                  <div
+                  {!primaryImageFailed ? <div
                     className="detail-single-photo-wrap detail-single-photo-wrap--hero"
                     onClick={() => {
                       setLightboxIndex(0)
@@ -386,8 +502,15 @@ export default function ExploreListingDetailPage() {
                       alt={listing.imageAlt || `${listing.name} in ${locationDisplay}`}
                       className="detail-single-photo"
                       fetchPriority="high"
+                      onError={() => setFailedImageSrc(gallery[0])}
                     />
-                  </div>
+                  </div> : (
+                    <div className="detail-photo-pending" role="status">
+                      <Info size={20} />
+                      <strong>Photograph pending verification</strong>
+                      <span>The available photograph could not be loaded.</span>
+                    </div>
+                  )}
                   {(listing.imageAttribution || listing.imageSourceUrl) && (
                     <figcaption className="detail-photo-credit">
                       {listing.imageAttribution && <span>Photo: {listing.imageAttribution}</span>}
@@ -398,7 +521,28 @@ export default function ExploreListingDetailPage() {
                       )}
                     </figcaption>
                   )}
+                  {gallery.length > 1 && !primaryImageFailed && (
+                    <button
+                      type="button"
+                      className="detail-view-photos"
+                      onClick={() => {
+                        setLightboxIndex(0)
+                        setLightboxOpen(true)
+                      }}
+                    >
+                      View {gallery.length} photos <ArrowRight size={14} />
+                    </button>
+                  )}
                 </figure>
+              </div>
+            )}
+            {gallery.length === 0 && (
+              <div className="detail-hero-right">
+                <div className="detail-photo-pending" role="status">
+                  <Info size={20} />
+                  <strong>Photograph pending verification</strong>
+                  <span>No verified location-specific photograph is available yet.</span>
+                </div>
               </div>
             )}
           </div>
@@ -438,12 +582,26 @@ export default function ExploreListingDetailPage() {
                   <section className="detail-section">
                     <h2 className="detail-sec-heading">About {listing.name}</h2>
                     <div className="detail-rich-prose">
-                      <p>{listing.description || listing.fullDesc || listing.shortDesc}</p>
+                      <p>{listing.about || listing.description || listing.fullDesc || listing.shortDesc}</p>
                       {listing.fullDesc && listing.fullDesc !== listing.description && (
                         <p>{listing.fullDesc}</p>
                       )}
                     </div>
                   </section>
+
+                  {highlights.length > 0 && (
+                    <section className="detail-section">
+                      <h2 className="detail-sec-heading">{specificTab?.label || 'Key Information'}</h2>
+                      <div className="detail-help-highlights">
+                        {highlights.slice(0, 4).map((highlight, index) => (
+                          <article key={`${listing.id}-highlight-${index}`} className="detail-help-highlight">
+                            <CheckCircle2 size={17} aria-hidden="true" />
+                            <p>{highlight}</p>
+                          </article>
+                        ))}
+                      </div>
+                    </section>
+                  )}
 
                   {listing.culturalSignificance && (
                     <section className="detail-section">
@@ -506,7 +664,7 @@ export default function ExploreListingDetailPage() {
 
                   {hasFacilities && (
                     <section className="detail-section">
-                      <h2 className="detail-sec-heading">Available Facilities</h2>
+                      <h2 className="detail-sec-heading">{isVisitorHelpListing ? (catLower === 'colleges-and-universities' ? 'Campus Facilities' : 'Available Facilities') : 'Available Facilities'}</h2>
                       <div className="facilities-tags-grid">
                         {listing.facilities.map((fac, fIdx) => (
                           <div key={fIdx} className="facility-pill-item">
@@ -534,7 +692,13 @@ export default function ExploreListingDetailPage() {
                             </div>
                             <div>
                               <span className="qi-label">{fact.label}</span>
-                              <strong className="qi-val">{fact.value}</strong>
+                              <strong className="qi-val">
+                                {fact.href ? (
+                                  <a href={fact.href} target={fact.href.startsWith('http') ? '_blank' : undefined} rel={fact.href.startsWith('http') ? 'noreferrer' : undefined}>
+                                    {fact.value}
+                                  </a>
+                                ) : fact.value}
+                              </strong>
                             </div>
                           </li>
                         )
@@ -568,8 +732,8 @@ export default function ExploreListingDetailPage() {
                         <iframe
                           title={`${listing.name} Interactive Map`}
                           src={`https://maps.google.com/maps?q=${encodeURIComponent(
-                            listing.coordinates?.lat && listing.coordinates?.lng
-                              ? `${listing.coordinates.lat},${listing.coordinates.lng}`
+                            mapCoordinates?.lat != null && mapCoordinates?.lng != null
+                              ? `${mapCoordinates.lat},${mapCoordinates.lng}`
                               : `${listing.name}, ${locationDisplay}`
                           )}&t=&z=14&ie=UTF8&iwloc=&output=embed`}
                           className="sidebar-map-frame"
@@ -600,9 +764,9 @@ export default function ExploreListingDetailPage() {
               {nearbyPlaces.length > 0 && (
                 <section className="detail-nearby-strip" aria-label="Nearby Places">
                   <div className="detail-nearby-strip-head">
-                    <h2>Nearby Places</h2>
-                    <Link to={categoryBackLink} className="detail-nearby-view-all">
-                      <span>Explore All {categoryBackLabel}</span>
+                    <h2>{isVisitorHelpListing ? 'Nearby Visitor Services' : 'Nearby Places'}</h2>
+                    <Link to={isVisitorHelpListing ? '/explore-mangalore/services' : categoryBackLink} className="detail-nearby-view-all">
+                      <span>{isVisitorHelpListing ? 'Browse Visitor Help Centre' : `Explore All ${categoryBackLabel}`}</span>
                       <ArrowRight size={14} />
                     </Link>
                   </div>
@@ -707,7 +871,7 @@ export default function ExploreListingDetailPage() {
           {/* TAB: FACILITIES */}
           {activeTab === 'facilities' && hasFacilities && (
             <section className="detail-tab-panel">
-              <h2 className="detail-sec-heading">Available Facilities</h2>
+              <h2 className="detail-sec-heading">{catLower === 'colleges-and-universities' ? 'Campus Facilities' : 'Available Facilities'}</h2>
               <div className="facilities-tags-grid">
                 {listing.facilities.map((fac, fIdx) => (
                   <div key={fIdx} className="facility-pill-item">
@@ -715,6 +879,62 @@ export default function ExploreListingDetailPage() {
                     <span>{fac}</span>
                   </div>
                 ))}
+              </div>
+            </section>
+          )}
+
+          {specificTab && specificTab.id !== 'connectivity' && activeTab === specificTab.id && highlights.length > 0 && (
+            <section className="detail-tab-panel">
+              <h2 className="detail-sec-heading">{specificTab.label}</h2>
+              <div className="detail-help-highlights">
+                {highlights.map((highlight, index) => (
+                  <article key={`${listing.id}-tab-highlight-${index}`} className="detail-help-highlight">
+                    <CheckCircle2 size={17} aria-hidden="true" />
+                    <p>{highlight}</p>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {activeTab === 'connectivity' && (
+            <section className="detail-tab-panel">
+              <h2 className="detail-sec-heading">Location &amp; Connectivity</h2>
+              {hasHowToReach ? (
+                typeof listing.howToReach === 'string' ? (
+                  <div className="detail-rich-prose"><p>{listing.howToReach}</p></div>
+                ) : (
+                  <div className="reach-cards-grid">
+                    {listing.howToReach.byRoad && <div className="reach-card"><div className="reach-ico"><Bus size={18} /></div><div><strong>By Road</strong><p>{listing.howToReach.byRoad}</p></div></div>}
+                    {listing.howToReach.byRail && <div className="reach-card"><div className="reach-ico"><Train size={18} /></div><div><strong>By Rail</strong><p>{listing.howToReach.byRail}</p></div></div>}
+                    {listing.howToReach.byAir && <div className="reach-card"><div className="reach-ico"><Plane size={18} /></div><div><strong>By Air</strong><p>{listing.howToReach.byAir}</p></div></div>}
+                  </div>
+                )
+              ) : (
+                <p className="detail-connectivity-note">
+                  Use the directions link for the listed location. Check current routes and transport services before travelling.
+                </p>
+              )}
+              <a href={googleMapsUrl} target="_blank" rel="noreferrer" className="sidebar-gold-btn detail-connectivity-directions">
+                Get Directions <ArrowRight size={16} />
+              </a>
+            </section>
+          )}
+
+          {activeTab === 'contact' && (
+            <section className="detail-tab-panel">
+              <h2 className="detail-sec-heading">Contact {listing.name}</h2>
+              <div className="detail-contact-actions">
+                {(listing.phone || listing.contact) && (
+                  <a href={`tel:${String(listing.phone || listing.contact).replace(/[^\d+]/g, '')}`} className="detail-contact-link">
+                    <Info size={17} /> {listing.phone || listing.contact}
+                  </a>
+                )}
+                {(listing.website || listing.officialUrl) && (
+                  <a href={listing.website || listing.officialUrl} target="_blank" rel="noreferrer" className="detail-contact-link">
+                    <ExternalLink size={17} /> Official Website
+                  </a>
+                )}
               </div>
             </section>
           )}

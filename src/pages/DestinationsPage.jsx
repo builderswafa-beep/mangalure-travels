@@ -28,7 +28,7 @@ import {
   Users,
   Heart,
   Scale,
-  Map,
+  Map as MapIcon,
   Grid,
   Check,
   ShieldCheck,
@@ -36,10 +36,9 @@ import {
   Flame,
   Filter
 } from 'lucide-react'
-import L from 'leaflet'
-import 'leaflet/dist/leaflet.css'
 import Navbar from '../components/Navbar'
 import SiteFooter from '../components/SiteFooter'
+import DestinationMap from '../components/DestinationMap'
 import {
   destinationService,
   EXPERIENCE_CATEGORIES,
@@ -134,10 +133,29 @@ export default function DestinationsPage() {
   const [comparedSlugs, setComparedSlugs] = useState(() => destinationService.getComparisonList())
   const [isCompareModalOpen, setIsCompareModalOpen] = useState(false)
 
-  // Map modal / Leaflet map state
-  const mapContainerRef = useRef(null)
-  const leafletMapInstance = useRef(null)
-  const [selectedMapDest, setSelectedMapDest] = useState(null)
+  // Published destinations with valid coordinates for every map surface
+  const mapDestinations = useMemo(() => {
+    const publishedDestinations = destinationService.getPublishedDestinations()
+    const mangaloreOrigin =
+      publishedDestinations.find((dest) => dest.slug === 'mangalore') ||
+      SEED_DESTINATIONS.find((dest) => dest.slug === 'mangalore')
+    const destinations =
+      mangaloreOrigin && !publishedDestinations.some((dest) => dest.slug === 'mangalore')
+        ? [...publishedDestinations, mangaloreOrigin]
+        : publishedDestinations
+
+    return destinations.filter((dest) => {
+      const coordinates = dest.coordinates
+      return (
+        dest.coordinatesVerified !== false &&
+        coordinates &&
+        Number.isFinite(Number(coordinates.lat)) &&
+        Number.isFinite(Number(coordinates.lng)) &&
+        Math.abs(Number(coordinates.lat)) <= 90 &&
+        Math.abs(Number(coordinates.lng)) <= 180
+      )
+    })
+  }, [])
 
   // FAQ Accordion State
   const [openFaqIndex, setOpenFaqIndex] = useState(0)
@@ -235,87 +253,6 @@ export default function DestinationsPage() {
   const handleNextHero = () => {
     setActiveHeroIdx((prev) => (prev + 1) % heroThumbnails.length)
   }
-
-  // Leaflet Map Initialization for Map View
-  useEffect(() => {
-    if (viewMode !== 'map' || !mapContainerRef.current) return
-
-    if (!leafletMapInstance.current) {
-      const map = L.map(mapContainerRef.current, {
-        center: [13.3409, 74.856],
-        zoom: 8,
-        scrollWheelZoom: false
-      })
-
-      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
-      }).addTo(map)
-
-      leafletMapInstance.current = map
-    }
-
-    const map = leafletMapInstance.current
-    // Clear existing markers
-    map.eachLayer((layer) => {
-      if (layer instanceof L.Marker) {
-        map.removeLayer(layer)
-      }
-    })
-
-    // Add markers for filtered destinations
-    filteredDestinations.forEach((dest) => {
-      if (!dest.coordinates) return
-
-      const markerHtml = `
-        <div style="
-          background: #073B35;
-          color: #D4AF55;
-          border: 2px solid #D4AF55;
-          border-radius: 50%;
-          width: 32px;
-          height: 32px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          font-weight: bold;
-          font-size: 13px;
-          box-shadow: 0 4px 12px rgba(0,0,0,0.3);
-          cursor: pointer;
-        ">
-          ★
-        </div>
-      `
-      const customIcon = L.divIcon({
-        html: markerHtml,
-        className: 'custom-leaflet-marker',
-        iconSize: [32, 32],
-        iconAnchor: [16, 16]
-      })
-
-      const marker = L.marker([dest.coordinates.lat, dest.coordinates.lng], { icon: customIcon }).addTo(map)
-
-      const popupHtml = `
-        <div style="font-family: 'Plus Jakarta Sans', sans-serif; width: 220px; padding: 4px;">
-          <img src="${dest.image}" style="width: 100%; height: 110px; object-fit: cover; border-radius: 6px; margin-bottom: 8px;" />
-          <strong style="font-size: 14px; color: #073B35; display: block; margin-bottom: 2px;">${dest.name}</strong>
-          <span style="font-size: 11px; color: #64748B; display: block; margin-bottom: 6px;">${dest.distanceFromMangalore}</span>
-          <p style="font-size: 12px; line-height: 1.4; color: #334155; margin: 0 0 10px 0;">${dest.shortDesc}</p>
-          <div style="display: flex; gap: 6px;">
-            <a href="/destinations/${dest.slug}" style="flex: 1; text-align: center; background: #073B35; color: #FFF; font-size: 11px; font-weight: 700; padding: 6px 8px; border-radius: 4px; text-decoration: none;">View Details</a>
-            <a href="/packages?destination=${encodeURIComponent(dest.shortName || dest.name)}" style="flex: 1; text-align: center; border: 1px solid #D4AF55; color: #073B35; font-size: 11px; font-weight: 700; padding: 6px 8px; border-radius: 4px; text-decoration: none;">Packages</a>
-          </div>
-        </div>
-      `
-      marker.bindPopup(popupHtml)
-    })
-
-    return () => {
-      if (leafletMapInstance.current) {
-        leafletMapInstance.current.remove()
-        leafletMapInstance.current = null
-      }
-    }
-  }, [viewMode, filteredDestinations])
 
   // Close search suggestions on click outside
   useEffect(() => {
@@ -485,7 +422,7 @@ export default function DestinationsPage() {
                   onClick={() => setViewMode('map')}
                   className={`dest-view-btn ${viewMode === 'map' ? 'active' : ''}`}
                 >
-                  <Map size={15} />
+                  <MapIcon size={15} />
                   <span>Map View</span>
                 </button>
               </div>
@@ -764,21 +701,12 @@ export default function DestinationsPage() {
 
           {/* VIEW MODE: MAP VIEW */}
           {viewMode === 'map' ? (
-            <div className="dest-map-view-wrapper">
-              <iframe
-                title="Coastal Karnataka Destinations Map"
-                src={`https://maps.google.com/maps?q=${encodeURIComponent(
-                  filteredDestinations.length === 1
-                    ? `${filteredDestinations[0].name}, Karnataka`
-                    : 'Mangaluru, Udupi, Coorg, Karnataka'
-                )}&t=&z=8&ie=UTF8&iwloc=&output=embed`}
-                className="dest-leaflet-map-canvas"
-                style={{ border: 0, width: '100%', height: '100%', minHeight: '520px' }}
-                loading="lazy"
-                allowFullScreen
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </div>
+            <DestinationMap
+              destinations={mapDestinations}
+              title="Destinations from Mangalore"
+              description="Browse every published destination on a live street map with validated coordinates."
+              variant="results"
+            />
           ) : (
             /* VIEW MODE: GRID VIEW (4 PER ROW) */
             <div className="dest-cards-grid">
@@ -885,137 +813,15 @@ export default function DestinationsPage() {
         </div>
       </section>
 
-      {/* ── 05. SIDE-BY-SIDE UTILITY CARDS (EXPLORE ON MAP & COMPARE) */}
+      {/* ── 05. FULL-WIDTH DESTINATION MAP ──────────────────────────── */}
       <section className="dest-utilities-sec">
-        <div className="dest-container dest-utilities-grid">
-          {/* Card Left: Explore on Map */}
-          <div className="dest-util-card dest-util-card--map">
-            <div className="dest-util-card__top">
-              <div className="dest-util-icon-box">
-                <MapPin size={22} />
-              </div>
-              <div>
-                <h3 className="dest-util-title">Explore on Map</h3>
-                <p className="dest-util-sub">
-                  Visualize destinations, distances and plan your multi-day trip from Mangalore.
-                </p>
-              </div>
-            </div>
-
-            {/* Graphic Map Preview with Real Landmarks */}
-            <div
-              className="dest-map-preview-mock"
-              onClick={() => {
-                setViewMode('map')
-                const el = document.getElementById('results-section')
-                if (el) el.scrollIntoView({ behavior: 'smooth' })
-              }}
-              role="button"
-              tabIndex={0}
-            >
-              <svg viewBox="0 0 500 130" fill="none" className="dest-map-mock-svg">
-                <rect width="500" height="130" fill="#E8F1EC" rx="10" />
-                <path d="M0,90 Q150,70 300,105 T500,80 L500,130 L0,130 Z" fill="#D3E5DC" opacity="0.6" />
-                <path d="M-20,45 Q200,60 520,35" stroke="#FFFFFF" strokeWidth="12" strokeLinecap="round" />
-                <path d="M90,-10 L130,140" stroke="#FFFFFF" strokeWidth="8" strokeLinecap="round" />
-                <path d="M330,-10 L310,140" stroke="#FFFFFF" strokeWidth="9" strokeLinecap="round" />
-                <path d="M40,25 L210,105" stroke="#CCE0D5" strokeWidth="3" />
-                <path d="M220,18 L410,90" stroke="#CCE0D5" strokeWidth="3" />
-
-                {/* Mangalore Hub */}
-                <g transform="translate(170, 75)">
-                  <circle cx="0" cy="0" r="10" fill="#DC2626" />
-                  <circle cx="0" cy="0" r="4" fill="#FFFFFF" />
-                  <text x="14" y="4" fill="#073B35" fontSize="11" fontWeight="bold">Mangalore</text>
-                </g>
-
-                {/* Udupi 60km */}
-                <g transform="translate(180, 28)">
-                  <circle cx="0" cy="0" r="8" fill="#D4AF55" />
-                  <circle cx="0" cy="0" r="3" fill="#FFFFFF" />
-                  <text x="12" y="3" fill="#073B35" fontSize="10" fontWeight="600">Udupi (60 km)</text>
-                </g>
-
-                {/* Maravanthe 114km */}
-                <g transform="translate(290, 68)">
-                  <circle cx="0" cy="0" r="8" fill="#D4AF55" />
-                  <circle cx="0" cy="0" r="3" fill="#FFFFFF" />
-                  <text x="12" y="3" fill="#073B35" fontSize="10" fontWeight="600">Maravanthe (114 km)</text>
-                </g>
-
-                {/* Bekal 139km */}
-                <g transform="translate(160, 112)">
-                  <circle cx="0" cy="0" r="8" fill="#D4AF55" />
-                  <circle cx="0" cy="0" r="3" fill="#FFFFFF" />
-                  <text x="12" y="3" fill="#073B35" fontSize="10" fontWeight="600">Bekal (139 km)</text>
-                </g>
-
-                {/* Gokarna 230km */}
-                <g transform="translate(140, 12)">
-                  <circle cx="0" cy="0" r="8" fill="#073B35" />
-                  <circle cx="0" cy="0" r="3" fill="#FFFFFF" />
-                  <text x="12" y="2" fill="#073B35" fontSize="10" fontWeight="600">Gokarna (230 km)</text>
-                </g>
-              </svg>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => {
-                setViewMode('map')
-                const el = document.getElementById('results-section')
-                if (el) el.scrollIntoView({ behavior: 'smooth' })
-              }}
-              className="dest-btn dest-btn--gold dest-btn--full"
-            >
-              <span>Open Interactive Map</span>
-              <ArrowRight size={15} />
-            </button>
-          </div>
-
-          {/* Card Right: Compare Destinations */}
-          <div className="dest-util-card dest-util-card--compare">
-            <div className="dest-util-card__top">
-              <div className="dest-util-icon-box">
-                <Scale size={22} />
-              </div>
-              <div>
-                <h3 className="dest-util-title">Compare Destinations</h3>
-                <p className="dest-util-sub">
-                  Not sure where to go? Compare up to 3 destinations and choose the best fit.
-                </p>
-              </div>
-            </div>
-
-            {/* Compare Destination Previews */}
-            <div className="dest-compare-preview-strip">
-              {comparedDestinations.length === 0 ? (
-                <div className="dest-compare-empty">
-                  <span>Click "Compare" on any destination cards above to preview them here.</span>
-                </div>
-              ) : (
-                comparedDestinations.map((d, i) => (
-                  <div key={d.slug} className="dest-compare-mini-slot">
-                    <img src={d.image} alt={d.name} className="dest-compare-mini-img" />
-                    <span className="dest-compare-mini-name">{d.shortName || d.name}</span>
-                    {i < comparedDestinations.length - 1 && (
-                      <span className="dest-compare-vs-badge">VS</span>
-                    )}
-                  </div>
-                ))
-              )}
-            </div>
-
-            <button
-              type="button"
-              onClick={() => setIsCompareModalOpen(true)}
-              disabled={comparedDestinations.length === 0}
-              className="dest-btn dest-btn--gold dest-btn--full"
-            >
-              <span>Compare Now ({comparedDestinations.length})</span>
-              <ArrowRight size={15} />
-            </button>
-          </div>
+        <div className="dest-container">
+          <DestinationMap
+            destinations={mapDestinations}
+            title="Explore on Map"
+            description="Explore destinations from Mangalore. Select a marker for location details and travel information."
+            variant="utility"
+          />
         </div>
       </section>
 

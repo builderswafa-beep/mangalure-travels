@@ -1801,13 +1801,16 @@ const VERIFIED_PLACE_IMAGES = {
   'mangaluru-central-railway-station-maq': realMangaloreCentralStationImg,
   'mangaluru-junction-railway-station-majn': mangaluruJunctionImg,
   'ksrtc-bus-stand': ksrtcBejaiImg,
+  'mangaluru-ksrtc-bus-stand-bejai': ksrtcBejaiImg,
   'ferry-water-transport': nmptPortImg,
+  'new-mangalore-port-authority-nmpa': nmptPortImg,
   'fiza-by-nexus-forum-fiza-mall': forumFizaMallImg,
+  'fiza-by-nexus-mall-pandeshwar': forumFizaMallImg,
   'city-centre-mall': cityCentreMallImg,
+  'city-centre-mall-mangalore': cityCentreMallImg,
   'wenlock-district-hospital': wenlockHospitalImg,
   'father-muller-medical-college-hospital': fatherMullerHospitalImg,
   'kmc-hospital-ambedkar-circle': kmcHospitalImg,
-  'kmc-hospital-attavar': kmcHospitalImg,
   'the-ocean-pearl': oceanPearlHotelImg,
   'goldfinch-hotel': goldfinchHotelImg,
   'chicken-ghee-roast': chickenGheeRoastImg,
@@ -1823,6 +1826,13 @@ const IMAGE_ATTRIBUTION_MAP = new Map(
   (Array.isArray(placesManifest) ? placesManifest : []).map((entry) => [entry.slug, entry])
 )
 
+const VERIFIED_IMAGE_SOURCE_SLUGS = {
+  'mangaluru-ksrtc-bus-stand-bejai': 'ksrtc-bus-stand',
+  'new-mangalore-port-authority-nmpa': 'ferry-water-transport',
+  'fiza-by-nexus-mall-pandeshwar': 'fiza-by-nexus-forum-fiza-mall',
+  'city-centre-mall-mangalore': 'city-centre-mall',
+}
+
 const isGenericUnsplash = (url) =>
   typeof url === 'string' && url.includes('images.unsplash.com')
 
@@ -1832,7 +1842,8 @@ const applyVerifiedPlaceImage = (place) => {
     ? place.gallery.filter((g) => g && !isGenericUnsplash(g))
     : []
   const verifiedImg = VERIFIED_PLACE_IMAGES[place.slug]
-  const manifestMeta = IMAGE_ATTRIBUTION_MAP.get(place.slug)
+  const manifestMeta = IMAGE_ATTRIBUTION_MAP.get(place.slug) ||
+    IMAGE_ATTRIBUTION_MAP.get(VERIFIED_IMAGE_SOURCE_SLUGS[place.slug])
   if (verifiedImg) {
     const dedupedGallery = [verifiedImg, ...cleanGallery.filter((g) => g !== verifiedImg)]
     return {

@@ -3182,6 +3182,11 @@
   background: #073B35;
 }
 
+.explore-nearby-photo-card:focus-visible {
+  outline: 3px solid #D4AF55;
+  outline-offset: 2px;
+}
+
 .explore-nearby-photo-img {
   position: absolute;
   inset: 0;
@@ -3189,6 +3194,14 @@
   height: 100%;
   object-fit: cover;
   transition: transform 0.35s ease;
+}
+
+.explore-nearby-photo-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 22% 18%, rgba(212, 175, 85, 0.28), transparent 42%),
+    linear-gradient(145deg, #0B524A 0%, #073B35 58%, #052B26 100%);
 }
 
 .explore-nearby-photo-card:hover .explore-nearby-photo-img {

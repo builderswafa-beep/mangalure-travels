@@ -58,6 +58,7 @@ import {
 } from 'lucide-react'
 import Navbar from '../components/Navbar'
 import SiteFooter from '../components/SiteFooter'
+import NearbyDestinationEditorModal from '../components/NearbyDestinationEditorModal'
 import JournalArticleEditorModal from '../components/journal/JournalArticleEditorModal'
 import { exploreMangaloreService } from '../services/exploreMangaloreService'
 import { destinationService } from '../services/destinationService'
@@ -163,6 +164,8 @@ export default function AdminDashboardPage() {
   const [events, setEvents] = useState([])
   const [destinationsList, setDestinationsList] = useState([])
   const [nearbyDestinationsList, setNearbyDestinationsList] = useState([])
+  const [isNearbyEditorOpen, setIsNearbyEditorOpen] = useState(false)
+  const [editingNearbyDestination, setEditingNearbyDestination] = useState(null)
 
   // Tour Packages Management
   const [packagesList, setPackagesList] = useState([])
@@ -406,6 +409,51 @@ export default function AdminDashboardPage() {
     setTimeout(() => setNotification(null), 4000)
   }
 
+  const handleSaveNearbyDestination = (changes) => {
+    try {
+      if (editingNearbyDestination) {
+        nearbyDestinationService.update(editingNearbyDestination.slug, changes)
+      } else {
+        const generatedSlug = changes.name
+          .toLowerCase()
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/(^-|-$)/g, '')
+        nearbyDestinationService.create({
+          ...changes,
+          slug: changes.slug || generatedSlug,
+        })
+      }
+      setNearbyDestinationsList(nearbyDestinationService.getAll())
+      setIsNearbyEditorOpen(false)
+      setEditingNearbyDestination(null)
+      showNotify(`${changes.name} ${editingNearbyDestination ? 'updated' : 'added'}`)
+    } catch (error) {
+      showNotify(error.message || 'Unable to save destination.', 'error')
+      throw error
+    }
+  }
+
+  const handleDeleteNearbyDestination = (destination) => {
+    if (!window.confirm(`Delete ${destination.name} from Nearby Destinations?`)) return
+    try {
+      const removed = nearbyDestinationService.remove(destination.slug)
+      if (!removed) throw new Error(`${destination.name} no longer exists.`)
+      setNearbyDestinationsList(nearbyDestinationService.getAll())
+      showNotify(`${destination.name} removed`)
+    } catch (error) {
+      showNotify(error.message || 'Unable to delete destination.', 'error')
+    }
+  }
+
+  const handleNearbyPhotoUpload = (media) => {
+    const updated = [media, ...mediaLibrary]
+    localStorage.setItem('mt_media_library', JSON.stringify(updated))
+    setMediaLibrary(updated)
+    return media
+  }
+
   // Filtered Listings
   const filteredListings = useMemo(() => {
     return listings.filter((l) => {
@@ -509,6 +557,7 @@ export default function AdminDashboardPage() {
     setEditingExploreListing({
       ...l,
       facilitiesText: Array.isArray(l.facilities) ? l.facilities.join(', ') : '',
+      highlightsText: Array.isArray(l.highlights) ? l.highlights.join('\n') : '',
       tipsText: Array.isArray(l.visitorTips) && l.visitorTips.length > 0
         ? l.visitorTips.join('\n')
         : Array.isArray(l.thingsToKnow)
@@ -540,23 +589,31 @@ export default function AdminDashboardPage() {
       .split(',')
       .map((s) => s.trim())
       .filter(Boolean)
+    const parsedHighlights = (editingExploreListing.highlightsText || '')
+      .split('\n')
+      .map((s) => s.trim())
+      .filter(Boolean)
 
     const updatedPayload = {
       ...editingExploreListing,
       timings: editingExploreListing.timings || null,
       entryFee: editingExploreListing.entryFee || null,
       facilities: parsedFacilities,
+      highlights: parsedHighlights,
       visitorTips: parsedTips,
       thingsToKnow: parsedTips,
       coordinates: coords,
       image: editingExploreListing.image?.trim() || null,
       imageSourceUrl: editingExploreListing.imageSourceUrl?.trim() || null,
       imageAttribution: editingExploreListing.imageAttribution?.trim() || null,
+      imageLicense: editingExploreListing.imageLicense?.trim() || null,
       imageAlt: editingExploreListing.imageAlt?.trim() || null,
+      lastVerified: editingExploreListing.lastVerified?.trim() || null,
       isVerified: Boolean(editingExploreListing.isVerified),
       published: editingExploreListing.published !== false
     }
     delete updatedPayload.facilitiesText
+    delete updatedPayload.highlightsText
     delete updatedPayload.tipsText
     delete updatedPayload.nearbySlugsText
     delete updatedPayload.latVal
@@ -2311,7 +2368,7 @@ export default function AdminDashboardPage() {
               <div style={{ padding: '16px 18px', borderBottom: '1px solid #E2E8F0' }}>
                 <h3 style={{ margin: 0, color: '#073B35', fontSize: '1rem' }}>Nearby Destinations CMS</h3>
                 <p style={{ margin: '4px 0 0', color: '#64748B', fontSize: '12px' }}>
-                  Edit cover photography and publication visibility for the Explore Mangalore nearby-destination directory.
+                  Manage destination content, verified travel details, licensed photography, attraction lists, SEO and publication status.
                 </p>
               </div>
               <table className="admin-table">
@@ -2320,33 +2377,22 @@ export default function AdminDashboardPage() {
                     <th>Destination</th>
                     <th>Location</th>
                     <th>Distance</th>
-                    <th>Photo</th>
+                    <th>Photo review</th>
                     <th>Status</th>
+                    <th>Actions</th>
                   </tr>
                 </thead>
                 <tbody>
                   {nearbyDestinationsList.map((dest) => (
                     <tr key={dest.id}>
                       <td><strong>{dest.name}</strong></td>
-                      <td>{dest.location}</td>
-                      <td>{dest.distanceFromMangaluru || 'Not verified'}</td>
+                      <td>{dest.location || [dest.district, dest.state].filter(Boolean).join(', ') || 'Not provided'}</td>
                       <td>
-                        <input
-                          type="url"
-                          value={dest.image || ''}
-                          aria-label={`${dest.name} cover photograph URL`}
-                          onChange={(event) =>
-                            setNearbyDestinationsList((items) =>
-                              items.map((item) => item.id === dest.id ? { ...item, image: event.target.value } : item)
-                            )
-                          }
-                          onBlur={(event) => {
-                            nearbyDestinationService.update(dest.slug, { image: event.target.value })
-                            showNotify(`${dest.name} cover photograph updated`)
-                          }}
-                          style={{ width: '260px', maxWidth: '100%' }}
-                        />
+                        {(dest.distanceFromMangaluru || dest.distance) && dest.distanceVerified
+                          ? dest.distanceFromMangaluru || dest.distance
+                          : 'Not verified'}
                       </td>
+                      <td>{dest.imageReviewStatus || 'Review required'}</td>
                       <td>
                         <button
                           type="button"
@@ -2361,10 +2407,46 @@ export default function AdminDashboardPage() {
                           {dest.published !== false ? 'Published' : 'Draft'}
                         </button>
                       </td>
+                      <td>
+                        <div className="nearby-admin-row-actions">
+                          <button
+                            type="button"
+                            className="admin-btn admin-btn-outline"
+                            onClick={() => {
+                              setEditingNearbyDestination(dest)
+                              setIsNearbyEditorOpen(true)
+                            }}
+                          >
+                            <Edit3 size={14} /> Edit
+                          </button>
+                          <button
+                            type="button"
+                            className="admin-btn admin-btn-outline"
+                            onClick={() => handleDeleteNearbyDestination(dest)}
+                          >
+                            <Trash2 size={14} /> Delete
+                          </button>
+                        </div>
+                      </td>
                     </tr>
                   ))}
+                  {nearbyDestinationsList.length === 0 && (
+                    <tr><td colSpan="6" className="table-empty">No nearby destinations yet.</td></tr>
+                  )}
                 </tbody>
               </table>
+              <div className="nearby-admin-add-row">
+                <button
+                  type="button"
+                  className="admin-btn admin-btn-primary"
+                  onClick={() => {
+                    setEditingNearbyDestination(null)
+                    setIsNearbyEditorOpen(true)
+                  }}
+                >
+                  <Plus size={15} /> Add Nearby Destination
+                </button>
+              </div>
             </div>
 
             {/* Destinations Table */}
@@ -4450,6 +4532,44 @@ export default function AdminDashboardPage() {
 
               <div className="modal-form-row">
                 <div className="modal-form-group">
+                  <label>Street Address</label>
+                  <input
+                    type="text"
+                    value={editingExploreListing.address || ''}
+                    onChange={(e) => setEditingExploreListing({ ...editingExploreListing, address: e.target.value })}
+                  />
+                </div>
+                <div className="modal-form-group">
+                  <label>Official Contact</label>
+                  <input
+                    type="text"
+                    value={editingExploreListing.phone || ''}
+                    onChange={(e) => setEditingExploreListing({ ...editingExploreListing, phone: e.target.value, contact: e.target.value })}
+                  />
+                </div>
+              </div>
+
+              <div className="modal-form-row">
+                <div className="modal-form-group">
+                  <label>Official Website</label>
+                  <input
+                    type="url"
+                    value={editingExploreListing.website || ''}
+                    onChange={(e) => setEditingExploreListing({ ...editingExploreListing, website: e.target.value })}
+                  />
+                </div>
+                <div className="modal-form-group">
+                  <label>Last Verified</label>
+                  <input
+                    type="date"
+                    value={editingExploreListing.lastVerified || ''}
+                    onChange={(e) => setEditingExploreListing({ ...editingExploreListing, lastVerified: e.target.value })}
+                  />
+                </div>
+              </div>
+
+              <div className="modal-form-row">
+                <div className="modal-form-group">
                   <label>Opening Hours</label>
                   <input
                     type="text"
@@ -4491,11 +4611,29 @@ export default function AdminDashboardPage() {
               </div>
 
               <div className="modal-form-group">
-                <label>Description</label>
+                <label>Short Description</label>
                 <textarea
                   rows="3"
                   value={editingExploreListing.description || ''}
                   onChange={(e) => setEditingExploreListing({ ...editingExploreListing, description: e.target.value, shortDesc: e.target.value })}
+                />
+              </div>
+
+              <div className="modal-form-group">
+                <label>Detailed Description</label>
+                <textarea
+                  rows="4"
+                  value={editingExploreListing.fullDesc || editingExploreListing.about || ''}
+                  onChange={(e) => setEditingExploreListing({ ...editingExploreListing, fullDesc: e.target.value })}
+                />
+              </div>
+
+              <div className="modal-form-group">
+                <label>Category-Specific Information (one item per line)</label>
+                <textarea
+                  rows="4"
+                  value={editingExploreListing.highlightsText}
+                  onChange={(e) => setEditingExploreListing({ ...editingExploreListing, highlightsText: e.target.value })}
                 />
               </div>
 
@@ -4544,6 +4682,25 @@ export default function AdminDashboardPage() {
                     type="text"
                     value={editingExploreListing.imageAttribution || ''}
                     onChange={(e) => setEditingExploreListing({ ...editingExploreListing, imageAttribution: e.target.value })}
+                  />
+                </div>
+                <div className="modal-form-group">
+                  <label>Image Licence</label>
+                  <input
+                    type="text"
+                    value={editingExploreListing.imageLicense || ''}
+                    onChange={(e) => setEditingExploreListing({ ...editingExploreListing, imageLicense: e.target.value })}
+                  />
+                </div>
+              </div>
+
+              <div className="modal-form-row">
+                <div className="modal-form-group">
+                  <label>Image Alt Text</label>
+                  <input
+                    type="text"
+                    value={editingExploreListing.imageAlt || ''}
+                    onChange={(e) => setEditingExploreListing({ ...editingExploreListing, imageAlt: e.target.value })}
                   />
                 </div>
                 <div className="modal-form-group" style={{ display: 'flex', alignItems: 'center', gap: '16px', paddingTop: '22px' }}>
@@ -5175,6 +5332,19 @@ export default function AdminDashboardPage() {
             </form>
           </div>
         </div>
+      )}
+
+      {isNearbyEditorOpen && (
+        <NearbyDestinationEditorModal
+          destination={editingNearbyDestination}
+          mediaLibrary={mediaLibrary}
+          onClose={() => {
+            setIsNearbyEditorOpen(false)
+            setEditingNearbyDestination(null)
+          }}
+          onSave={handleSaveNearbyDestination}
+          onUploadMedia={handleNearbyPhotoUpload}
+        />
       )}
 
       <JournalArticleEditorModal

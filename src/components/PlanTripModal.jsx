@@ -3,6 +3,15 @@ import { X, Calendar, Users, MapPin, Send, CheckCircle2 } from 'lucide-react'
 import './PlanTripModal.css'
 
 const WHATSAPP_NUMBER = '919480123456'
+const TRIP_DESTINATION_OPTIONS = [
+  'Mangaluru City & Beaches',
+  'Udupi & Malpe',
+  'Coorg / Madikeri',
+  'Chikmagalur Hills',
+  'Gokarna & Murudeshwar',
+  'Dharmasthala & Kukke Subramanya',
+  'Custom Dakshina Kannada Trip',
+]
 
 export function openPlanTripModal(detail = {}) {
   window.dispatchEvent(new CustomEvent('mt:open-plan-trip', { detail }))
@@ -169,13 +178,12 @@ export default function PlanTripModal() {
                 value={form.destination}
                 onChange={(e) => setForm({ ...form, destination: e.target.value })}
               >
-                <option value="Mangaluru City & Beaches">Mangaluru City &amp; Beaches</option>
-                <option value="Udupi & Malpe">Udupi &amp; Malpe</option>
-                <option value="Coorg / Madikeri">Coorg / Madikeri</option>
-                <option value="Chikmagalur Hills">Chikmagalur Hills</option>
-                <option value="Gokarna & Murudeshwar">Gokarna &amp; Murudeshwar</option>
-                <option value="Dharmasthala & Kukke Subramanya">Dharmasthala &amp; Kukke Subramanya</option>
-                <option value="Custom Dakshina Kannada Trip">Custom Dakshina Kannada Trip</option>
+                {!TRIP_DESTINATION_OPTIONS.includes(form.destination) && (
+                  <option value={form.destination}>{form.destination}</option>
+                )}
+                {TRIP_DESTINATION_OPTIONS.map((destination) => (
+                  <option key={destination} value={destination}>{destination}</option>
+                ))}
               </select>
             </div>
 

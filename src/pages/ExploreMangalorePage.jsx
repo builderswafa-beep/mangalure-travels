@@ -21,12 +21,10 @@ import {
   Phone,
   Clock,
   CheckCircle2,
-  AlertCircle,
   X,
   ExternalLink,
   ChevronRight,
   PlusCircle,
-  HelpCircle,
   Navigation,
   TrainTrack,
   Plane,
@@ -51,30 +49,20 @@ import 'leaflet/dist/leaflet.css'
 import Navbar from '../components/Navbar'
 import SiteFooter from '../components/SiteFooter'
 import { exploreMangaloreService } from '../services/exploreMangaloreService'
+import { nearbyDestinationService } from '../services/nearbyDestinationService'
 import {
   quickCategories,
   discoverMangaloreCards,
   tasteOfMangaloreData,
   visitorHelpServices,
   exploreByInterestCards,
-  upcomingEventsData,
-  nearbyDestinationsList,
-  mapPointsOfInterest,
-  popularSearchShortcuts
+  mapPointsOfInterest
 } from '../data/mangaloreExploreData'
-import discoverBeachSunsetImg from '../assets/discover-beach-sunset.jpg'
 import coastalSunsetLandscapeImg from '../assets/coastal-sunset-landscape.jpg'
 import clockTowerAerialImg from '../assets/mangalore-clock-tower-aerial.jpg'
-import templeHeritageImg from '../assets/discover-temple-heritage.jpg'
-import localSightseeingImg from '../assets/service-local-sightseeing.jpg'
 import coastalLighthouseImg from '../assets/discover-coastal-lighthouse.jpg'
-import adventureNatureImg from '../assets/service-adventure-nature.jpg'
-import coastalFortImg from '../assets/intro_coastal_fort_clean.jpg'
-import cultureImg from '../assets/interest_culture.jpg'
-import natureImg from '../assets/interest_nature.jpg'
 import realDasaraKudroliImg from '../assets/real_dasara_kudroli.jpg'
 import realStAloysiusChapelImg from '../assets/real_st_aloysius_chapel.jpg'
-import realMurudeshwarImg from '../assets/real_murudeshwar.jpg'
 import realCoorgHillsImg from '../assets/real_coorg_hills.jpg'
 import waterfallCleanImg from '../assets/journal/waterfall_clean.jpg'
 import { openPlanTripModal } from '../components/PlanTripModal'
@@ -111,6 +99,49 @@ const iconMap = {
   Wifi,
   Users,
   Sparkles
+}
+
+function NearbyPreviewCard({ destination }) {
+  const [imageFailed, setImageFailed] = useState(false)
+  const hasVerifiedImage = Boolean(
+    destination.image &&
+    destination.imageReviewStatus === 'approved' &&
+    ((destination.imageSourceUrl && destination.imageLicense) || destination.imageMediaId) &&
+    !imageFailed
+  )
+  const location = destination.district || destination.state || destination.category
+
+  return (
+    <Link
+      to={`/explore-mangalore/nearby-destinations/${destination.slug}`}
+      className="explore-nearby-photo-card"
+      aria-label={`Explore ${destination.name} from Mangaluru`}
+    >
+      {hasVerifiedImage ? (
+        <img
+          src={destination.image}
+          alt={destination.imageAlt || `${destination.name}, ${location || 'nearby Mangaluru'}`}
+          className="explore-nearby-photo-img"
+          width="640"
+          height="360"
+          loading="lazy"
+          decoding="async"
+          sizes="(max-width: 1024px) 50vw, 22vw"
+          onError={() => setImageFailed(true)}
+        />
+      ) : (
+        <span className="explore-nearby-photo-fallback" aria-hidden="true" />
+      )}
+      <div className="explore-nearby-photo-overlay" />
+      <div className="explore-nearby-photo-label">
+        <MapPin size={13} className="explore-nearby-pin" />
+        <div>
+          <strong>{destination.name}</strong>
+          {location && <span>{location}</span>}
+        </div>
+      </div>
+    </Link>
+  )
 }
 
 export default function ExploreMangalorePage() {
@@ -207,7 +238,7 @@ export default function ExploreMangalorePage() {
 
   // Community Contribution Modal State
   const [isContributionModalOpen, setIsContributionModalOpen] = useState(false)
-  const [contributionType, setContributionType] = useState('add') // 'add' or 'update'
+  const [contributionType] = useState('add') // 'add' or 'update'
   const [contributionForm, setContributionForm] = useState({
     name: '',
     mobile: '',
@@ -405,36 +436,10 @@ export default function ExploreMangalorePage() {
   ]
 
   // ── Nearby Destinations 2x2 Cards ────────────────────────────────
-  const nearbyCards = [
-    {
-      name: 'Udupi & Malpe',
-      district: 'Udupi District',
-      slug: 'udupi-malpe',
-      image: coastalLighthouseImg,
-      alt: 'Udupi and Malpe coastal lighthouse shoreline',
-    },
-    {
-      name: 'Bekal Fort',
-      district: 'Kasaragod District',
-      slug: 'bekal-fort',
-      image: coastalFortImg,
-      alt: 'Historic seaside stone ramparts of Bekal Fort',
-    },
-    {
-      name: 'Murudeshwar',
-      district: 'Uttara Kannada',
-      slug: 'murudeshwar',
-      image: realMurudeshwarImg,
-      alt: 'Murudeshwara Shiva Statue overlooking the Arabian Sea',
-    },
-    {
-      name: 'Coorg / Madikeri',
-      district: 'Kodagu District',
-      slug: 'coorg-madikeri',
-      image: realCoorgHillsImg,
-      alt: 'Misty green hills and valleys of Coorg, Karnataka',
-    },
-  ]
+  const nearbyCards = useMemo(
+    () => nearbyDestinationService.getPublished().slice(0, 4),
+    []
+  )
 
   return (
     <div className="explore-page">
@@ -933,26 +938,7 @@ export default function ExploreMangalorePage() {
 
             <div className="explore-nearby-2x2">
               {nearbyCards.map((dest) => (
-                <Link
-                  key={dest.slug}
-                  to={`/explore-mangalore/nearby-destinations/${dest.slug}`}
-                  className="explore-nearby-photo-card"
-                >
-                  <img
-                    src={dest.image}
-                    alt={dest.alt}
-                    className="explore-nearby-photo-img"
-                    loading="lazy"
-                  />
-                  <div className="explore-nearby-photo-overlay" />
-                  <div className="explore-nearby-photo-label">
-                    <MapPin size={13} className="explore-nearby-pin" />
-                    <div>
-                      <strong>{dest.name}</strong>
-                      <span>{dest.district}</span>
-                    </div>
-                  </div>
-                </Link>
+                <NearbyPreviewCard key={dest.slug} destination={dest} />
               ))}
             </div>
 

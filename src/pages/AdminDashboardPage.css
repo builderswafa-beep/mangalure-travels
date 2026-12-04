@@ -1574,3 +1574,76 @@
   }
 }
 
+.nearby-admin-editor {
+  max-width: 980px;
+}
+
+.nearby-admin-editor .admin-modal-form h4 {
+  margin: 8px 0 -4px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #E2E8F0;
+  color: #073B35;
+  font-size: 0.96rem;
+}
+
+.nearby-admin-editor .modal-form-group small {
+  color: #64748B;
+  font-size: 0.74rem;
+  line-height: 1.45;
+}
+
+.nearby-admin-editor .nearby-admin-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #334155;
+  font-size: 0.83rem;
+}
+
+.nearby-admin-editor .nearby-admin-checkbox input {
+  margin-top: 2px;
+  accent-color: #073B35;
+}
+
+.nearby-admin-editor__error {
+  margin: 0;
+  color: #B42318;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.nearby-admin-row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.nearby-admin-row-actions .admin-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 9px;
+  font-size: 0.75rem;
+}
+
+.nearby-admin-add-row {
+  display: flex;
+  justify-content: flex-end;
+  padding: 12px 16px;
+  border-top: 1px solid #E2E8F0;
+}
+
+@media (max-width: 640px) {
+  .nearby-admin-editor {
+    max-height: 94vh;
+  }
+
+  .nearby-admin-editor .admin-modal-form {
+    padding: 18px;
+  }
+
+  .nearby-admin-row-actions {
+    min-width: 150px;
+  }
+}
+
